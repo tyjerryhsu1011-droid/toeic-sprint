@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p7_001",
+    "type": "notice",
+    "title": "Office Maintenance Notice",
+    "content": "To All Staff:\nPlease be advised that the air conditioning system on the 4th and 5th floors will undergo scheduled maintenance on Saturday, May 14, from 9:00 A.M. to 3:00 P.M. During this time, employees working on those floors may relocate to the conference rooms on the 2nd floor. Please remember to shut down all computers before leaving on Friday evening. If you have any questions, contact Facilities Manager David Park at extension 402.",
+    "questions": [
+      {
+        "q": "When will the maintenance take place?",
+        "options": ["Friday evening", "Saturday morning to afternoon", "Sunday all day", "Monday morning"],
+        "answer": 1,
+        "evidenceText": "on Saturday, May 14, from 9:00 A.M. to 3:00 P.M."
+      },
+      {
+        "q": "Where can affected employees work during the maintenance?",
+        "options": ["At home", "On the 1st floor lobby", "In the conference rooms on the 2nd floor", "On the 6th floor"],
+        "answer": 2,
+        "evidenceText": "relocate to the conference rooms on the 2nd floor"
+      }
+    ]
+  },
+  {
+    "id": "p7_002",
+    "type": "email",
+    "title": "Re: Order #88412 Delivery Update",
+    "content": "From: support@brightoffice.com\nTo: emily.wu@apexcorp.tw\nSubject: Order #88412 Delivery Update\n\nDear Ms. Wu,\nThank you for ordering ten ergonomic office chairs from Bright Office Supply. Your shipment left our warehouse this morning and is scheduled to arrive on Wednesday, June 8, between 1:00 P.M. and 4:00 P.M. Please note that a signature is required upon delivery. If nobody is available at the reception desk, our driver will leave a notice and reattempt delivery the following business day.",
+    "questions": [
+      {
+        "q": "What did Ms. Wu order?",
+        "options": ["Office desks", "Ergonomic office chairs", "Printer paper", "Desktop monitors"],
+        "answer": 1,
+        "evidenceText": "ten ergonomic office chairs"
+      },
+      {
+        "q": "What is required when the package arrives?",
+        "options": ["Cash payment", "An ID card copy", "A signature", "A warehouse receipt"],
+        "answer": 2,
+        "evidenceText": "a signature is required upon delivery"
+      }
+    ]
+  },
+  {
+    "id": "p7_003",
+    "type": "message",
+    "title": "Team Chat - Marketing Group",
+    "content": "Kevin (10:12 A.M.): Hi everyone, did anyone see the updated brochure draft from the print shop?\nSara (10:14 A.M.): Yes, I just picked it up from the front desk. The cover colors look great, but there is a typo in our phone number on page 3.\nKevin (10:15 A.M.): Good catch! Can you call the print shop right away to pause the final run?\nSara (10:16 A.M.): Already on it. I will send them the corrected PDF before noon.",
+    "questions": [
+      {
+        "q": "What problem did Sara find in the brochure draft?",
+        "options": ["The cover color was wrong", "Page 3 was missing", "There was a typo in the phone number", "The paper quality was poor"],
+        "answer": 2,
+        "evidenceText": "there is a typo in our phone number on page 3"
+      },
+      {
+        "q": "What will Sara do before noon?",
+        "options": ["Visit the print shop", "Send the corrected PDF", "Meet with a client", "Pick up another draft"],
+        "answer": 1,
+        "evidenceText": "send them the corrected PDF before noon"
+      }
+    ]
+  },
+  {
+    "id": "p7_004",
+    "type": "ad",
+    "title": "Grand Opening: GreenBean Cafe",
+    "content": "Visit GreenBean Cafe right across from Central Station! We officially open our doors on Monday, July 4, at 7:00 A.M. Celebrate with us during our opening week (July 4–10) and enjoy 20% off all iced coffees and freshly baked pastries. Bring your own reusable cup to receive an extra $1 discount every day. Free Wi-Fi and power outlets are available at every table.",
+    "questions": [
+      {
+        "q": "Where is GreenBean Cafe located?",
+        "options": ["Inside City Mall", "Across from Central Station", "Next to West Park", "On the 2nd floor of an office tower"],
+        "answer": 1,
+        "evidenceText": "right across from Central Station"
+      },
+      {
+        "q": "How can customers get an extra $1 discount?",
+        "options": ["Order online", "Sign up for a membership", "Bring a reusable cup", "Visit after 5:00 P.M."],
+        "answer": 2,
+        "evidenceText": "Bring your own reusable cup to receive an extra $1 discount"
+      }
+    ]
+  },
+  {
+    "id": "p7_005",
+    "type": "email",
+    "title": "Annual Health Checkup Reminder",
+    "content": "From: hr@nexustech.com\nTo: All Full-Time Employees\nSubject: Annual Health Checkup Reminder\n\nDear Team,\nAll full-time staff members are eligible for a complimentary annual health checkup at Harmony Medical Center. Appointments must be booked through the HR portal no later than October 25. Please remember to fast for at least eight hours prior to your scheduled blood test. Employees who complete their checkup will receive half a day of paid wellness leave.",
+    "questions": [
+      {
+        "q": "Who is eligible for the free health checkup?",
+        "options": ["Only managers", "All full-time staff members", "Part-time interns", "Clients and partners"],
+        "answer": 1,
+        "evidenceText": "All full-time staff members are eligible for a complimentary annual health checkup"
+      },
+      {
+        "q": "What is the deadline to book an appointment?",
+        "options": ["October 8", "October 15", "October 25", "November 1"],
+        "answer": 2,
+        "evidenceText": "no later than October 25"
+      }
+    ]
+  },
+  {
+    "id": "p7_006",
+    "type": "notice",
+    "title": "Parking Garage Rate Update",
+    "content": "Effective September 1, Riverside Parking Garage will adjust its hourly parking rate from $3.00 to $3.50. Monthly pass holders will not be affected by this change and will continue to pay $95 per month. To avoid waiting at the exit gate, drivers are encouraged to pay at the automated kiosks near the elevators before returning to their vehicles.",
+    "questions": [
+      {
+        "q": "How much will hourly parking cost starting September 1?",
+        "options": ["$3.00", "$3.50", "$4.00", "$95.00"],
+        "answer": 1,
+        "evidenceText": "adjust its hourly parking rate from $3.00 to $3.50"
+      },
+      {
+        "q": "Who will NOT experience a price increase?",
+        "options": ["Weekend visitors", "Evening drivers", "Monthly pass holders", "Delivery trucks"],
+        "answer": 2,
+        "evidenceText": "Monthly pass holders will not be affected by this change"
+      }
+    ]
+  },
+  {
+    "id": "p7_007",
+    "type": "message",
+    "title": "Direct Message - Daniel & Lisa",
+    "content": "Daniel (2:05 P.M.): Hey Lisa, my flight from Osaka was delayed by two hours, so I won't make it to the 4:00 P.M. budget review.\nLisa (2:07 P.M.): Thanks for letting me know. Should I push the meeting to tomorrow morning at 10:00 A.M. instead?\nDaniel (2:08 P.M.): That works much better. Please also invite Tom from Accounting so he can share the Q3 numbers.\nLisa (2:09 P.M.): Got it. I'll update the calendar invite now.",
+    "questions": [
+      {
+        "q": "Why will Daniel miss the 4:00 P.M. meeting?",
+        "options": ["He is sick", "His flight was delayed", "He is meeting a client", "He forgot the schedule"],
+        "answer": 1,
+        "evidenceText": "my flight from Osaka was delayed by two hours"
+      },
+      {
+        "q": "Why does Daniel want Tom invited?",
+        "options": ["To take notes", "To book the room", "To share the Q3 numbers", "To pick him up at the airport"],
+        "answer": 2,
+        "evidenceText": "so he can share the Q3 numbers"
+      }
+    ]
+  },
+  {
+    "id": "p7_008",
+    "type": "ad",
+    "title": "Weekend Pottery Workshop",
+    "content": "Discover the joy of handmade ceramics at ClayCraft Studio! Our beginner-friendly weekend workshop runs every Saturday from 2:00 P.M. to 4:30 P.M. The $45 fee includes clay, tools, kiln firing, and light refreshments. Class size is limited to 12 participants to ensure personal guidance. Register online at www.claycraftstudio.com at least three days in advance.",
+    "questions": [
+      {
+        "q": "What is included in the $45 registration fee?",
+        "options": ["Free parking", "Clay, tools, kiln firing, and refreshments", "A private tutor", "Take-home studio equipment"],
+        "answer": 1,
+        "evidenceText": "includes clay, tools, kiln firing, and light refreshments"
+      },
+      {
+        "q": "How many people can join each class?",
+        "options": ["Up to 6", "Up to 10", "Up to 12", "Up to 20"],
+        "answer": 2,
+        "evidenceText": "Class size is limited to 12 participants"
+      }
+    ]
+  },
+  {
+    "id": "p7_009",
+    "type": "email",
+    "title": "Conference Room Booking Confirmation",
+    "content": "From: bookings@grandhorizonhotel.com\nTo: jason.lin@solartech.com\nSubject: Conference Room Booking Confirmation\n\nDear Mr. Lin,\nThis email confirms your reservation of the Orchid Ballroom for Friday, November 18, from 8:30 A.M. to 5:00 P.M. A projector, two wireless microphones, and coffee service for 40 guests are included in your package. Please submit your final lunch menu selection by November 10 so our catering team can prepare accordingly.",
+    "questions": [
+      {
+        "q": "How many guests is the coffee service arranged for?",
+        "options": ["20", "30", "40", "50"],
+        "answer": 2,
+        "evidenceText": "coffee service for 40 guests"
+      },
+      {
+        "q": "What must Mr. Lin do by November 10?",
+        "options": ["Pay a deposit", "Confirm the projector model", "Submit the final lunch menu selection", "Check into the hotel"],
+        "answer": 2,
+        "evidenceText": "submit your final lunch menu selection by November 10"
+      }
+    ]
+  },
+  {
+    "id": "p7_010",
+    "type": "notice",
+    "title": "Library Extended Exam Hours",
+    "content": "City Public Library will extend its opening hours from December 1 through December 20 to support students preparing for final exams. During this period, the 3rd floor Quiet Study Zone will remain open until 11:00 P.M., Monday through Friday. Please note that the book checkout desk still closes at 8:00 P.M., though self-checkout machines remain available until closing.",
+    "questions": [
+      {
+        "q": "Why is the library extending its hours?",
+        "options": ["For a book sale", "To support students preparing for final exams", "Because of new staff hiring", "For holiday concerts"],
+        "answer": 1,
+        "evidenceText": "to support students preparing for final exams"
+      },
+      {
+        "q": "What time does the book checkout desk close?",
+        "options": ["7:00 P.M.", "8:00 P.M.", "10:00 P.M.", "11:00 P.M."],
+        "answer": 1,
+        "evidenceText": "the book checkout desk still closes at 8:00 P.M."
+      }
+    ]
+  },
+  {
+    "id": "p7_011",
+    "type": "message",
+    "title": "IT Support Chat",
+    "content": "Amy (9:20 A.M.): Hi IT team, I can't log into the company VPN from my laptop this morning.\nBen (9:22 A.M.): Hi Amy, we upgraded the VPN security certificate last night. Have you restarted your laptop since yesterday?\nAmy (9:23 A.M.): Not yet! I left it in sleep mode overnight.\nBen (9:24 A.M.): Please restart your laptop and reconnect. If it still fails, bring it to Desk B4 on the 3rd floor.",
+    "questions": [
+      {
+        "q": "What happened to the VPN last night?",
+        "options": ["It was shut down permanently", "Its security certificate was upgraded", "Its password expired", "It moved to a new provider"],
+        "answer": 1,
+        "evidenceText": "we upgraded the VPN security certificate last night"
+      },
+      {
+        "q": "What does Ben ask Amy to try first?",
+        "options": ["Reinstall Windows", "Change her email password", "Restart her laptop and reconnect", "Buy a new router"],
+        "answer": 2,
+        "evidenceText": "Please restart your laptop and reconnect"
+      }
+    ]
+  },
+  {
+    "id": "p7_012",
+    "type": "ad",
+    "title": "SwiftClean Express Laundry",
+    "content": "Too busy to do laundry? Let SwiftClean Express handle it! Drop off your business suits or everyday clothes before 10:00 A.M. for same-day service by 6:00 P.M. First-time customers receive free shirt pressing with any dry-cleaning order over $25. We also offer doorstep pickup and delivery within five kilometers of downtown.",
+    "questions": [
+      {
+        "q": "When must clothes be dropped off to get same-day service?",
+        "options": ["Before 8:00 A.M.", "Before 10:00 A.M.", "Before noon", "Before 6:00 P.M."],
+        "answer": 1,
+        "evidenceText": "before 10:00 A.M. for same-day service by 6:00 P.M."
+      },
+      {
+        "q": "What bonus do first-time customers get on orders over $25?",
+        "options": ["50% off", "Free detergent", "Free shirt pressing", "A free laundry bag"],
+        "answer": 2,
+        "evidenceText": "First-time customers receive free shirt pressing"
+      }
+    ]
+  },
+  {
+    "id": "p7_013",
+    "type": "email",
+    "title": "Invitation: Product Feedback Session",
+    "content": "From: research@peakfit.io\nTo: Valued PeakFit Member\nSubject: Invitation: Product Feedback Session\n\nHello,\nWe are testing the next generation of the PeakFit smartwatch and would love your feedback. Join a 45-minute online interview next week to share how you track your daily workouts. As a thank-you, every participant will receive a $30 digital gift card immediately after the session. Slots fill up quickly, so reply to this email with your preferred time by Wednesday.",
+    "questions": [
+      {
+        "q": "How long is the online feedback interview?",
+        "options": ["15 minutes", "30 minutes", "45 minutes", "60 minutes"],
+        "answer": 2,
+        "evidenceText": "a 45-minute online interview"
+      },
+      {
+        "q": "What will participants receive after the session?",
+        "options": ["A free smartwatch", "A $30 digital gift card", "A gym membership", "A discount coupon"],
+        "answer": 1,
+        "evidenceText": "a $30 digital gift card immediately after the session"
+      }
+    ]
+  },
+  {
+    "id": "p7_014",
+    "type": "notice",
+    "title": "Shuttle Bus Schedule Change",
+    "content": "Attention Commuters:\nStarting Monday, April 3, the morning express shuttle from North Metro Station to Tech Park will depart every 15 minutes instead of every 20 minutes between 7:30 A.M. and 9:30 A.M. Passengers must display a valid employee badge when boarding. No food or open beverages are permitted inside the shuttle.",
+    "questions": [
+      {
+        "q": "How often will the morning shuttle run starting April 3?",
+        "options": ["Every 10 minutes", "Every 15 minutes", "Every 20 minutes", "Every 30 minutes"],
+        "answer": 1,
+        "evidenceText": "will depart every 15 minutes instead of every 20 minutes"
+      },
+      {
+        "q": "What must passengers show when boarding?",
+        "options": ["A bus ticket", "A valid employee badge", "A driver's license", "A mobile QR pass"],
+        "answer": 1,
+        "evidenceText": "display a valid employee badge when boarding"
+      }
+    ]
+  },
+  {
+    "id": "p7_015",
+    "type": "email",
+    "title": "Invoice Payment Received",
+    "content": "From: billing@cloudhostpro.com\nTo: accounts@studioleaf.com\nSubject: Invoice #INV-2094 Payment Received\n\nDear Studio Leaf,\nThank you for your payment of $180.00 for your annual web hosting plan (Invoice #INV-2094). Your subscription has been renewed through March 31 of next year. A PDF receipt is attached to this email for your accounting records. If you wish to upgrade your storage capacity at any time, simply log in to your customer dashboard.",
+    "questions": [
+      {
+        "q": "What is the purpose of this email?",
+        "options": ["To request overdue payment", "To confirm a payment was received", "To announce a server outage", "To cancel a subscription"],
+        "answer": 1,
+        "evidenceText": "Thank you for your payment of $180.00"
+      },
+      {
+        "q": "How can the customer upgrade their storage capacity?",
+        "options": ["By calling sales", "By replying to the email", "By logging in to the customer dashboard", "By filling out a paper form"],
+        "answer": 2,
+        "evidenceText": "simply log in to your customer dashboard"
+      }
+    ]
+  }
+]

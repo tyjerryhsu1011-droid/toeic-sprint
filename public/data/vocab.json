@@ -1,0 +1,122 @@
+[
+  {
+    "id": "v001",
+    "word": "application",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "申請；應用程式",
+    "example": "Please submit your application before Friday."
+  },
+  {
+    "id": "v002",
+    "word": "department",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "部門；科系",
+    "example": "She works in the marketing department."
+  },
+  {
+    "id": "v003",
+    "word": "helpful",
+    "pos": "adj.",
+    "suffix": "ful",
+    "meaning": "有幫助的；樂於助人的",
+    "example": "The front desk staff was very helpful."
+  },
+  {
+    "id": "v004",
+    "word": "effective",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "有效的；生效的",
+    "example": "The new policy is effective immediately."
+  },
+  {
+    "id": "v005",
+    "word": "promptly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "迅速地；準時地",
+    "example": "The meeting will begin promptly at 9:00 A.M."
+  },
+  {
+    "id": "v006",
+    "word": "financial",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "財務的；金融的",
+    "example": "The manager reviewed the financial report yesterday."
+  },
+  {
+    "id": "v007",
+    "word": "reservation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "預訂；預約",
+    "example": "I would like to confirm my hotel reservation."
+  },
+  {
+    "id": "v008",
+    "word": "equipment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "設備；器材",
+    "example": "All office equipment must be checked monthly."
+  },
+  {
+    "id": "v009",
+    "word": "successful",
+    "pos": "adj.",
+    "suffix": "ful",
+    "meaning": "成功的",
+    "example": "The product launch was highly successful."
+  },
+  {
+    "id": "v010",
+    "word": "attractive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "有吸引力的；迷人的",
+    "example": "The store offers an attractive discount this weekend."
+  },
+  {
+    "id": "v011",
+    "word": "carefully",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "仔細地；小心地",
+    "example": "Please read the contract carefully before signing."
+  },
+  {
+    "id": "v012",
+    "word": "annual",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "每年的；年度的",
+    "example": "Our annual conference will be held in Taipei."
+  },
+  {
+    "id": "v013",
+    "word": "confirmation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "確認；確認函",
+    "example": "You will receive an email confirmation shortly."
+  },
+  {
+    "id": "v014",
+    "word": "agreement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "協議；合約",
+    "example": "Both companies signed the rental agreement."
+  },
+  {
+    "id": "v015",
+    "word": "professional",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "專業的；職業的",
+    "example": "Our team provides professional customer service."
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "p5_001",
+    "sentence": "The manager reviewed the ___ report yesterday.",
+    "options": ["finance", "financial", "financially", "finances"],
+    "answer": 1,
+    "tip": "the ___ 名詞(report) 中間填形容詞，選 -al 結尾的 financial。"
+  },
+  {
+    "id": "p5_002",
+    "sentence": "Please complete the ___ form and return it to HR.",
+    "options": ["apply", "applicant", "application", "applied"],
+    "answer": 2,
+    "tip": "application form 為固定名詞搭配「申請表」，選 -tion 結尾。"
+  },
+  {
+    "id": "p5_003",
+    "sentence": "Ms. Lin spoke ___ during the client presentation.",
+    "options": ["clear", "clearly", "clarity", "clearing"],
+    "answer": 1,
+    "tip": "動詞(spoke) 後面修飾動作要填副詞，選 -ly 結尾的 clearly。"
+  },
+  {
+    "id": "p5_004",
+    "sentence": "The new software update is very ___ for our sales team.",
+    "options": ["help", "helped", "helpful", "helpfully"],
+    "answer": 2,
+    "tip": "be動詞 + very ___ 後面填形容詞，選 -ful 結尾的 helpful。"
+  },
+  {
+    "id": "p5_005",
+    "sentence": "We need to make a quick ___ about the venue.",
+    "options": ["decide", "decisive", "decision", "decidedly"],
+    "answer": 2,
+    "tip": "a + 形容詞(quick) + ___ 必接名詞，選 -sion 結尾的 decision。"
+  },
+  {
+    "id": "p5_006",
+    "sentence": "All employees must arrive ___ for the safety training.",
+    "options": ["prompt", "promptly", "promptness", "prompted"],
+    "answer": 1,
+    "tip": "修飾動詞 arrive（準時到達）要填副詞，選 -ly 結尾的 promptly。"
+  },
+  {
+    "id": "p5_007",
+    "sentence": "The company announced an ___ in employee benefits.",
+    "options": ["improve", "improved", "improving", "improvement"],
+    "answer": 3,
+    "tip": "冠詞 an ___ 後面一定要接名詞，選 -ment 結尾的 improvement。"
+  },
+  {
+    "id": "p5_008",
+    "sentence": "Mr. Chen is a highly ___ project director.",
+    "options": ["effect", "effective", "effectively", "effectiveness"],
+    "answer": 1,
+    "tip": "副詞(highly) ___ 名詞(project director) 中間填形容詞，選 -ive 結尾。"
+  },
+  {
+    "id": "p5_009",
+    "sentence": "Customers should inspect their orders ___ upon delivery.",
+    "options": ["care", "careful", "carefully", "carefulness"],
+    "answer": 2,
+    "tip": "完整句（inspect their orders）後方補修飾動作，填副詞 carefully。"
+  },
+  {
+    "id": "p5_010",
+    "sentence": "Our ___ budget meeting will take place next Monday.",
+    "options": ["annual", "annually", "annuals", "annuity"],
+    "answer": 0,
+    "tip": "所有格(Our) ___ 名詞(budget meeting) 中間填形容詞，選 -al 結尾的 annual。"
+  },
+  {
+    "id": "p5_011",
+    "sentence": "Thank you for your ___ with the schedule change.",
+    "options": ["cooperate", "cooperative", "cooperation", "cooperatively"],
+    "answer": 2,
+    "tip": "所有格(your) ___ 介系詞(with) 中間填名詞，選 -tion 結尾的 cooperation。"
+  },
+  {
+    "id": "p5_012",
+    "sentence": "The marketing campaign was ___ in attracting younger buyers.",
+    "options": ["succeed", "success", "successful", "successfully"],
+    "answer": 2,
+    "tip": "be動詞(was) 後面接形容詞補語，選 -ful 結尾的 successful。"
+  },
+  {
+    "id": "p5_013",
+    "sentence": "Please send your ___ by Friday to reserve a seat.",
+    "options": ["confirm", "confirmed", "confirming", "confirmation"],
+    "answer": 3,
+    "tip": "所有格(your) 後面必接名詞，選 -tion 結尾的 confirmation。"
+  },
+  {
+    "id": "p5_014",
+    "sentence": "The downtown hotel offers ___ rates for business travelers.",
+    "options": ["attract", "attractive", "attractively", "attraction"],
+    "answer": 1,
+    "tip": "動詞(offers) ___ 名詞(rates) 中間填形容詞修飾名詞，選 -ive 結尾。"
+  },
+  {
+    "id": "p5_015",
+    "sentence": "The repair technician fixed the printer ___ than expected.",
+    "options": ["quick", "quicker", "quickly", "quickness"],
+    "answer": 1,
+    "tip": "看到後方有 than 立刻鎖定比較級，選 quicker（口語與多益皆常考 -er + than）。"
+  }
+]
