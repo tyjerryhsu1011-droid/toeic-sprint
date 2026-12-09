@@ -13,9 +13,9 @@
 - `.github/workflows/deploy.yml`：推送至 `main` 後自動執行 `npm ci`、`npm run build` 並部署至 GitHub Pages。
 
 ## 3. 目前狀態
-- 第一階段主程式與初始 15 筆範例教材（單字／Part 5／Part 7）皆已建置完成。
-- 已通過 `tsc -b && vite build` 零錯誤編譯，且輸出含 PWA manifest 與 Service Worker。
-- GitHub 公開倉庫 `toeic-sprint` 與 GitHub Pages（`GitHub Actions` 來源）已設定完成。
+- 第一、二、三階段皆已完成並部署上線：主程式 PWA、`vocab.json`（600 個不重複高頻單字）、`part5.json`（150 題詞性與文法秒殺題）、`part7.json`（15 篇短文／30 題）。
+- 已通過 `tsc -b && vite build` 零錯誤編譯與 GitHub Actions 自動部署驗證。
+- GitHub 公開倉庫 `toeic-sprint` 與 GitHub Pages（`GitHub Actions` 來源）運作正常。
 
 ## 4. 紅線與已知的坑
 - **子路徑部署**：`vite.config.ts` 必須維持 `base: '/toeic-sprint/'`，所有 `public/data/*.json` 讀取一律經由 `import.meta.env.BASE_URL` 拼接，禁止寫死 `/data/...`。
@@ -24,8 +24,8 @@
 - **Windows PowerShell**：執行 npm 請使用 `npm.cmd`，避免觸發 `npm.ps1` 執行原則阻擋。
 
 ## 5. 下一步
-- 依第二階段規劃將 `public/data/vocab.json` 批次擴充至 600 個高頻單字。
-- 依第三階段規劃將 `public/data/part5.json` 批次擴充至 150 題詞性與文法秒殺題。
+- 依實際刷題體感持續擴充 Part 7 短文題庫或微調單字複習排程。
 
 ## 6. 近期變更
+- 2026-12-09：完成第二、三階段題庫擴充（600 個核心單字、150 題 Part 5 秒殺題）並自動部署更新。
 - 2026-12-09：完成 GitHub 倉庫與 Pages（GitHub Actions）設定，建置 TOEIC-400 Sprint 第一階段 PWA 主程式與初始題庫。

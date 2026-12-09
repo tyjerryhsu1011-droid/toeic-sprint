@@ -2,106 +2,1801 @@
   {
     "id": "p5_001",
     "sentence": "The manager reviewed the ___ report yesterday.",
-    "options": ["finance", "financial", "financially", "finances"],
+    "options": [
+      "finance",
+      "financial",
+      "financially",
+      "finances"
+    ],
     "answer": 1,
     "tip": "the ___ 名詞(report) 中間填形容詞，選 -al 結尾的 financial。"
   },
   {
     "id": "p5_002",
     "sentence": "Please complete the ___ form and return it to HR.",
-    "options": ["apply", "applicant", "application", "applied"],
+    "options": [
+      "apply",
+      "applicant",
+      "application",
+      "applied"
+    ],
     "answer": 2,
     "tip": "application form 為固定名詞搭配「申請表」，選 -tion 結尾。"
   },
   {
     "id": "p5_003",
     "sentence": "Ms. Lin spoke ___ during the client presentation.",
-    "options": ["clear", "clearly", "clarity", "clearing"],
+    "options": [
+      "clear",
+      "clearly",
+      "clarity",
+      "clearing"
+    ],
     "answer": 1,
     "tip": "動詞(spoke) 後面修飾動作要填副詞，選 -ly 結尾的 clearly。"
   },
   {
     "id": "p5_004",
     "sentence": "The new software update is very ___ for our sales team.",
-    "options": ["help", "helped", "helpful", "helpfully"],
+    "options": [
+      "help",
+      "helped",
+      "helpful",
+      "helpfully"
+    ],
     "answer": 2,
     "tip": "be動詞 + very ___ 後面填形容詞，選 -ful 結尾的 helpful。"
   },
   {
     "id": "p5_005",
     "sentence": "We need to make a quick ___ about the venue.",
-    "options": ["decide", "decisive", "decision", "decidedly"],
+    "options": [
+      "decide",
+      "decisive",
+      "decision",
+      "decidedly"
+    ],
     "answer": 2,
     "tip": "a + 形容詞(quick) + ___ 必接名詞，選 -sion 結尾的 decision。"
   },
   {
     "id": "p5_006",
     "sentence": "All employees must arrive ___ for the safety training.",
-    "options": ["prompt", "promptly", "promptness", "prompted"],
+    "options": [
+      "prompt",
+      "promptly",
+      "promptness",
+      "prompted"
+    ],
     "answer": 1,
     "tip": "修飾動詞 arrive（準時到達）要填副詞，選 -ly 結尾的 promptly。"
   },
   {
     "id": "p5_007",
     "sentence": "The company announced an ___ in employee benefits.",
-    "options": ["improve", "improved", "improving", "improvement"],
+    "options": [
+      "improve",
+      "improved",
+      "improving",
+      "improvement"
+    ],
     "answer": 3,
     "tip": "冠詞 an ___ 後面一定要接名詞，選 -ment 結尾的 improvement。"
   },
   {
     "id": "p5_008",
     "sentence": "Mr. Chen is a highly ___ project director.",
-    "options": ["effect", "effective", "effectively", "effectiveness"],
+    "options": [
+      "effect",
+      "effective",
+      "effectively",
+      "effectiveness"
+    ],
     "answer": 1,
     "tip": "副詞(highly) ___ 名詞(project director) 中間填形容詞，選 -ive 結尾。"
   },
   {
     "id": "p5_009",
     "sentence": "Customers should inspect their orders ___ upon delivery.",
-    "options": ["care", "careful", "carefully", "carefulness"],
+    "options": [
+      "care",
+      "careful",
+      "carefully",
+      "carefulness"
+    ],
     "answer": 2,
     "tip": "完整句（inspect their orders）後方補修飾動作，填副詞 carefully。"
   },
   {
     "id": "p5_010",
     "sentence": "Our ___ budget meeting will take place next Monday.",
-    "options": ["annual", "annually", "annuals", "annuity"],
+    "options": [
+      "annual",
+      "annually",
+      "annuals",
+      "annuity"
+    ],
     "answer": 0,
     "tip": "所有格(Our) ___ 名詞(budget meeting) 中間填形容詞，選 -al 結尾的 annual。"
   },
   {
     "id": "p5_011",
     "sentence": "Thank you for your ___ with the schedule change.",
-    "options": ["cooperate", "cooperative", "cooperation", "cooperatively"],
+    "options": [
+      "cooperate",
+      "cooperative",
+      "cooperation",
+      "cooperatively"
+    ],
     "answer": 2,
     "tip": "所有格(your) ___ 介系詞(with) 中間填名詞，選 -tion 結尾的 cooperation。"
   },
   {
     "id": "p5_012",
     "sentence": "The marketing campaign was ___ in attracting younger buyers.",
-    "options": ["succeed", "success", "successful", "successfully"],
+    "options": [
+      "succeed",
+      "success",
+      "successful",
+      "successfully"
+    ],
     "answer": 2,
     "tip": "be動詞(was) 後面接形容詞補語，選 -ful 結尾的 successful。"
   },
   {
     "id": "p5_013",
     "sentence": "Please send your ___ by Friday to reserve a seat.",
-    "options": ["confirm", "confirmed", "confirming", "confirmation"],
+    "options": [
+      "confirm",
+      "confirmed",
+      "confirming",
+      "confirmation"
+    ],
     "answer": 3,
     "tip": "所有格(your) 後面必接名詞，選 -tion 結尾的 confirmation。"
   },
   {
     "id": "p5_014",
     "sentence": "The downtown hotel offers ___ rates for business travelers.",
-    "options": ["attract", "attractive", "attractively", "attraction"],
+    "options": [
+      "attract",
+      "attractive",
+      "attractively",
+      "attraction"
+    ],
     "answer": 1,
     "tip": "動詞(offers) ___ 名詞(rates) 中間填形容詞修飾名詞，選 -ive 結尾。"
   },
   {
     "id": "p5_015",
     "sentence": "The repair technician fixed the printer ___ than expected.",
-    "options": ["quick", "quicker", "quickly", "quickness"],
+    "options": [
+      "quick",
+      "quicker",
+      "quickly",
+      "quickness"
+    ],
     "answer": 1,
     "tip": "看到後方有 than 立刻鎖定比較級，選 quicker（口語與多益皆常考 -er + than）。"
+  },
+  {
+    "id": "p5_016",
+    "sentence": "The manager gave her ___ to start the new marketing campaign immediately.",
+    "options": [
+      "approve",
+      "approvingly",
+      "approval",
+      "approved"
+    ],
+    "answer": 2,
+    "tip": "所有格 her 後面要接名詞，選 -al 結尾的名詞 approval（批准）。"
+  },
+  {
+    "id": "p5_017",
+    "sentence": "All employees must wear ___ shoes while working in the warehouse.",
+    "options": [
+      "protectively",
+      "protection",
+      "protective",
+      "protect"
+    ],
+    "answer": 2,
+    "tip": "空格在名詞 shoes 前面作修飾，選 -ive 結尾的形容詞 protective（防護的）。"
+  },
+  {
+    "id": "p5_018",
+    "sentence": "The technician fixed the network issue ___ before the meeting began.",
+    "options": [
+      "efficiency",
+      "efficiently",
+      "efficiencies",
+      "efficient"
+    ],
+    "answer": 1,
+    "tip": "完整子句（主詞＋動詞＋受詞）後修飾動作 fixed，選 -ly 副詞 efficiently（有效率地）。"
+  },
+  {
+    "id": "p5_019",
+    "sentence": "Please ___ your travel receipts to the accounting department by Friday.",
+    "options": [
+      "submit",
+      "submission",
+      "submissive",
+      "submissively"
+    ],
+    "answer": 0,
+    "tip": "祈使句 Please 後面必接原形動詞，選動詞 submit（提交）。"
+  },
+  {
+    "id": "p5_020",
+    "sentence": "The hotel received high praise for its ___ customer service.",
+    "options": [
+      "exception",
+      "except",
+      "exceptionally",
+      "exceptional"
+    ],
+    "answer": 3,
+    "tip": "所有格 its 與名詞片語 customer service 之間要填形容詞，選 exceptional（傑出的）。"
+  },
+  {
+    "id": "p5_021",
+    "sentence": "Sales of our electric bicycles increased ___ during the second quarter.",
+    "options": [
+      "significant",
+      "signify",
+      "significantly",
+      "significance"
+    ],
+    "answer": 2,
+    "tip": "空格修飾不及物動詞 increased，選 -ly 副詞 significantly（顯著地）。"
+  },
+  {
+    "id": "p5_022",
+    "sentence": "We need to find a ___ solution to reduce our monthly shipping costs.",
+    "options": [
+      "creative",
+      "create",
+      "creation",
+      "creatively"
+    ],
+    "answer": 0,
+    "tip": "冠詞 a 與名詞 solution 之間要填形容詞，選 creative（有創意的）。"
+  },
+  {
+    "id": "p5_023",
+    "sentence": "The board announced the ___ of a new branch office in Osaka.",
+    "options": [
+      "establishment",
+      "establish",
+      "established",
+      "establishes"
+    ],
+    "answer": 0,
+    "tip": "the ___ of 結構中間必放名詞，選 -ment 結尾的名詞 establishment（設立）。"
+  },
+  {
+    "id": "p5_024",
+    "sentence": "Visitors should read the safety instructions ___ before entering the lab.",
+    "options": [
+      "thorough",
+      "more thorough",
+      "thoroughness",
+      "thoroughly"
+    ],
+    "answer": 3,
+    "tip": "完整子句後修飾動詞 read，選 -ly 副詞 thoroughly（徹底地）。"
+  },
+  {
+    "id": "p5_025",
+    "sentence": "The training workshop will ___ new staff for their daily duties.",
+    "options": [
+      "preparation",
+      "preparatory",
+      "prepare",
+      "prepared"
+    ],
+    "answer": 2,
+    "tip": "助動詞 will 後面必接原形動詞，選動詞 prepare（準備）。"
+  },
+  {
+    "id": "p5_026",
+    "sentence": "Ms. Sato made a generous ___ to the local community library.",
+    "options": [
+      "donation",
+      "donate",
+      "donated",
+      "donating"
+    ],
+    "answer": 0,
+    "tip": "冠詞＋形容詞（a generous）後面必接單數名詞，選 -tion 結尾的名詞 donation（捐款）。"
+  },
+  {
+    "id": "p5_027",
+    "sentence": "The software update is ___ compatible with all modern operating systems.",
+    "options": [
+      "completion",
+      "completely",
+      "complete",
+      "completed"
+    ],
+    "answer": 1,
+    "tip": "空格修飾後面的形容詞 compatible，修飾形容詞要用副詞 completely（完全地）。"
+  },
+  {
+    "id": "p5_028",
+    "sentence": "The CEO delivered an ___ speech at the company anniversary dinner.",
+    "options": [
+      "impressive",
+      "impress",
+      "impressively",
+      "impression"
+    ],
+    "answer": 0,
+    "tip": "冠詞 an 與名詞 speech 之間要填形容詞，選 -ive 結尾的 impressive（令人印象深刻的）。"
+  },
+  {
+    "id": "p5_029",
+    "sentence": "Our team will ___ the client feedback and update the design next week.",
+    "options": [
+      "analysis",
+      "analytically",
+      "analyze",
+      "analytic"
+    ],
+    "answer": 2,
+    "tip": "助動詞 will 後面必接原形動詞，選動詞 analyze（分析）。"
+  },
+  {
+    "id": "p5_030",
+    "sentence": "The museum requires an advance ___ for groups of more than ten people.",
+    "options": [
+      "reserved",
+      "reservation",
+      "reserve",
+      "reserves"
+    ],
+    "answer": 1,
+    "tip": "冠詞＋形容詞（an advance）後面必接單數名詞，選 -tion 結尾的名詞 reservation（預約）。"
+  },
+  {
+    "id": "p5_031",
+    "sentence": "All confidential documents must be stored ___ in the locked cabinet.",
+    "options": [
+      "security",
+      "securely",
+      "secured",
+      "secure"
+    ],
+    "answer": 1,
+    "tip": "被動語態 be stored 後修飾動詞動作，選 -ly 副詞 securely（安全地）。"
+  },
+  {
+    "id": "p5_032",
+    "sentence": "The new coffee machine is very ___ and easy for everyone to clean.",
+    "options": [
+      "reliable",
+      "rely",
+      "reliance",
+      "reliably"
+    ],
+    "answer": 0,
+    "tip": "be 動詞＋副詞 very 後面要接形容詞，選 -able 結尾的 reliable（可靠的）。"
+  },
+  {
+    "id": "p5_033",
+    "sentence": "Thank you for your active ___ in this morning's planning session.",
+    "options": [
+      "participation",
+      "participate",
+      "participating",
+      "participated"
+    ],
+    "answer": 0,
+    "tip": "所有格＋形容詞（your active）後面必接名詞，選 -tion 結尾的 participation（參與）。"
+  },
+  {
+    "id": "p5_034",
+    "sentence": "The delivery van arrived ___ late due to heavy highway traffic.",
+    "options": [
+      "slight",
+      "slightly",
+      "slightness",
+      "slighted"
+    ],
+    "answer": 1,
+    "tip": "空格修飾後面的副詞 late，修飾副詞要用副詞 slightly（稍微地）。"
+  },
+  {
+    "id": "p5_035",
+    "sentence": "The company plans to ___ its product line to include home appliances.",
+    "options": [
+      "expansion",
+      "expansive",
+      "expand",
+      "expansively"
+    ],
+    "answer": 2,
+    "tip": "不定詞 to 後面必接原形動詞，選動詞 expand（擴展）。"
+  },
+  {
+    "id": "p5_036",
+    "sentence": "Customers expressed high ___ with the speed of the online checkout.",
+    "options": [
+      "satisfied",
+      "satisfaction",
+      "satisfactory",
+      "satisfy"
+    ],
+    "answer": 1,
+    "tip": "形容詞 high 後面要接名詞當受詞，選 -tion 結尾的名詞 satisfaction（滿意度）。"
+  },
+  {
+    "id": "p5_037",
+    "sentence": "The conference room is ___ decorated with fresh flowers for the guests.",
+    "options": [
+      "beautifully",
+      "beauty",
+      "beautify",
+      "beautiful"
+    ],
+    "answer": 0,
+    "tip": "be 動詞與過去分詞 decorated 之間放副詞修飾動詞，選 beautifully（美麗地）。"
+  },
+  {
+    "id": "p5_038",
+    "sentence": "We are looking for a ___ candidate who can manage multiple accounts.",
+    "options": [
+      "dependence",
+      "depend",
+      "dependable",
+      "dependably"
+    ],
+    "answer": 2,
+    "tip": "冠詞 a 與名詞 candidate 之間要填形容詞，選 -able 結尾的 dependable（值得信賴的）。"
+  },
+  {
+    "id": "p5_039",
+    "sentence": "The supervisor offered valuable ___ on how to organize the files.",
+    "options": [
+      "advice",
+      "advisable",
+      "advise",
+      "advisably"
+    ],
+    "answer": 0,
+    "tip": "形容詞 valuable 後面要接不可數名詞，選名詞 advice（建議；advise 是動詞）。"
+  },
+  {
+    "id": "p5_040",
+    "sentence": "The committee will ___ the final schedule at tomorrow's meeting.",
+    "options": [
+      "finality",
+      "finalize",
+      "final",
+      "finally"
+    ],
+    "answer": 1,
+    "tip": "助動詞 will 後面必接原形動詞，選 -ize 結尾的動詞 finalize（定案）。"
+  },
+  {
+    "id": "p5_041",
+    "sentence": "Mr. Kim answered every question from the reporters very ___.",
+    "options": [
+      "politeness",
+      "more polite",
+      "politely",
+      "polite"
+    ],
+    "answer": 2,
+    "tip": "完整子句後修飾動詞 answered，very 後接副詞 politely（有禮貌地）。"
+  },
+  {
+    "id": "p5_042",
+    "sentence": "The brochure provides ___ information about all local bus routes.",
+    "options": [
+      "details",
+      "detailed",
+      "detailing",
+      "detail"
+    ],
+    "answer": 1,
+    "tip": "空格在不可數名詞 information 前作修飾，選形容詞 detailed（詳細的）。"
+  },
+  {
+    "id": "p5_043",
+    "sentence": "Proper ___ of office equipment can prevent costly breakdowns.",
+    "options": [
+      "maintaining",
+      "maintained",
+      "maintenance",
+      "maintain"
+    ],
+    "answer": 2,
+    "tip": "形容詞 Proper 後＋of 前必放名詞當主詞，選 -ance 結尾的名詞 maintenance（保養）。"
+  },
+  {
+    "id": "p5_044",
+    "sentence": "The downtown store is ___ located right across from the subway station.",
+    "options": [
+      "conveniences",
+      "conveniently",
+      "convenience",
+      "convenient"
+    ],
+    "answer": 1,
+    "tip": "be 動詞與過去分詞 located 之間放副詞，選 conveniently（便利地）。"
+  },
+  {
+    "id": "p5_045",
+    "sentence": "Please ___ the attached contract and return a signed copy today.",
+    "options": [
+      "review",
+      "reviewing",
+      "reviewer",
+      "reviewable"
+    ],
+    "answer": 0,
+    "tip": "祈使句 Please 後面必接原形動詞，選動詞 review（審閱）。"
+  },
+  {
+    "id": "p5_046",
+    "sentence": "The airline apologized for the sudden ___ of Flight 402.",
+    "options": [
+      "cancel",
+      "canceling",
+      "canceled",
+      "cancellation"
+    ],
+    "answer": 3,
+    "tip": "the＋形容詞 sudden 後與 of 前必接名詞，選 -tion 結尾的名詞 cancellation（取消）。"
+  },
+  {
+    "id": "p5_047",
+    "sentence": "Her presentation was extremely ___ and kept the audience engaged.",
+    "options": [
+      "information",
+      "inform",
+      "informative",
+      "informatively"
+    ],
+    "answer": 2,
+    "tip": "be 動詞＋副詞 extremely 後面要接形容詞，選 -ive 結尾的 informative（資訊豐富的）。"
+  },
+  {
+    "id": "p5_048",
+    "sentence": "The accounting clerk checked all the invoice numbers ___.",
+    "options": [
+      "accurately",
+      "accuracies",
+      "accurate",
+      "accuracy"
+    ],
+    "answer": 0,
+    "tip": "完整子句後修飾動詞 checked，選 -ly 副詞 accurately（準確地）。"
+  },
+  {
+    "id": "p5_049",
+    "sentence": "Mr. Cho received an official ___ to speak at the international trade forum.",
+    "options": [
+      "inviting",
+      "invite",
+      "invitation",
+      "invited"
+    ],
+    "answer": 2,
+    "tip": "冠詞＋形容詞（an official）後面必接單數名詞，選 -tion 結尾的名詞 invitation（邀請）。"
+  },
+  {
+    "id": "p5_050",
+    "sentence": "This restaurant is famous for its ___ seafood and warm atmosphere.",
+    "options": [
+      "freshness",
+      "freshly",
+      "freshen",
+      "fresh"
+    ],
+    "answer": 3,
+    "tip": "所有格 its 與名詞 seafood 之間要填形容詞，選 fresh（新鮮的）。"
+  },
+  {
+    "id": "p5_051",
+    "sentence": "The updated policy will ___ affect all part-time workers next month.",
+    "options": [
+      "directive",
+      "direct",
+      "direction",
+      "directly"
+    ],
+    "answer": 3,
+    "tip": "助動詞 will 與原形動詞 affect 之間夾副詞修飾動作，選 directly（直接地）。"
+  },
+  {
+    "id": "p5_052",
+    "sentence": "We must ___ our energy consumption to meet the green target.",
+    "options": [
+      "reduction",
+      "reduce",
+      "reductive",
+      "reduced"
+    ],
+    "answer": 1,
+    "tip": "助動詞 must 後面必接原形動詞，選動詞 reduce（減少）。"
+  },
+  {
+    "id": "p5_053",
+    "sentence": "There has been a noticeable ___ in web traffic since the redesign.",
+    "options": [
+      "growing",
+      "growth",
+      "grown",
+      "grow"
+    ],
+    "answer": 1,
+    "tip": "冠詞＋形容詞（a noticeable）後面必接名詞，選名詞 growth（成長）。"
+  },
+  {
+    "id": "p5_054",
+    "sentence": "The guest speaker gave a very ___ talk about renewable energy.",
+    "options": [
+      "inspire",
+      "inspiring",
+      "inspiringly",
+      "inspiration"
+    ],
+    "answer": 1,
+    "tip": "a very 與名詞 talk 之間要填形容詞，修飾事物令人振奮選 inspiring（鼓舞人心的）。"
+  },
+  {
+    "id": "p5_055",
+    "sentence": "The flight attendant greeted every passenger ___ at the cabin door.",
+    "options": [
+      "warm",
+      "warmly",
+      "warmer",
+      "warmth"
+    ],
+    "answer": 1,
+    "tip": "完整子句後修飾動詞 greeted，選 -ly 副詞 warmly（熱情地）。"
+  },
+  {
+    "id": "p5_056",
+    "sentence": "The city council granted ___ to build a new pedestrian bridge.",
+    "options": [
+      "permissive",
+      "permissively",
+      "permission",
+      "permit"
+    ],
+    "answer": 2,
+    "tip": "動詞 granted 後接不可數名詞受詞（前無冠詞），選 -sion 結尾的名詞 permission（許可）。"
+  },
+  {
+    "id": "p5_057",
+    "sentence": "All participants should be ___ dressed for the formal awards banquet.",
+    "options": [
+      "appropriately",
+      "appropriate",
+      "appropriateness",
+      "inappropriate"
+    ],
+    "answer": 0,
+    "tip": "be 動詞與過去分詞 dressed 之間放副詞修飾狀態，選 appropriately（得體地）。"
+  },
+  {
+    "id": "p5_058",
+    "sentence": "The new vacuum cleaner has a very ___ motor that picks up dust easily.",
+    "options": [
+      "power",
+      "powerfully",
+      "powers",
+      "powerful"
+    ],
+    "answer": 3,
+    "tip": "a very 與名詞 motor 之間要填形容詞，選 -ful 結尾的 powerful（強效的）。"
+  },
+  {
+    "id": "p5_059",
+    "sentence": "You can ___ the brightness of the screen using the side buttons.",
+    "options": [
+      "adjustment",
+      "adjustably",
+      "adjust",
+      "adjustable"
+    ],
+    "answer": 2,
+    "tip": "助動詞 can 後面必接原形動詞，選動詞 adjust（調整）。"
+  },
+  {
+    "id": "p5_060",
+    "sentence": "The company offers generous ___ for employees who relocate overseas.",
+    "options": [
+      "compensated",
+      "compensatory",
+      "compensation",
+      "compensate"
+    ],
+    "answer": 2,
+    "tip": "形容詞 generous 後面要接名詞當受詞，選 -tion 結尾的名詞 compensation（補償／津貼）。"
+  },
+  {
+    "id": "p5_061",
+    "sentence": "Ms. Park is a ___ skilled architect with fifteen years of experience.",
+    "options": [
+      "height",
+      "heighten",
+      "high",
+      "highly"
+    ],
+    "answer": 3,
+    "tip": "空格修飾後面的形容詞 skilled，修飾形容詞要用副詞 highly（高度地）。"
+  },
+  {
+    "id": "p5_062",
+    "sentence": "The hotel lobby looks remarkably ___ after the recent renovation.",
+    "options": [
+      "spacious",
+      "spaciousness",
+      "spaciously",
+      "space"
+    ],
+    "answer": 0,
+    "tip": "連綴動詞 looks＋副詞 remarkably 後面要接形容詞，選 -ous 結尾的 spacious（寬敞的）。"
+  },
+  {
+    "id": "p5_063",
+    "sentence": "Please provide a clear ___ of the issue you encountered on our site.",
+    "options": [
+      "descriptively",
+      "describe",
+      "descriptive",
+      "description"
+    ],
+    "answer": 3,
+    "tip": "冠詞＋形容詞（a clear）後面必接單數名詞，選 -tion 結尾的名詞 description（描述）。"
+  },
+  {
+    "id": "p5_064",
+    "sentence": "The interns ___ organized all the client folders in alphabetical order.",
+    "options": [
+      "neat",
+      "neatness",
+      "neater",
+      "neatly"
+    ],
+    "answer": 3,
+    "tip": "主詞與動詞 organized 之間夾副詞修飾動作，選 neatly（整齊地）。"
+  },
+  {
+    "id": "p5_065",
+    "sentence": "The store manager hopes to ___ more young shoppers this holiday season.",
+    "options": [
+      "persuasive",
+      "persuasion",
+      "persuade",
+      "persuasively"
+    ],
+    "answer": 2,
+    "tip": "不定詞 to 後面必接原形動詞，選動詞 persuade（說服）。"
+  },
+  {
+    "id": "p5_066",
+    "sentence": "Regular backups are ___ for protecting important company records.",
+    "options": [
+      "essence",
+      "essential",
+      "essentially",
+      "essentials"
+    ],
+    "answer": 1,
+    "tip": "be 動詞 are 後面接形容詞作主詞補語，選 -al 結尾的 essential（必要的）。"
+  },
+  {
+    "id": "p5_067",
+    "sentence": "The travel agency sent a detailed ___ for our upcoming trip to Kyoto.",
+    "options": [
+      "proposed",
+      "proposing",
+      "proposal",
+      "propose"
+    ],
+    "answer": 2,
+    "tip": "冠詞＋形容詞（a detailed）後面必接名詞，選 -al 結尾的名詞 proposal（提案）。"
+  },
+  {
+    "id": "p5_068",
+    "sentence": "The factory operates ___ twenty-four hours a day to meet demand.",
+    "options": [
+      "continue",
+      "continuation",
+      "continuous",
+      "continuously"
+    ],
+    "answer": 3,
+    "tip": "空格修飾不及物動詞 operates，選 -ly 副詞 continuously（持續地）。"
+  },
+  {
+    "id": "p5_069",
+    "sentence": "Our supplier guarantees the timely ___ of all raw materials.",
+    "options": [
+      "deliverable",
+      "delivery",
+      "delivered",
+      "deliver"
+    ],
+    "answer": 1,
+    "tip": "the＋形容詞 timely 後與 of 前必放名詞，選 -y 結尾的名詞 delivery（運送）。"
+  },
+  {
+    "id": "p5_070",
+    "sentence": "The seminar provides very ___ tips for managing stress in the workplace.",
+    "options": [
+      "practical",
+      "practices",
+      "practice",
+      "practically"
+    ],
+    "answer": 0,
+    "tip": "副詞 very 後面與名詞 tips 之間必填形容詞，選 -al 結尾的 practical（實用的）。"
+  },
+  {
+    "id": "p5_071",
+    "sentence": "The new receptionist handles incoming phone calls very ___.",
+    "options": [
+      "professional",
+      "profession",
+      "professionalism",
+      "professionally"
+    ],
+    "answer": 3,
+    "tip": "完整子句後修飾動詞 handles，very 後接副詞 professionally（專業地）。"
+  },
+  {
+    "id": "p5_072",
+    "sentence": "The laboratory needs to ___ the water samples before issuing a report.",
+    "options": [
+      "verify",
+      "verifiable",
+      "verification",
+      "verified"
+    ],
+    "answer": 0,
+    "tip": "不定詞 to 後面必接原形動詞，選動詞 verify（驗證）。"
+  },
+  {
+    "id": "p5_073",
+    "sentence": "A full ___ of the damaged merchandise will be sent free of charge.",
+    "options": [
+      "replacement",
+      "replaceable",
+      "replaced",
+      "replace"
+    ],
+    "answer": 0,
+    "tip": "冠詞＋形容詞（A full）後面與 of 前面必接名詞，選 -ment 名詞 replacement（替換品）。"
+  },
+  {
+    "id": "p5_074",
+    "sentence": "The mountain resort is particularly ___ during the autumn leaf season.",
+    "options": [
+      "popularize",
+      "popular",
+      "popularity",
+      "popularly"
+    ],
+    "answer": 1,
+    "tip": "be 動詞＋副詞 particularly 後面要接形容詞，選 popular（受歡迎的）。"
+  },
+  {
+    "id": "p5_075",
+    "sentence": "Staff members should notify their supervisor ___ if they feel unwell.",
+    "options": [
+      "more immediate",
+      "immediately",
+      "immediacy",
+      "immediate"
+    ],
+    "answer": 1,
+    "tip": "完整子句後修飾動詞 notify，選 -ly 副詞 immediately（立即地）。"
+  },
+  {
+    "id": "p5_076",
+    "sentence": "The charity event raised a ___ amount of money for children's hospitals.",
+    "options": [
+      "consider",
+      "considerable",
+      "considerably",
+      "consideration"
+    ],
+    "answer": 1,
+    "tip": "冠詞 a 與名詞 amount 之間要填形容詞，選 -able 結尾的 considerable（相當大的）。"
+  },
+  {
+    "id": "p5_077",
+    "sentence": "Good ___ between departments helps prevent delays in production.",
+    "options": [
+      "communication",
+      "communicate",
+      "communicative",
+      "communicatively"
+    ],
+    "answer": 0,
+    "tip": "形容詞 Good 後面要接名詞當主詞，選 -tion 結尾的名詞 communication（溝通）。"
+  },
+  {
+    "id": "p5_078",
+    "sentence": "The architect kept the ___ wooden ceiling during the building renovation.",
+    "options": [
+      "origin",
+      "originate",
+      "originally",
+      "original"
+    ],
+    "answer": 3,
+    "tip": "冠詞 the 與名詞片語 wooden ceiling 之間要填形容詞，選 -al 結尾的 original（原有的）。"
+  },
+  {
+    "id": "p5_079",
+    "sentence": "The company will ___ a new bonus program for top performers in June.",
+    "options": [
+      "introduce",
+      "introduction",
+      "introduced",
+      "introductory"
+    ],
+    "answer": 0,
+    "tip": "助動詞 will 後面必接原形動詞，選動詞 introduce（推出／引進）。"
+  },
+  {
+    "id": "p5_080",
+    "sentence": "The museum's permanent ___ includes paintings from the nineteenth century.",
+    "options": [
+      "collect",
+      "collectively",
+      "collection",
+      "collective"
+    ],
+    "answer": 2,
+    "tip": "所有格＋形容詞（museum's permanent）後面必接名詞當主詞，選 collection（館藏）。"
+  },
+  {
+    "id": "p5_081",
+    "sentence": "Ms. Tanaka forgot to bring ___ laptop to the client presentation.",
+    "options": [
+      "hers",
+      "herself",
+      "her",
+      "she"
+    ],
+    "answer": 2,
+    "tip": "名詞 laptop 前面要填所有格，對應女性主詞 Ms. Tanaka 選 her。"
+  },
+  {
+    "id": "p5_082",
+    "sentence": "___ will review all job candidates before scheduling the final interviews.",
+    "options": [
+      "Us",
+      "Ourselves",
+      "We",
+      "Our"
+    ],
+    "answer": 2,
+    "tip": "句首動詞 will review 前面缺主詞，要填主格代名詞 We。"
+  },
+  {
+    "id": "p5_083",
+    "sentence": "Please send the updated price list directly to ___ by 5:00 P.M.",
+    "options": [
+      "mine",
+      "my",
+      "I",
+      "me"
+    ],
+    "answer": 3,
+    "tip": "介系詞 to 後面要接名詞或受格代名詞，選受格 me。"
+  },
+  {
+    "id": "p5_084",
+    "sentence": "Mr. Lopez assembled the new office bookshelf all by ___.",
+    "options": [
+      "him",
+      "he",
+      "himself",
+      "his"
+    ],
+    "answer": 2,
+    "tip": "片語 by + 反身代名詞表示「獨自地」，對應男性主詞 Mr. Lopez 選 himself。"
+  },
+  {
+    "id": "p5_085",
+    "sentence": "Our marketing budget is slightly smaller than ___ this year.",
+    "options": [
+      "their",
+      "theirs",
+      "them",
+      "they"
+    ],
+    "answer": 1,
+    "tip": "than 後無名詞，需用所有格代名詞代替 their marketing budget，選 theirs。"
+  },
+  {
+    "id": "p5_086",
+    "sentence": "Mr. Davis congratulated ___ on winning the employee of the month award.",
+    "options": [
+      "she",
+      "herself",
+      "her",
+      "hers"
+    ],
+    "answer": 2,
+    "tip": "及物動詞 congratulated 後面缺受詞，且與主詞 Mr. Davis 不同人，選受格 her。"
+  },
+  {
+    "id": "p5_087",
+    "sentence": "The software company recently redesigned ___ main website for mobile users.",
+    "options": [
+      "its",
+      "itself",
+      "it's",
+      "it"
+    ],
+    "answer": 0,
+    "tip": "名詞片語 main website 前面要填所有格，無撇號的 its 才是所有格（it's 是 it is）。"
+  },
+  {
+    "id": "p5_088",
+    "sentence": "___ decided to move the quarterly conference to a larger hotel.",
+    "options": [
+      "Them",
+      "Theirs",
+      "Their",
+      "They"
+    ],
+    "answer": 3,
+    "tip": "句首動詞 decided 前面缺主詞，要填主格代名詞 They。"
+  },
+  {
+    "id": "p5_089",
+    "sentence": "All guests are welcome to help ___ to coffee and pastries in the lobby.",
+    "options": [
+      "they",
+      "them",
+      "themselves",
+      "their"
+    ],
+    "answer": 2,
+    "tip": "固定片語 help oneself to（自行取用），對應複數主詞 All guests 選 themselves。"
+  },
+  {
+    "id": "p5_090",
+    "sentence": "The manager asked ___ to double-check the shipping address on the box.",
+    "options": [
+      "we",
+      "ours",
+      "our",
+      "us"
+    ],
+    "answer": 3,
+    "tip": "動詞 asked 後面要接受格代名詞（ask + 受格 + to V），選 us。"
+  },
+  {
+    "id": "p5_091",
+    "sentence": "Your office is on the fourth floor, and ___ is right next door.",
+    "options": [
+      "my",
+      "mine",
+      "I",
+      "me"
+    ],
+    "answer": 1,
+    "tip": "and 後當主詞且無名詞跟隨，需用所有格代名詞代替 my office，選 mine。"
+  },
+  {
+    "id": "p5_092",
+    "sentence": "The engineering team completed the prototype ahead of ___ original deadline.",
+    "options": [
+      "their",
+      "theirs",
+      "they",
+      "them"
+    ],
+    "answer": 0,
+    "tip": "名詞片語 original deadline 前面要填所有格，選 their。"
+  },
+  {
+    "id": "p5_093",
+    "sentence": "___ has been working as a senior accountant at this firm for eight years.",
+    "options": [
+      "Him",
+      "Himself",
+      "He",
+      "His"
+    ],
+    "answer": 2,
+    "tip": "句首助動詞 has 前面缺主詞，要填主格代名詞 He。"
+  },
+  {
+    "id": "p5_094",
+    "sentence": "Ms. Green designed the entire promotional poster ___ without outside help.",
+    "options": [
+      "she",
+      "hers",
+      "her",
+      "herself"
+    ],
+    "answer": 3,
+    "tip": "完整子句後放反身代名詞強調「親自」，對應 Ms. Green 選 herself。"
+  },
+  {
+    "id": "p5_095",
+    "sentence": "Could you please forward the meeting notes to ___ as soon as possible?",
+    "options": [
+      "theirs",
+      "they",
+      "them",
+      "their"
+    ],
+    "answer": 2,
+    "tip": "介系詞 to 後面要接受格代名詞，選 them。"
+  },
+  {
+    "id": "p5_096",
+    "sentence": "The brown leather briefcase left in the conference room is ___.",
+    "options": [
+      "she",
+      "herself",
+      "her",
+      "hers"
+    ],
+    "answer": 3,
+    "tip": "be 動詞後且句尾無名詞，需用所有格代名詞表示「她的（公事包）」，選 hers。"
+  },
+  {
+    "id": "p5_097",
+    "sentence": "We would like to thank all of our loyal clients for ___ continued trust.",
+    "options": [
+      "them",
+      "their",
+      "they",
+      "themselves"
+    ],
+    "answer": 1,
+    "tip": "名詞片語 continued trust 前面要填所有格，選 their。"
+  },
+  {
+    "id": "p5_098",
+    "sentence": "The automatic door closes by ___ ten seconds after someone walks through.",
+    "options": [
+      "itself",
+      "its",
+      "it's",
+      "it"
+    ],
+    "answer": 0,
+    "tip": "片語 by + 反身代名詞表示「自動地／獨自地」，對應事物 The automatic door 選 itself。"
+  },
+  {
+    "id": "p5_099",
+    "sentence": "___ was chosen to lead the overseas sales expansion project in Europe.",
+    "options": [
+      "She",
+      "Hers",
+      "Her",
+      "Herself"
+    ],
+    "answer": 0,
+    "tip": "句首動詞 was chosen 前面缺主詞，要填主格代名詞 She。"
+  },
+  {
+    "id": "p5_100",
+    "sentence": "Ms. Carter reminded ___ to sign the visitor log at the front desk.",
+    "options": [
+      "he",
+      "himself",
+      "his",
+      "him"
+    ],
+    "answer": 3,
+    "tip": "動詞 reminded 後面要接受格代名詞，且與主詞 Ms. Carter 不同人，選 him。"
+  },
+  {
+    "id": "p5_101",
+    "sentence": "Please make sure to submit ___ expense claims before the end of the month.",
+    "options": [
+      "yours",
+      "yourself",
+      "you",
+      "your"
+    ],
+    "answer": 3,
+    "tip": "名詞片語 expense claims 前面要填所有格，選 your。"
+  },
+  {
+    "id": "p5_102",
+    "sentence": "We painted the small break room ___ over the weekend to save money.",
+    "options": [
+      "us",
+      "ourselves",
+      "we",
+      "our"
+    ],
+    "answer": 1,
+    "tip": "完整子句後放反身代名詞強調「我們自己動手」，對應主詞 We 選 ourselves。"
+  },
+  {
+    "id": "p5_103",
+    "sentence": "That parking spot near the main entrance is reserved, but this one is ___.",
+    "options": [
+      "we",
+      "us",
+      "our",
+      "ours"
+    ],
+    "answer": 3,
+    "tip": "be 動詞後無名詞跟隨，需用所有格代名詞代替 our parking spot，選 ours。"
+  },
+  {
+    "id": "p5_104",
+    "sentence": "___ usually check my business emails first thing in the morning.",
+    "options": [
+      "My",
+      "I",
+      "Me",
+      "Mine"
+    ],
+    "answer": 1,
+    "tip": "句首動詞 check 前面缺主詞，要填主格代名詞 I。"
+  },
+  {
+    "id": "p5_105",
+    "sentence": "The supervisor praised ___ for finishing the inventory count so quickly.",
+    "options": [
+      "ours",
+      "us",
+      "our",
+      "we"
+    ],
+    "answer": 1,
+    "tip": "及物動詞 praised 後面缺受詞，選受格代名詞 us。"
+  },
+  {
+    "id": "p5_106",
+    "sentence": "Mr. Wang shared ___ ideas for reducing paper waste during the meeting.",
+    "options": [
+      "his",
+      "he",
+      "himself",
+      "him"
+    ],
+    "answer": 0,
+    "tip": "名詞 ideas 前面要填所有格，對應 Mr. Wang 選 his。"
+  },
+  {
+    "id": "p5_107",
+    "sentence": "If you have any trouble logging in, you can reset the password ___.",
+    "options": [
+      "yourself",
+      "you",
+      "yours",
+      "your"
+    ],
+    "answer": 0,
+    "tip": "完整子句後放反身代名詞強調「你自己」，對應主詞 you 選 yourself。"
+  },
+  {
+    "id": "p5_108",
+    "sentence": "My flight arrives at noon, whereas ___ lands two hours later.",
+    "options": [
+      "your",
+      "yours",
+      "yourself",
+      "you"
+    ],
+    "answer": 1,
+    "tip": "空格作子句主詞且後直接接動詞 lands，需用所有格代名詞代替 your flight，選 yours。"
+  },
+  {
+    "id": "p5_109",
+    "sentence": "___ need to confirm the catering order before Wednesday afternoon.",
+    "options": [
+      "Ours",
+      "We",
+      "Our",
+      "Us"
+    ],
+    "answer": 1,
+    "tip": "句首原形動詞 need 前面缺複數主詞，選主格代名詞 We。"
+  },
+  {
+    "id": "p5_110",
+    "sentence": "Thank you for inviting ___ to speak at your spring technology summit.",
+    "options": [
+      "I",
+      "myself",
+      "me",
+      "my"
+    ],
+    "answer": 2,
+    "tip": "動名詞 inviting 後面缺受詞，且與隱含主詞 you 不同人，選受格 me。"
+  },
+  {
+    "id": "p5_111",
+    "sentence": "The sales team ___ a record number of laptops during last month's promotion.",
+    "options": [
+      "sold",
+      "sells",
+      "will sell",
+      "selling"
+    ],
+    "answer": 0,
+    "tip": "句尾有過去時間標記 last month's，動詞必用過去式 sold。"
+  },
+  {
+    "id": "p5_112",
+    "sentence": "The new security system will be ___ by certified technicians tomorrow.",
+    "options": [
+      "install",
+      "installing",
+      "installed",
+      "installs"
+    ],
+    "answer": 2,
+    "tip": "看到 will be ___ by... 必為被動語態（be + p.p.），選過去分詞 installed。"
+  },
+  {
+    "id": "p5_113",
+    "sentence": "Every employee ___ a valid ID card to enter the research building.",
+    "options": [
+      "to need",
+      "needing",
+      "need",
+      "needs"
+    ],
+    "answer": 3,
+    "tip": "Every + 單數名詞作主詞視為第三人稱單數，現在式動詞加 -s 選 needs。"
+  },
+  {
+    "id": "p5_114",
+    "sentence": "Our company ___ its tenth anniversary with a dinner party next Friday.",
+    "options": [
+      "celebrating",
+      "has celebrated",
+      "celebrated",
+      "will celebrate"
+    ],
+    "answer": 3,
+    "tip": "句尾有未來時間標記 next Friday，動詞用未來式 will celebrate。"
+  },
+  {
+    "id": "p5_115",
+    "sentence": "Mr. Chen decided to ___ the job offer from the firm in Singapore.",
+    "options": [
+      "accept",
+      "accepts",
+      "accepted",
+      "accepting"
+    ],
+    "answer": 0,
+    "tip": "decide to 後面必接原形動詞（不定詞 to + V），選 accept。"
+  },
+  {
+    "id": "p5_116",
+    "sentence": "The marketing director ___ to Berlin yesterday to meet our European partners.",
+    "options": [
+      "will fly",
+      "flew",
+      "flies",
+      "flying"
+    ],
+    "answer": 1,
+    "tip": "句中有明確過去時間副詞 yesterday，動詞必用過去式 flew。"
+  },
+  {
+    "id": "p5_117",
+    "sentence": "All customer complaints are ___ by the support desk within 24 hours.",
+    "options": [
+      "handling",
+      "handled",
+      "handles",
+      "handle"
+    ],
+    "answer": 1,
+    "tip": "看到 are ___ by 必為被動語態（be + p.p.），選過去分詞 handled。"
+  },
+  {
+    "id": "p5_118",
+    "sentence": "The shuttle bus ___ from the main lobby every twenty minutes.",
+    "options": [
+      "depart",
+      "to depart",
+      "departing",
+      "departs"
+    ],
+    "answer": 3,
+    "tip": "主詞 The shuttle bus 為單數，every twenty minutes 表規律事實，選第三人稱單數 departs。"
+  },
+  {
+    "id": "p5_119",
+    "sentence": "Passengers must ___ their seatbelts whenever the cabin sign is lit.",
+    "options": [
+      "fastened",
+      "fastening",
+      "fasten",
+      "fastens"
+    ],
+    "answer": 2,
+    "tip": "情態助動詞 must 後面必接原形動詞，選 fasten。"
+  },
+  {
+    "id": "p5_120",
+    "sentence": "The downtown bakery ___ its doors in 2018 and quickly became popular.",
+    "options": [
+      "opened",
+      "opening",
+      "will open",
+      "opens"
+    ],
+    "answer": 0,
+    "tip": "in 2018 為明確過去年份，動詞必用過去式 opened。"
+  },
+  {
+    "id": "p5_121",
+    "sentence": "This quarterly newsletter is ___ to over five thousand subscribers.",
+    "options": [
+      "sending",
+      "sent",
+      "sends",
+      "send"
+    ],
+    "answer": 1,
+    "tip": "電子報是「被寄送」，be 動詞後接過去分詞構成被動語態，選 sent。"
+  },
+  {
+    "id": "p5_122",
+    "sentence": "The two managers ___ weekly meetings to review ongoing projects.",
+    "options": [
+      "holding",
+      "hold",
+      "holds",
+      "to hold"
+    ],
+    "answer": 1,
+    "tip": "複數主詞 The two managers 搭配現在式原形動詞，選 hold。"
+  },
+  {
+    "id": "p5_123",
+    "sentence": "We plan to ___ a new warehouse near the harbor early next year.",
+    "options": [
+      "built",
+      "building",
+      "build",
+      "builds"
+    ],
+    "answer": 2,
+    "tip": "plan to 後面必接原形動詞（to + V），選 build。"
+  },
+  {
+    "id": "p5_124",
+    "sentence": "The committee ___ the final winner of the design contest two days ago.",
+    "options": [
+      "announces",
+      "will announce",
+      "announcing",
+      "announced"
+    ],
+    "answer": 3,
+    "tip": "two days ago 為明確過去時間標記，動詞必用過去式 announced。"
+  },
+  {
+    "id": "p5_125",
+    "sentence": "The damaged bridge was ___ by city engineers over the weekend.",
+    "options": [
+      "repairing",
+      "repaired",
+      "repair",
+      "repairs"
+    ],
+    "answer": 1,
+    "tip": "was ___ by 為過去式被動語態（was + p.p.），選過去分詞 repaired。"
+  },
+  {
+    "id": "p5_126",
+    "sentence": "Each department ___ a separate training budget at the start of the year.",
+    "options": [
+      "receiving",
+      "receive",
+      "receives",
+      "to receive"
+    ],
+    "answer": 2,
+    "tip": "Each + 單數名詞作主詞視為單數，現在式動詞加 -s 選 receives。"
+  },
+  {
+    "id": "p5_127",
+    "sentence": "The speaker ___ the new software features at tomorrow's workshop.",
+    "options": [
+      "demonstrating",
+      "demonstrated",
+      "has demonstrated",
+      "will demonstrate"
+    ],
+    "answer": 3,
+    "tip": "句尾有未來時間標記 tomorrow's workshop，選未來式 will demonstrate。"
+  },
+  {
+    "id": "p5_128",
+    "sentence": "Ms. Wu finished ___ the quarterly sales charts right before lunch.",
+    "options": [
+      "prepared",
+      "preparing",
+      "to prepare",
+      "prepare"
+    ],
+    "answer": 1,
+    "tip": "動詞 finish 後面固定接動名詞 V-ing，選 preparing。"
+  },
+  {
+    "id": "p5_129",
+    "sentence": "All conference materials were ___ to the attendees before the opening talk.",
+    "options": [
+      "distributes",
+      "distribute",
+      "distributed",
+      "distributing"
+    ],
+    "answer": 2,
+    "tip": "會議資料是「被發放」，were + p.p. 構成被動語態，選 distributed。"
+  },
+  {
+    "id": "p5_130",
+    "sentence": "Our customers usually ___ their orders online rather than by phone.",
+    "options": [
+      "place",
+      "places",
+      "placing",
+      "to place"
+    ],
+    "answer": 0,
+    "tip": "複數主詞 Our customers 搭配頻率副詞 usually，現在式動詞不加 s 選 place。"
+  },
+  {
+    "id": "p5_131",
+    "sentence": "You should ___ a copy of your passport before traveling abroad.",
+    "options": [
+      "keeps",
+      "keeping",
+      "kept",
+      "keep"
+    ],
+    "answer": 3,
+    "tip": "助動詞 should 後面必接原形動詞，選 keep。"
+  },
+  {
+    "id": "p5_132",
+    "sentence": "The hotel staff ___ the banquet hall thoroughly last night.",
+    "options": [
+      "will clean",
+      "cleaning",
+      "cleans",
+      "cleaned"
+    ],
+    "answer": 3,
+    "tip": "last night 為明確過去時間標記，動詞必用過去式 cleaned。"
+  },
+  {
+    "id": "p5_133",
+    "sentence": "The quarterly safety inspection will be ___ by an outside agency.",
+    "options": [
+      "conducted",
+      "conducts",
+      "conducting",
+      "conduct"
+    ],
+    "answer": 0,
+    "tip": "will be ___ by 為未來式被動語態（will be + p.p.），選 conducted。"
+  },
+  {
+    "id": "p5_134",
+    "sentence": "Please avoid ___ personal phone calls while working at the reception desk.",
+    "options": [
+      "make",
+      "making",
+      "to make",
+      "made"
+    ],
+    "answer": 1,
+    "tip": "動詞 avoid 後面固定接動名詞 V-ing，選 making。"
+  },
+  {
+    "id": "p5_135",
+    "sentence": "The logistics team ___ all holiday shipments before next Friday.",
+    "options": [
+      "will complete",
+      "completed",
+      "completing",
+      "has completed"
+    ],
+    "answer": 0,
+    "tip": "句尾有未來期限 before next Friday，動詞用未來式 will complete。"
+  },
+  {
+    "id": "p5_136",
+    "sentence": "The outdoor music festival was canceled ___ the sudden thunderstorm.",
+    "options": [
+      "because",
+      "while",
+      "although",
+      "because of"
+    ],
+    "answer": 3,
+    "tip": "空格後是名詞片語 the sudden thunderstorm（無動詞），須用介系詞片語 because of。"
+  },
+  {
+    "id": "p5_137",
+    "sentence": "No food or drinks are allowed inside the auditorium ___ the performance.",
+    "options": [
+      "during",
+      "unless",
+      "because",
+      "while"
+    ],
+    "answer": 0,
+    "tip": "空格後是名詞 the performance（非子句），表示「在……期間」要用介系詞 during。"
+  },
+  {
+    "id": "p5_138",
+    "sentence": "___ the tight schedule, the construction crew finished the lobby on time.",
+    "options": [
+      "Because",
+      "While",
+      "Although",
+      "Despite"
+    ],
+    "answer": 3,
+    "tip": "空格後是名詞片語 the tight schedule（無動詞），表讓步「儘管」要用介系詞 Despite。"
+  },
+  {
+    "id": "p5_139",
+    "sentence": "The staff meeting will be held ___ 10:00 A.M. and 11:30 A.M. on Tuesday.",
+    "options": [
+      "from",
+      "among",
+      "during",
+      "between"
+    ],
+    "answer": 3,
+    "tip": "看到後方配對詞 and，固定搭配為 between A and B（from 要配 to）。"
+  },
+  {
+    "id": "p5_140",
+    "sentence": "This new printer is much ___ than the old model we used last year.",
+    "options": [
+      "faster",
+      "fasten",
+      "fastest",
+      "fast"
+    ],
+    "answer": 0,
+    "tip": "看到比較級訊號字 much 與 than，單音節形容詞改比較級選 faster。"
+  },
+  {
+    "id": "p5_141",
+    "sentence": "The awards ceremony will take place ___ Friday evening at the Grand Hotel.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "of"
+    ],
+    "answer": 2,
+    "tip": "星期幾（Friday）或特定某天早晚，時間介系詞一律用 on。"
+  },
+  {
+    "id": "p5_142",
+    "sentence": "___ Mr. Lee was out of the office, his assistant answered all urgent emails.",
+    "options": [
+      "Because of",
+      "Despite",
+      "During",
+      "While"
+    ],
+    "answer": 3,
+    "tip": "空格後是完整子句（Mr. Lee was...），表示「當……的時候」要用連接詞 While。"
+  },
+  {
+    "id": "p5_143",
+    "sentence": "The Grand Horizon is ___ expensive hotel in the downtown business district.",
+    "options": [
+      "more",
+      "the more",
+      "most",
+      "the most"
+    ],
+    "answer": 3,
+    "tip": "限定範圍 in the downtown business district 表最高級，多音節形容詞前用 the most。"
+  },
+  {
+    "id": "p5_144",
+    "sentence": "___ the manager and the lead designer attended the trade show in Taipei.",
+    "options": [
+      "Either",
+      "Not only",
+      "Neither",
+      "Both"
+    ],
+    "answer": 3,
+    "tip": "看到後方配對詞 and，固定搭配為 Both A and B（兩者都）。"
+  },
+  {
+    "id": "p5_145",
+    "sentence": "The company plans to open its newest retail store ___ October.",
+    "options": [
+      "to",
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": 2,
+    "tip": "單獨的月份（October）或年份前面，時間介系詞一律用 in。"
+  },
+  {
+    "id": "p5_146",
+    "sentence": "___ the flight was delayed by two hours, we still arrived before dinner.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because of",
+      "During"
+    ],
+    "answer": 0,
+    "tip": "空格後是完整子句（the flight was delayed...）且語意轉折，選連接詞 Although。"
+  },
+  {
+    "id": "p5_147",
+    "sentence": "You can pay for your subscription ___ by credit card or by bank transfer.",
+    "options": [
+      "either",
+      "both",
+      "neither",
+      "between"
+    ],
+    "answer": 0,
+    "tip": "看到後方配對詞 or，固定搭配為 either A or B（不是 A 就是 B）。"
+  },
+  {
+    "id": "p5_148",
+    "sentence": "The express train is ___ convenient than driving during rush hour.",
+    "options": [
+      "very",
+      "much",
+      "more",
+      "most"
+    ],
+    "answer": 2,
+    "tip": "看到 than 表比較級，多音節形容詞 convenient 前面要加 more。"
+  },
+  {
+    "id": "p5_149",
+    "sentence": "The morning briefing begins ___ 8:30 A.M. in Conference Room 304.",
+    "options": [
+      "in",
+      "at",
+      "for",
+      "on"
+    ],
+    "answer": 1,
+    "tip": "明確的鐘點時刻（8:30 A.M.）前面，時間介系詞一律用 at。"
+  },
+  {
+    "id": "p5_150",
+    "sentence": "___ Ms. Lin nor Mr. Park was available to join the conference call.",
+    "options": [
+      "Between",
+      "Either",
+      "Neither",
+      "Both"
+    ],
+    "answer": 2,
+    "tip": "看到後方配對詞 nor，固定搭配為 Neither A nor B（兩者皆非）。"
   }
 ]

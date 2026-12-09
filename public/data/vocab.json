@@ -118,5 +118,4685 @@
     "suffix": "al",
     "meaning": "專業的；職業的",
     "example": "Our team provides professional customer service."
+  },
+  {
+    "id": "v016",
+    "word": "office",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "辦公室",
+    "example": "Our main office will move to a larger building next month."
+  },
+  {
+    "id": "v017",
+    "word": "schedule",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "時間表；行程",
+    "example": "Please check the updated schedule before booking your flight."
+  },
+  {
+    "id": "v018",
+    "word": "deadline",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "截止期限",
+    "example": "All project reports must be submitted before Friday's deadline."
+  },
+  {
+    "id": "v019",
+    "word": "document",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "文件；公文",
+    "example": "Please sign this document and return it to the front desk."
+  },
+  {
+    "id": "v020",
+    "word": "folder",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "資料夾",
+    "example": "Save all client contracts in the shared folder on the server."
+  },
+  {
+    "id": "v021",
+    "word": "cabinet",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "文件櫃；櫥櫃",
+    "example": "The extra paper clips are stored in the supply cabinet."
+  },
+  {
+    "id": "v022",
+    "word": "printer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "印表機",
+    "example": "The color printer on the second floor is out of ink."
+  },
+  {
+    "id": "v023",
+    "word": "supply",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "用品；補給品",
+    "example": "We need to order more office supplies before Monday morning."
+  },
+  {
+    "id": "v024",
+    "word": "stationery",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "文具",
+    "example": "Ms. Lin manages the company's monthly stationery orders."
+  },
+  {
+    "id": "v025",
+    "word": "reception",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "接待處；櫃檯",
+    "example": "All visitors must sign in at the reception desk upon arrival."
+  },
+  {
+    "id": "v026",
+    "word": "receptionist",
+    "pos": "n.",
+    "suffix": "ist",
+    "meaning": "櫃檯接待員",
+    "example": "The receptionist greeted the guests and offered them coffee."
+  },
+  {
+    "id": "v027",
+    "word": "assistant",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "助理",
+    "example": "My assistant will send you the meeting notes this afternoon."
+  },
+  {
+    "id": "v028",
+    "word": "secretary",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "秘書",
+    "example": "The director's secretary handles all phone calls and travel plans."
+  },
+  {
+    "id": "v029",
+    "word": "colleague",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "同事",
+    "example": "I asked my colleague to review the draft before sending it."
+  },
+  {
+    "id": "v030",
+    "word": "coworker",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "同事；工作夥伴",
+    "example": "Several coworkers stayed late to finish the client presentation."
+  },
+  {
+    "id": "v031",
+    "word": "supervisor",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "主管；監督人",
+    "example": "You must notify your supervisor if you plan to take leave."
+  },
+  {
+    "id": "v032",
+    "word": "manager",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "經理",
+    "example": "The sales manager praised the team for reaching their goal."
+  },
+  {
+    "id": "v033",
+    "word": "director",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "總監；主管；董事",
+    "example": "The marketing director will lead today's planning session."
+  },
+  {
+    "id": "v034",
+    "word": "executive",
+    "pos": "n.",
+    "suffix": "ive",
+    "meaning": "高階主管",
+    "example": "Senior executives met yesterday to discuss the expansion plan."
+  },
+  {
+    "id": "v035",
+    "word": "branch",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "分公司；分店",
+    "example": "Our company opened a new branch in Taichung last spring."
+  },
+  {
+    "id": "v036",
+    "word": "headquarters",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "總部；總公司",
+    "example": "The regional managers will visit headquarters for training next week."
+  },
+  {
+    "id": "v037",
+    "word": "facility",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "設施；場所",
+    "example": "The new office facility includes a gym and a large cafeteria."
+  },
+  {
+    "id": "v038",
+    "word": "maintenance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "維修；保養",
+    "example": "The elevator will be closed for routine maintenance on Saturday."
+  },
+  {
+    "id": "v039",
+    "word": "repair",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "修理；修復",
+    "example": "A technician will come tomorrow morning to repair the air conditioner."
+  },
+  {
+    "id": "v040",
+    "word": "replace",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "更換；取代",
+    "example": "We decided to replace all old computers in the office."
+  },
+  {
+    "id": "v041",
+    "word": "arrange",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "安排；整理",
+    "example": "Could you arrange a conference room for ten people tomorrow?"
+  },
+  {
+    "id": "v042",
+    "word": "arrangement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "安排；籌備",
+    "example": "She made all the travel arrangements for the visiting clients."
+  },
+  {
+    "id": "v043",
+    "word": "organize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "組織；整理",
+    "example": "Please organize the customer files in alphabetical order."
+  },
+  {
+    "id": "v044",
+    "word": "prepare",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "準備",
+    "example": "Mr. Chen is preparing the quarterly report for the board."
+  },
+  {
+    "id": "v045",
+    "word": "submit",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "提交；遞交",
+    "example": "Employees must submit their expense forms by the end of today."
+  },
+  {
+    "id": "v046",
+    "word": "complete",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "完成；填寫完整",
+    "example": "Please complete this registration form and hand it to staff."
+  },
+  {
+    "id": "v047",
+    "word": "update",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "更新",
+    "example": "Remember to update your contact details in the company directory."
+  },
+  {
+    "id": "v048",
+    "word": "review",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "審查；檢閱",
+    "example": "The legal team will review the contract before we sign it."
+  },
+  {
+    "id": "v049",
+    "word": "approve",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "核准；批准",
+    "example": "The manager approved our request for additional project funding."
+  },
+  {
+    "id": "v050",
+    "word": "approval",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "核准；同意",
+    "example": "All travel bookings require written approval from a supervisor."
+  },
+  {
+    "id": "v051",
+    "word": "assign",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "指派；分配",
+    "example": "The leader assigned a different task to each team member."
+  },
+  {
+    "id": "v052",
+    "word": "assignment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "指派的任務；工作",
+    "example": "Completing the client survey is your top assignment this week."
+  },
+  {
+    "id": "v053",
+    "word": "policy",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "政策；規定",
+    "example": "Under company policy, receipts are required for all meal claims."
+  },
+  {
+    "id": "v054",
+    "word": "procedure",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "程序；手續",
+    "example": "New staff must learn the standard safety procedure during training."
+  },
+  {
+    "id": "v055",
+    "word": "regulation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "法規；規章",
+    "example": "All factories must follow strict local environmental regulations."
+  },
+  {
+    "id": "v056",
+    "word": "requirement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "要求；必要條件",
+    "example": "Fluency in English is a key requirement for this role."
+  },
+  {
+    "id": "v057",
+    "word": "permission",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "許可；准許",
+    "example": "You need permission from IT before installing new software."
+  },
+  {
+    "id": "v058",
+    "word": "employee",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "員工",
+    "example": "Every employee receives a new ID badge on their first day."
+  },
+  {
+    "id": "v059",
+    "word": "employer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "雇主",
+    "example": "A good employer provides clear career paths and fair pay."
+  },
+  {
+    "id": "v060",
+    "word": "employment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "雇用；就業",
+    "example": "The letter confirmed his full-time employment starting in May."
+  },
+  {
+    "id": "v061",
+    "word": "staff",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "全體職員；員工",
+    "example": "All office staff are invited to the welcome lunch tomorrow."
+  },
+  {
+    "id": "v062",
+    "word": "personnel",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "人事部門；全體人員",
+    "example": "Only authorized personnel may enter the server room."
+  },
+  {
+    "id": "v063",
+    "word": "candidate",
+    "pos": "n.",
+    "suffix": "ate",
+    "meaning": "應徵者；候選人",
+    "example": "We will interview five strong candidates for the sales job."
+  },
+  {
+    "id": "v064",
+    "word": "applicant",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "申請人；應徵者",
+    "example": "Over eighty applicants sent in their resumes for one opening."
+  },
+  {
+    "id": "v065",
+    "word": "resume",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "履歷表",
+    "example": "Please attach your resume and cover letter to the email."
+  },
+  {
+    "id": "v066",
+    "word": "interview",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "面試",
+    "example": "She arrived fifteen minutes early for her job interview."
+  },
+  {
+    "id": "v067",
+    "word": "interviewer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "面試官",
+    "example": "The interviewer asked detailed questions about my previous work."
+  },
+  {
+    "id": "v068",
+    "word": "position",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "職位",
+    "example": "He is applying for the senior designer position in Taipei."
+  },
+  {
+    "id": "v069",
+    "word": "vacancy",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "職缺；空缺",
+    "example": "The company posted three new job vacancies on its website."
+  },
+  {
+    "id": "v070",
+    "word": "hire",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "雇用；聘請",
+    "example": "We plan to hire two more engineers before the summer."
+  },
+  {
+    "id": "v071",
+    "word": "recruit",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "招募；徵才",
+    "example": "The HR team visited local universities to recruit graduates."
+  },
+  {
+    "id": "v072",
+    "word": "recruitment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "招募；徵才",
+    "example": "Our autumn recruitment drive attracted many skilled workers."
+  },
+  {
+    "id": "v073",
+    "word": "apply",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "申請；應徵",
+    "example": "Interested workers can apply online before next Wednesday."
+  },
+  {
+    "id": "v074",
+    "word": "qualify",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "具備資格",
+    "example": "Part-time workers who work thirty hours qualify for health benefits."
+  },
+  {
+    "id": "v075",
+    "word": "qualified",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "合格的；具備資格的",
+    "example": "We are looking for a qualified accountant with five years' experience."
+  },
+  {
+    "id": "v076",
+    "word": "qualification",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "資格；學經歷條件",
+    "example": "Please list all relevant degrees and qualifications on the form."
+  },
+  {
+    "id": "v077",
+    "word": "experience",
+    "pos": "n.",
+    "suffix": "ence",
+    "meaning": "經驗",
+    "example": "Prior experience in customer service is preferred for this job."
+  },
+  {
+    "id": "v078",
+    "word": "ability",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "能力",
+    "example": "The role requires the ability to work well under pressure."
+  },
+  {
+    "id": "v079",
+    "word": "training",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "訓練；培訓",
+    "example": "All new hires must complete a two-week computer training course."
+  },
+  {
+    "id": "v080",
+    "word": "orientation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "新人訓練；職前說明",
+    "example": "The orientation session for new employees starts at nine o'clock."
+  },
+  {
+    "id": "v081",
+    "word": "intern",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "實習生",
+    "example": "Two summer interns helped organize our marketing database."
+  },
+  {
+    "id": "v082",
+    "word": "internship",
+    "pos": "n.",
+    "suffix": "ship",
+    "meaning": "實習；實習期間",
+    "example": "She was offered a full-time job after finishing her internship."
+  },
+  {
+    "id": "v083",
+    "word": "salary",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "薪水；月薪",
+    "example": "The starting salary will depend on your skills and background."
+  },
+  {
+    "id": "v084",
+    "word": "bonus",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "獎金；紅利",
+    "example": "Staff received a year-end bonus for exceeding the sales target."
+  },
+  {
+    "id": "v085",
+    "word": "benefit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "福利；益處",
+    "example": "Our benefit package includes paid leave and dental coverage."
+  },
+  {
+    "id": "v086",
+    "word": "insurance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "保險",
+    "example": "The company provides health insurance for all permanent workers."
+  },
+  {
+    "id": "v087",
+    "word": "pension",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "退休金",
+    "example": "Employees can contribute part of their pay to a pension plan."
+  },
+  {
+    "id": "v088",
+    "word": "promote",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "升遷；推廣",
+    "example": "The board decided to promote Ms. Wu to regional manager."
+  },
+  {
+    "id": "v089",
+    "word": "promotion",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "升遷；晉升",
+    "example": "Congratulations on your well-deserved promotion to team lead."
+  },
+  {
+    "id": "v090",
+    "word": "transfer",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "調職；轉移",
+    "example": "He requested to transfer to the Kaohsiung office next year."
+  },
+  {
+    "id": "v091",
+    "word": "resign",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "辭職",
+    "example": "Please give two weeks' notice if you choose to resign."
+  },
+  {
+    "id": "v092",
+    "word": "retire",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "退休",
+    "example": "Mr. Wang plans to retire after thirty years with our firm."
+  },
+  {
+    "id": "v093",
+    "word": "retirement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "退休",
+    "example": "We are hosting a retirement dinner for our founder on Friday."
+  },
+  {
+    "id": "v094",
+    "word": "absence",
+    "pos": "n.",
+    "suffix": "ence",
+    "meaning": "缺席；請假",
+    "example": "During my absence, please direct urgent questions to David."
+  },
+  {
+    "id": "v095",
+    "word": "attendance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "出席；出勤",
+    "example": "Attendance at the safety briefing is mandatory for all workers."
+  },
+  {
+    "id": "v096",
+    "word": "vacation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "休假；假期",
+    "example": "Full-time staff earn ten days of paid vacation each year."
+  },
+  {
+    "id": "v097",
+    "word": "overtime",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "加班；加班時間",
+    "example": "Workers who put in overtime receive extra pay per hour."
+  },
+  {
+    "id": "v098",
+    "word": "performance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "績效；工作表現",
+    "example": "Managers review each employee's work performance twice a year."
+  },
+  {
+    "id": "v099",
+    "word": "evaluation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "評估；考績",
+    "example": "Her positive evaluation led to an immediate pay raise."
+  },
+  {
+    "id": "v100",
+    "word": "meeting",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "會議",
+    "example": "The weekly team meeting begins at ten in Room 302."
+  },
+  {
+    "id": "v101",
+    "word": "conference",
+    "pos": "n.",
+    "suffix": "ence",
+    "meaning": "大型會議；研討會",
+    "example": "Three staff members will attend the tech conference in Tokyo."
+  },
+  {
+    "id": "v102",
+    "word": "seminar",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "研討會；講習班",
+    "example": "I learned many practical tips at yesterday's leadership seminar."
+  },
+  {
+    "id": "v103",
+    "word": "workshop",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "工作坊；研習會",
+    "example": "Sign up early because seats for the writing workshop are limited."
+  },
+  {
+    "id": "v104",
+    "word": "agenda",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "議程",
+    "example": "The first item on today's agenda is the marketing budget."
+  },
+  {
+    "id": "v105",
+    "word": "discuss",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "討論",
+    "example": "Let us meet after lunch to discuss the new product launch."
+  },
+  {
+    "id": "v106",
+    "word": "discussion",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "討論",
+    "example": "After a long discussion, the committee chose the second design."
+  },
+  {
+    "id": "v107",
+    "word": "present",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "簡報；呈現",
+    "example": "Ms. Chang will present the survey results to the executives."
+  },
+  {
+    "id": "v108",
+    "word": "presentation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "簡報；發表",
+    "example": "Please test your slides before giving your presentation."
+  },
+  {
+    "id": "v109",
+    "word": "speaker",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "講者；發言人",
+    "example": "The keynote speaker shared insights on global market trends."
+  },
+  {
+    "id": "v110",
+    "word": "audience",
+    "pos": "n.",
+    "suffix": "ence",
+    "meaning": "聽眾；觀眾",
+    "example": "The audience asked several thoughtful questions after the talk."
+  },
+  {
+    "id": "v111",
+    "word": "participant",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "參與者；與會者",
+    "example": "Each participant received a certificate at the end of the course."
+  },
+  {
+    "id": "v112",
+    "word": "attend",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "出席；參加",
+    "example": "Please let me know if you can attend Friday's lunch meeting."
+  },
+  {
+    "id": "v113",
+    "word": "attendee",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "出席者；與會者",
+    "example": "Refreshments will be provided for all conference attendees."
+  },
+  {
+    "id": "v114",
+    "word": "handout",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "講義；分發資料",
+    "example": "Please pass these handouts to everyone sitting in the back row."
+  },
+  {
+    "id": "v115",
+    "word": "slide",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "投影片",
+    "example": "Keep the text on each slide short and easy to read."
+  },
+  {
+    "id": "v116",
+    "word": "projector",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "投影機",
+    "example": "Could you help me connect my laptop to the projector?"
+  },
+  {
+    "id": "v117",
+    "word": "chart",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "圖表",
+    "example": "This sales chart clearly shows our steady growth over five years."
+  },
+  {
+    "id": "v118",
+    "word": "report",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "報告",
+    "example": "The monthly sales report will be ready by Thursday afternoon."
+  },
+  {
+    "id": "v119",
+    "word": "summary",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "摘要；總結",
+    "example": "Please include a one-page summary at the front of the report."
+  },
+  {
+    "id": "v120",
+    "word": "summarize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "總結；摘要說明",
+    "example": "She summarized the main decisions at the close of the meeting."
+  },
+  {
+    "id": "v121",
+    "word": "detail",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "細節；詳情",
+    "example": "We will send you further details about the venue next week."
+  },
+  {
+    "id": "v122",
+    "word": "proposal",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "提案；企劃書",
+    "example": "The client accepted our revised proposal without any changes."
+  },
+  {
+    "id": "v123",
+    "word": "suggestion",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "建議",
+    "example": "Thank you for your helpful suggestion on improving workflow."
+  },
+  {
+    "id": "v124",
+    "word": "recommend",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "推薦；建議",
+    "example": "I strongly recommend hiring an outside expert for this audit."
+  },
+  {
+    "id": "v125",
+    "word": "recommendation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "推薦；建議事項",
+    "example": "The committee adopted most of the consultant's recommendations."
+  },
+  {
+    "id": "v126",
+    "word": "decision",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "決定",
+    "example": "Management will announce its final decision early next week."
+  },
+  {
+    "id": "v127",
+    "word": "conclusion",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "結論",
+    "example": "Based on the data, we reached a very clear conclusion."
+  },
+  {
+    "id": "v128",
+    "word": "postpone",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "延期；推遲",
+    "example": "Due to the typhoon, we had to postpone the outdoor event."
+  },
+  {
+    "id": "v129",
+    "word": "cancel",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "取消",
+    "example": "The afternoon meeting was canceled because the client was sick."
+  },
+  {
+    "id": "v130",
+    "word": "reschedule",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "重新排程；改期",
+    "example": "Could we reschedule our appointment from Tuesday to Thursday?"
+  },
+  {
+    "id": "v131",
+    "word": "confirm",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "確認",
+    "example": "Please call the hotel to confirm our group room booking."
+  },
+  {
+    "id": "v132",
+    "word": "announce",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "宣布；公告",
+    "example": "The CEO will announce the new holiday schedule tomorrow morning."
+  },
+  {
+    "id": "v133",
+    "word": "announcement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "公告；宣布",
+    "example": "Did you read the official announcement about the office move?"
+  },
+  {
+    "id": "v134",
+    "word": "briefly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "簡短地；簡要地",
+    "example": "Mr. Lee briefly explained the new software before taking questions."
+  },
+  {
+    "id": "v135",
+    "word": "clearly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "清楚地",
+    "example": "The instructions were written clearly so everyone could follow them."
+  },
+  {
+    "id": "v136",
+    "word": "directly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "直接地",
+    "example": "If you have billing issues, please contact accounting directly."
+  },
+  {
+    "id": "v137",
+    "word": "specific",
+    "pos": "adj.",
+    "suffix": "ic",
+    "meaning": "具體的；特定的",
+    "example": "Please give us specific examples of the software errors you saw."
+  },
+  {
+    "id": "v138",
+    "word": "previous",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "先前的；前一次的",
+    "example": "Our sales this quarter were higher than the previous quarter."
+  },
+  {
+    "id": "v139",
+    "word": "various",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "各種不同的",
+    "example": "We discussed various ways to reduce monthly shipping costs."
+  },
+  {
+    "id": "v140",
+    "word": "useful",
+    "pos": "adj.",
+    "suffix": "ful",
+    "meaning": "有用的；實用的",
+    "example": "The handbook contains useful tips for handling customer inquiries."
+  },
+  {
+    "id": "v141",
+    "word": "productive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "富有成效的；有生產力的",
+    "example": "We had a very productive meeting and solved every major issue."
+  },
+  {
+    "id": "v142",
+    "word": "message",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "訊息；留言",
+    "example": "Please leave a message if nobody answers the front desk phone."
+  },
+  {
+    "id": "v143",
+    "word": "memo",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "備忘錄；內部通知",
+    "example": "The manager sent a memo reminding staff to lock their desks."
+  },
+  {
+    "id": "v144",
+    "word": "notice",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "通知；公告",
+    "example": "The office will remain closed on Monday until further notice."
+  },
+  {
+    "id": "v145",
+    "word": "letter",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "信件",
+    "example": "We mailed a formal welcome letter to every new bank member."
+  },
+  {
+    "id": "v146",
+    "word": "envelope",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "信封",
+    "example": "Please place the signed contract inside the stamped envelope."
+  },
+  {
+    "id": "v147",
+    "word": "attachment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "附件",
+    "example": "I could not open the PDF attachment in your last email."
+  },
+  {
+    "id": "v148",
+    "word": "attach",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "附上；附加",
+    "example": "Please attach a copy of your receipt to the claim form."
+  },
+  {
+    "id": "v149",
+    "word": "enclose",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "隨函附上",
+    "example": "We have enclosed our latest product catalog for your review."
+  },
+  {
+    "id": "v150",
+    "word": "include",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "包含；包括",
+    "example": "The ticket price includes lunch and all workshop materials."
+  },
+  {
+    "id": "v151",
+    "word": "contact",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "聯絡；聯繫",
+    "example": "Feel free to contact our support team if you need assistance."
+  },
+  {
+    "id": "v152",
+    "word": "reply",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "回覆",
+    "example": "Please reply to this email by Friday to confirm your seat."
+  },
+  {
+    "id": "v153",
+    "word": "respond",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "回應；答覆",
+    "example": "Customer service aims to respond to all emails within one day."
+  },
+  {
+    "id": "v154",
+    "word": "response",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "回應；回覆",
+    "example": "Thank you for your quick response to our urgent request."
+  },
+  {
+    "id": "v155",
+    "word": "inform",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "通知；告知",
+    "example": "I am writing to inform you that your order has shipped."
+  },
+  {
+    "id": "v156",
+    "word": "information",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "資訊；資料",
+    "example": "Visit our website for more information about upcoming seminars."
+  },
+  {
+    "id": "v157",
+    "word": "notify",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "正式通知",
+    "example": "The bank will notify customers before changing account fees."
+  },
+  {
+    "id": "v158",
+    "word": "remind",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "提醒",
+    "example": "Please remind all team members to bring their laptops tomorrow."
+  },
+  {
+    "id": "v159",
+    "word": "reminder",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "提醒通知",
+    "example": "This email is a friendly reminder that your bill is due soon."
+  },
+  {
+    "id": "v160",
+    "word": "request",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "請求；要求",
+    "example": "Your request for two days of paid leave has been approved."
+  },
+  {
+    "id": "v161",
+    "word": "inquiry",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "詢問；查詢",
+    "example": "Our office handles hundreds of client inquiries every single week."
+  },
+  {
+    "id": "v162",
+    "word": "complaint",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "客訴；抱怨",
+    "example": "The store manager dealt with the customer's complaint politely."
+  },
+  {
+    "id": "v163",
+    "word": "apologize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "道歉",
+    "example": "We apologize for the delay in delivering your office furniture."
+  },
+  {
+    "id": "v164",
+    "word": "apology",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "道歉；致歉",
+    "example": "Please accept our sincere apology for the billing mistake."
+  },
+  {
+    "id": "v165",
+    "word": "appreciate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "感謝；感激",
+    "example": "We greatly appreciate your patience during the system upgrade."
+  },
+  {
+    "id": "v166",
+    "word": "signature",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "簽名",
+    "example": "Your signature is needed at the bottom of the lease form."
+  },
+  {
+    "id": "v167",
+    "word": "address",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "地址",
+    "example": "Please verify your shipping address before submitting the order."
+  },
+  {
+    "id": "v168",
+    "word": "recipient",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "收件人",
+    "example": "Make sure the recipient's email address is spelled correctly."
+  },
+  {
+    "id": "v169",
+    "word": "forward",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "轉寄",
+    "example": "Could you forward the invoice to our finance office right away?"
+  },
+  {
+    "id": "v170",
+    "word": "urgent",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "緊急的",
+    "example": "Please mark the package as urgent so it arrives before noon."
+  },
+  {
+    "id": "v171",
+    "word": "immediately",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "立即；馬上",
+    "example": "Report any lost company credit cards to security immediately."
+  },
+  {
+    "id": "v172",
+    "word": "recently",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "最近",
+    "example": "Our company recently upgraded its online customer billing portal."
+  },
+  {
+    "id": "v173",
+    "word": "sincerely",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "誠摯地",
+    "example": "She ended her formal business letter with the word sincerely."
+  },
+  {
+    "id": "v174",
+    "word": "electronic",
+    "pos": "adj.",
+    "suffix": "ic",
+    "meaning": "電子的",
+    "example": "Many customers now prefer receiving electronic bank statements."
+  },
+  {
+    "id": "v175",
+    "word": "internal",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "內部的",
+    "example": "This report is for internal use only and cannot be shared."
+  },
+  {
+    "id": "v176",
+    "word": "personal",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "個人的；私人的",
+    "example": "Please avoid making long personal calls during office hours."
+  },
+  {
+    "id": "v177",
+    "word": "available",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "可用的；有空的",
+    "example": "Room B is not available until three o'clock this afternoon."
+  },
+  {
+    "id": "v178",
+    "word": "responsible",
+    "pos": "adj.",
+    "suffix": "ible",
+    "meaning": "負責的",
+    "example": "Ms. Hsu is responsible for managing all overseas supplier accounts."
+  },
+  {
+    "id": "v179",
+    "word": "reliable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "可靠的",
+    "example": "We need a reliable courier service for our daily deliveries."
+  },
+  {
+    "id": "v180",
+    "word": "flexible",
+    "pos": "adj.",
+    "suffix": "ible",
+    "meaning": "彈性的；靈活的",
+    "example": "Our office offers flexible working hours for full-time staff."
+  },
+  {
+    "id": "v181",
+    "word": "eligible",
+    "pos": "adj.",
+    "suffix": "ible",
+    "meaning": "符合資格的",
+    "example": "Employees with one year of service are eligible for bonuses."
+  },
+  {
+    "id": "v182",
+    "word": "specialist",
+    "pos": "n.",
+    "suffix": "ist",
+    "meaning": "專家；專員",
+    "example": "We hired a tax specialist to prepare our corporate filings."
+  },
+  {
+    "id": "v183",
+    "word": "representative",
+    "pos": "n.",
+    "suffix": "ive",
+    "meaning": "代表；業務代表",
+    "example": "A customer service representative will answer your call shortly."
+  },
+  {
+    "id": "v184",
+    "word": "business",
+    "pos": "n.",
+    "suffix": "ness",
+    "meaning": "商業；業務；企業",
+    "example": "Our firm does business with partners across Asia and Europe."
+  },
+  {
+    "id": "v185",
+    "word": "account",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "帳戶；帳目",
+    "example": "You can open a savings account online in ten minutes."
+  },
+  {
+    "id": "v186",
+    "word": "accountant",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "會計師",
+    "example": "Our accountant checks every monthly ledger for possible errors."
+  },
+  {
+    "id": "v187",
+    "word": "budget",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "預算",
+    "example": "The event team finished the trade show well under budget."
+  },
+  {
+    "id": "v188",
+    "word": "expense",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "費用；開銷",
+    "example": "The company covers all hotel expenses during business trips."
+  },
+  {
+    "id": "v189",
+    "word": "cost",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "成本；費用",
+    "example": "Switching to solar power lowered our monthly electricity cost."
+  },
+  {
+    "id": "v190",
+    "word": "charge",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "費用；收費",
+    "example": "There is no extra charge for delivery within the city."
+  },
+  {
+    "id": "v191",
+    "word": "fee",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "手續費；規費",
+    "example": "The bank charges a small fee for international wire transfers."
+  },
+  {
+    "id": "v192",
+    "word": "bill",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "帳單",
+    "example": "Please pay the utility bill before the fifteenth of the month."
+  },
+  {
+    "id": "v193",
+    "word": "invoice",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "發票；請款單",
+    "example": "We sent the final invoice to the client yesterday morning."
+  },
+  {
+    "id": "v194",
+    "word": "receipt",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "收據",
+    "example": "Always keep your taxi receipt so the office can repay you."
+  },
+  {
+    "id": "v195",
+    "word": "statement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "對帳單；財務報表",
+    "example": "Check your monthly bank statement carefully for unknown charges."
+  },
+  {
+    "id": "v196",
+    "word": "balance",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "餘額；差額",
+    "example": "You can check your account balance anytime using the mobile app."
+  },
+  {
+    "id": "v197",
+    "word": "payment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "付款；款項",
+    "example": "Full payment is due within thirty days of the invoice date."
+  },
+  {
+    "id": "v198",
+    "word": "payable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "應付的；須支付的",
+    "example": "All checks should be made payable to Global Tech Limited."
+  },
+  {
+    "id": "v199",
+    "word": "deposit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "存款；訂金",
+    "example": "Clients must pay a twenty percent deposit to reserve the hall."
+  },
+  {
+    "id": "v200",
+    "word": "withdraw",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "提款；領出",
+    "example": "You can withdraw cash from any ATM near the train station."
+  },
+  {
+    "id": "v201",
+    "word": "loan",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "貸款",
+    "example": "The small business applied for a bank loan to expand."
+  },
+  {
+    "id": "v202",
+    "word": "interest",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "利息",
+    "example": "This savings plan offers a higher interest rate than before."
+  },
+  {
+    "id": "v203",
+    "word": "credit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "信用；信用額度",
+    "example": "Most hotels accept payment by cash or major credit cards."
+  },
+  {
+    "id": "v204",
+    "word": "tax",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "稅金",
+    "example": "The listed prices on the menu already include sales tax."
+  },
+  {
+    "id": "v205",
+    "word": "income",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "收入；所得",
+    "example": "Every resident must report their total income before the deadline."
+  },
+  {
+    "id": "v206",
+    "word": "revenue",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "營收；總收入",
+    "example": "Online sales generated sixty percent of our revenue this year."
+  },
+  {
+    "id": "v207",
+    "word": "profit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "利潤；獲利",
+    "example": "The company reported a record net profit in the third quarter."
+  },
+  {
+    "id": "v208",
+    "word": "loss",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "虧損；損失",
+    "example": "Rising material prices caused a slight loss for the factory."
+  },
+  {
+    "id": "v209",
+    "word": "fund",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "資金；基金",
+    "example": "We set aside an emergency fund for unexpected office repairs."
+  },
+  {
+    "id": "v210",
+    "word": "invest",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "投資",
+    "example": "The firm plans to invest heavily in green energy technology."
+  },
+  {
+    "id": "v211",
+    "word": "investment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "投資",
+    "example": "Upgrading our software proved to be a very smart investment."
+  },
+  {
+    "id": "v212",
+    "word": "refund",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "退款",
+    "example": "Customers may request a full refund within fourteen days of purchase."
+  },
+  {
+    "id": "v213",
+    "word": "discount",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "折扣",
+    "example": "We offer a ten percent discount on bulk stationery orders."
+  },
+  {
+    "id": "v214",
+    "word": "reimburse",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "報銷；補償費用",
+    "example": "The company will reimburse you for all approved travel costs."
+  },
+  {
+    "id": "v215",
+    "word": "reimbursement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "報銷；費用核銷",
+    "example": "Submit your hotel receipts within one week for quick reimbursement."
+  },
+  {
+    "id": "v216",
+    "word": "transaction",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "交易；業務往來",
+    "example": "Every online banking transaction is protected by a security code."
+  },
+  {
+    "id": "v217",
+    "word": "currency",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "貨幣；幣別",
+    "example": "You can exchange foreign currency at the airport bank counter."
+  },
+  {
+    "id": "v218",
+    "word": "calculate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "計算",
+    "example": "Use this spreadsheet to calculate the total monthly shipping cost."
+  },
+  {
+    "id": "v219",
+    "word": "estimate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "估計；預估",
+    "example": "Analysts estimate that our sales will grow ten percent next year."
+  },
+  {
+    "id": "v220",
+    "word": "authorize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "授權；批准",
+    "example": "Only senior managers can authorize payments over fifty thousand dollars."
+  },
+  {
+    "id": "v221",
+    "word": "audit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "審計；查帳",
+    "example": "An external accounting firm conducts a full audit every spring."
+  },
+  {
+    "id": "v222",
+    "word": "accurate",
+    "pos": "adj.",
+    "suffix": "ate",
+    "meaning": "準確的；精確的",
+    "example": "Keeping accurate records makes tax season much easier for everyone."
+  },
+  {
+    "id": "v223",
+    "word": "accurately",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "準確地；精確地",
+    "example": "Please record all client phone numbers accurately in the database."
+  },
+  {
+    "id": "v224",
+    "word": "quarterly",
+    "pos": "adj.",
+    "suffix": "ly",
+    "meaning": "每季的",
+    "example": "The finance team prepares a quarterly summary for all shareholders."
+  },
+  {
+    "id": "v225",
+    "word": "expensive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "昂貴的",
+    "example": "Renting office space in the city center is quite expensive."
+  },
+  {
+    "id": "v226",
+    "word": "advertise",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "登廣告；宣傳",
+    "example": "We plan to advertise our new product on social media."
+  },
+  {
+    "id": "v227",
+    "word": "advertisement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "廣告；宣傳單",
+    "example": "The magazine advertisement brought many new shoppers to our store."
+  },
+  {
+    "id": "v228",
+    "word": "campaign",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "行銷活動；宣傳企劃",
+    "example": "Our summer marketing campaign increased online sales by twenty percent."
+  },
+  {
+    "id": "v229",
+    "word": "promotional",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "促銷的；宣傳的",
+    "example": "Customers received promotional gifts at the grand opening event."
+  },
+  {
+    "id": "v230",
+    "word": "brand",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "品牌；商標",
+    "example": "This coffee brand is well known for its rich flavor."
+  },
+  {
+    "id": "v231",
+    "word": "brochure",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "宣傳冊；簡介手冊",
+    "example": "Please pick up a brochure at the front display table."
+  },
+  {
+    "id": "v232",
+    "word": "catalog",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "型錄；商品目錄",
+    "example": "You can view our complete furniture catalog on our website."
+  },
+  {
+    "id": "v233",
+    "word": "commercial",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "商業廣告（電視或廣播）",
+    "example": "The new television commercial will air during the evening news."
+  },
+  {
+    "id": "v234",
+    "word": "slogan",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "標語；廣告口號",
+    "example": "A short slogan helps shoppers remember the company name easily."
+  },
+  {
+    "id": "v235",
+    "word": "sponsor",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "贊助；主辦",
+    "example": "Several local shops agreed to sponsor the annual music festival."
+  },
+  {
+    "id": "v236",
+    "word": "sponsorship",
+    "pos": "n.",
+    "suffix": "ship",
+    "meaning": "贊助；贊助費",
+    "example": "Corporate sponsorship helped cover the cost of the community event."
+  },
+  {
+    "id": "v237",
+    "word": "flyer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "傳單；廣告單",
+    "example": "Staff members handed out flyers near the subway entrance."
+  },
+  {
+    "id": "v238",
+    "word": "poster",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "海報；招貼",
+    "example": "The colorful poster announced a clearance sale for next Friday."
+  },
+  {
+    "id": "v239",
+    "word": "billboard",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "大型廣告看板",
+    "example": "Our company rented a large billboard along the main highway."
+  },
+  {
+    "id": "v240",
+    "word": "newsletter",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "電子報；通訊刊物",
+    "example": "Sign up for our weekly newsletter to receive exclusive coupons."
+  },
+  {
+    "id": "v241",
+    "word": "survey",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "問卷調查；民調",
+    "example": "Please complete this short customer survey to win a gift card."
+  },
+  {
+    "id": "v242",
+    "word": "feedback",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "回饋意見；反應",
+    "example": "We use shopper feedback to improve our packaging and service."
+  },
+  {
+    "id": "v243",
+    "word": "launch",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "推出；上市",
+    "example": "The company will launch its new electric scooter in October."
+  },
+  {
+    "id": "v244",
+    "word": "publicity",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "宣傳；媒體曝光度",
+    "example": "The charity event generated positive publicity for the retail chain."
+  },
+  {
+    "id": "v245",
+    "word": "strategy",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "策略；計畫",
+    "example": "Our sales strategy focuses on building long-term client relationships."
+  },
+  {
+    "id": "v246",
+    "word": "target",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "鎖定目標；針對",
+    "example": "These online ads target small business owners in the city."
+  },
+  {
+    "id": "v247",
+    "word": "appeal",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "吸引；迎合",
+    "example": "The simple design will appeal to busy office commuters."
+  },
+  {
+    "id": "v248",
+    "word": "attract",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "吸引；招攬",
+    "example": "Bright window displays help attract more visitors into the shop."
+  },
+  {
+    "id": "v249",
+    "word": "awareness",
+    "pos": "n.",
+    "suffix": "ness",
+    "meaning": "知名度；認知度",
+    "example": "Online videos helped raise brand awareness across the country."
+  },
+  {
+    "id": "v250",
+    "word": "display",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "展示；陳列",
+    "example": "Please display the new winter coats near the store entrance."
+  },
+  {
+    "id": "v251",
+    "word": "exhibition",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "展覽會；展示",
+    "example": "Over fifty electronics makers attended the international trade exhibition."
+  },
+  {
+    "id": "v252",
+    "word": "sample",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "樣品；試用品",
+    "example": "Shoppers can try a free sample of our organic tea today."
+  },
+  {
+    "id": "v253",
+    "word": "client",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "客戶；委託人",
+    "example": "Ms. Lin met with a major client to discuss the order."
+  },
+  {
+    "id": "v254",
+    "word": "customer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "顧客；買家",
+    "example": "Every customer receives a two-year warranty on kitchen appliances."
+  },
+  {
+    "id": "v255",
+    "word": "consumer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "消費者",
+    "example": "Consumer interest in eco-friendly packaging continues to grow steadily."
+  },
+  {
+    "id": "v256",
+    "word": "purchase",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "購買；採購",
+    "example": "You can purchase replacement parts directly from our online store."
+  },
+  {
+    "id": "v257",
+    "word": "negotiate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "協商；議價",
+    "example": "The sales manager will negotiate a better price with the supplier."
+  },
+  {
+    "id": "v258",
+    "word": "negotiation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "談判；協商",
+    "example": "Both companies reached a final deal after two days of negotiation."
+  },
+  {
+    "id": "v259",
+    "word": "contract",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "合約；契約",
+    "example": "Please review the delivery terms before signing the sales contract."
+  },
+  {
+    "id": "v260",
+    "word": "quote",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "報價；估價單",
+    "example": "Could you send us a price quote for five hundred boxes?"
+  },
+  {
+    "id": "v261",
+    "word": "quotation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "報價單；估價",
+    "example": "The vendor emailed a formal quotation for the repair work."
+  },
+  {
+    "id": "v262",
+    "word": "commission",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "佣金；抽成",
+    "example": "Sales staff earn a five percent commission on every completed order."
+  },
+  {
+    "id": "v263",
+    "word": "compete",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "競爭；較量",
+    "example": "Small bookstores often compete with large online retailers on service."
+  },
+  {
+    "id": "v264",
+    "word": "competition",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "競爭；競爭對手",
+    "example": "Strong competition in the smartphone market keeps prices reasonable."
+  },
+  {
+    "id": "v265",
+    "word": "competitive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "有競爭力的；價格實惠的",
+    "example": "We offer competitive rates for bulk orders and express shipping."
+  },
+  {
+    "id": "v266",
+    "word": "competitor",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "競爭對手；同業",
+    "example": "Our main competitor lowered its prices before the holiday season."
+  },
+  {
+    "id": "v267",
+    "word": "demand",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "需求；市場需求",
+    "example": "High demand for electric fans caused a temporary stock shortage."
+  },
+  {
+    "id": "v268",
+    "word": "expand",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "擴張；擴大",
+    "example": "The bakery plans to expand its delivery service to nearby towns."
+  },
+  {
+    "id": "v269",
+    "word": "expansion",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "擴張；擴建",
+    "example": "The warehouse expansion will double our storage space next year."
+  },
+  {
+    "id": "v270",
+    "word": "guarantee",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "保證；品質保證",
+    "example": "All our laptops come with a thirty-day satisfaction guarantee."
+  },
+  {
+    "id": "v271",
+    "word": "warranty",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "保固；保修期",
+    "example": "Keep your original receipt to claim a free repair under warranty."
+  },
+  {
+    "id": "v272",
+    "word": "customize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "客製化；量身訂做",
+    "example": "Clients can customize gift boxes with their own company logo."
+  },
+  {
+    "id": "v273",
+    "word": "loyalty",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "忠誠度；回購率",
+    "example": "Our membership points program rewards customer loyalty with discounts."
+  },
+  {
+    "id": "v274",
+    "word": "potential",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "潛在的；可能的",
+    "example": "The sales team contacted dozens of potential buyers this week."
+  },
+  {
+    "id": "v275",
+    "word": "persuade",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "說服；勸說",
+    "example": "Free trial offers often persuade visitors to subscribe to the software."
+  },
+  {
+    "id": "v276",
+    "word": "persuasive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "有說服力的",
+    "example": "Her persuasive presentation convinced the client to double the order."
+  },
+  {
+    "id": "v277",
+    "word": "renew",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "續約；更新",
+    "example": "Most corporate clients choose to renew their maintenance plan each year."
+  },
+  {
+    "id": "v278",
+    "word": "renewal",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "續約；續訂",
+    "example": "You will receive a reminder email before your subscription renewal date."
+  },
+  {
+    "id": "v279",
+    "word": "exclusive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "獨家的；專屬的",
+    "example": "Club members get exclusive access to our seasonal online sale."
+  },
+  {
+    "id": "v280",
+    "word": "retail",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "零售；零售業",
+    "example": "She has worked in fashion retail for more than eight years."
+  },
+  {
+    "id": "v281",
+    "word": "retailer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "零售商",
+    "example": "The electronics retailer opened two new branches in Taipei."
+  },
+  {
+    "id": "v282",
+    "word": "wholesale",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "批發；大宗買賣",
+    "example": "Restaurants buy fresh vegetables at wholesale prices from this market."
+  },
+  {
+    "id": "v283",
+    "word": "merchandise",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "商品；貨品",
+    "example": "All damaged merchandise can be returned within fourteen days."
+  },
+  {
+    "id": "v284",
+    "word": "coupon",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "折價券；優惠券",
+    "example": "Show this digital coupon at the register to save five dollars."
+  },
+  {
+    "id": "v285",
+    "word": "bargain",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "特價品；划算的交易",
+    "example": "At half the usual price, that winter jacket is a real bargain."
+  },
+  {
+    "id": "v286",
+    "word": "clearance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "清倉拍賣；出清",
+    "example": "The store held a clearance sale to make room for spring items."
+  },
+  {
+    "id": "v287",
+    "word": "cashier",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "收銀員",
+    "example": "The cashier scanned each barcode quickly and bagged the groceries."
+  },
+  {
+    "id": "v288",
+    "word": "checkout",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "結帳櫃檯；結帳流程",
+    "example": "Self-service checkout lanes help reduce waiting times during peak hours."
+  },
+  {
+    "id": "v289",
+    "word": "aisle",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "走道；貨架通道",
+    "example": "Cleaning supplies are located in aisle four near the back."
+  },
+  {
+    "id": "v290",
+    "word": "shelf",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "貨架；層架",
+    "example": "Staff restocked the empty shelf with fresh bread every morning."
+  },
+  {
+    "id": "v291",
+    "word": "counter",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "櫃檯；服務台",
+    "example": "Please leave your online pickup order number at the service counter."
+  },
+  {
+    "id": "v292",
+    "word": "affordable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "價格實惠的；負擔得起的",
+    "example": "The brand is famous for making stylish yet affordable office chairs."
+  },
+  {
+    "id": "v293",
+    "word": "reasonable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "合理的；公道的",
+    "example": "The repair shop charges a reasonable fee for screen replacement."
+  },
+  {
+    "id": "v294",
+    "word": "availability",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "供貨狀況；庫存情形",
+    "example": "Please check product availability online before visiting the showroom."
+  },
+  {
+    "id": "v295",
+    "word": "selection",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "精選商品；多樣選擇",
+    "example": "The department store offers a wide selection of travel luggage."
+  },
+  {
+    "id": "v296",
+    "word": "variety",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "多樣性；各式各樣",
+    "example": "Our bakery sells a variety of fresh sandwiches and pastries."
+  },
+  {
+    "id": "v297",
+    "word": "exchange",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "換貨；交換",
+    "example": "You can exchange the shoes for a larger size at any branch."
+  },
+  {
+    "id": "v298",
+    "word": "voucher",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "禮券；兌換券",
+    "example": "Shoppers spending over one hundred dollars receive a gift voucher."
+  },
+  {
+    "id": "v299",
+    "word": "complimentary",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "免費贈送的",
+    "example": "The store provides complimentary gift wrapping during the holiday season."
+  },
+  {
+    "id": "v300",
+    "word": "seasonal",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "季節性的；當季的",
+    "example": "We update our window displays to feature seasonal clothing collections."
+  },
+  {
+    "id": "v301",
+    "word": "shopper",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "購物者；顧客",
+    "example": "Many weekend shoppers compare prices on their phones before buying."
+  },
+  {
+    "id": "v302",
+    "word": "outlet",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "暢貨中心；直營店",
+    "example": "The shoe company opened a factory outlet near the train station."
+  },
+  {
+    "id": "v303",
+    "word": "showroom",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "展示間；陳列室",
+    "example": "Visitors can test all dining tables in our downtown showroom."
+  },
+  {
+    "id": "v304",
+    "word": "deliver",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "配送；運送",
+    "example": "We deliver fresh groceries to local homes within two hours."
+  },
+  {
+    "id": "v305",
+    "word": "delivery",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "送貨；宅配服務",
+    "example": "Next-day delivery is free for all orders over fifty dollars."
+  },
+  {
+    "id": "v306",
+    "word": "ship",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "出貨；寄送",
+    "example": "We will ship your replacement cable as soon as it arrives."
+  },
+  {
+    "id": "v307",
+    "word": "shipment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "貨物；一批貨運",
+    "example": "The weekly shipment of printer paper arrived ahead of schedule."
+  },
+  {
+    "id": "v308",
+    "word": "carrier",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "貨運公司；承運商",
+    "example": "Please contact the shipping carrier to reschedule your home delivery."
+  },
+  {
+    "id": "v309",
+    "word": "courier",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "快遞員；快遞公司",
+    "example": "A courier picked up the signed documents from our front desk."
+  },
+  {
+    "id": "v310",
+    "word": "freight",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "貨運；運費",
+    "example": "Heavy machinery is usually transported by sea freight to save costs."
+  },
+  {
+    "id": "v311",
+    "word": "cargo",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "貨物（船運或空運）",
+    "example": "Workers unloaded the electronic cargo carefully at the port."
+  },
+  {
+    "id": "v312",
+    "word": "package",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "包裹；包裝盒",
+    "example": "Please check the package for any visible damage upon arrival."
+  },
+  {
+    "id": "v313",
+    "word": "packaging",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "包裝材料；外包裝",
+    "example": "The company switched to recyclable packaging for all online orders."
+  },
+  {
+    "id": "v314",
+    "word": "parcel",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "小包裹；郵件",
+    "example": "A neighbor signed for the parcel while I was at work."
+  },
+  {
+    "id": "v315",
+    "word": "warehouse",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "倉庫；物流中心",
+    "example": "All online orders are packed and shipped from our central warehouse."
+  },
+  {
+    "id": "v316",
+    "word": "inventory",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "庫存；存貨盤點",
+    "example": "The store manager checks inventory levels every Monday morning."
+  },
+  {
+    "id": "v317",
+    "word": "stock",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "存貨；庫存品",
+    "example": "That popular coffee maker is currently out of stock."
+  },
+  {
+    "id": "v318",
+    "word": "supplier",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "供應商；廠商",
+    "example": "Our primary paper supplier promised faster delivery next month."
+  },
+  {
+    "id": "v319",
+    "word": "distribute",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "配銷；分發",
+    "example": "The logistics center distributes bottled water to supermarkets nationwide."
+  },
+  {
+    "id": "v320",
+    "word": "distribution",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "物流配送；分銷",
+    "example": "Opening a southern distribution hub shortened our delivery times."
+  },
+  {
+    "id": "v321",
+    "word": "distributor",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "經銷商；批發配銷商",
+    "example": "We partnered with a trusted distributor to enter the European market."
+  },
+  {
+    "id": "v322",
+    "word": "dispatch",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "發貨；派遣",
+    "example": "Orders placed before noon are dispatched on the same business day."
+  },
+  {
+    "id": "v323",
+    "word": "transit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "運送途中；轉運",
+    "example": "Your order is currently in transit and will arrive tomorrow."
+  },
+  {
+    "id": "v324",
+    "word": "track",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "追蹤（貨件狀態）",
+    "example": "Use the code in your email to track your shipment online."
+  },
+  {
+    "id": "v325",
+    "word": "delay",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "延誤；延遲",
+    "example": "Heavy rain caused a short delay in morning parcel deliveries."
+  },
+  {
+    "id": "v326",
+    "word": "fragile",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "易碎的",
+    "example": "Please place a fragile sticker on every box containing glass bowls."
+  },
+  {
+    "id": "v327",
+    "word": "container",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "貨櫃；容器",
+    "example": "Two shipping containers of office desks arrived at the harbor today."
+  },
+  {
+    "id": "v328",
+    "word": "export",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "出口；外銷",
+    "example": "The factory exports bicycle parts to more than twenty countries."
+  },
+  {
+    "id": "v329",
+    "word": "import",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "進口；輸入",
+    "example": "Our grocery chain imports olive oil directly from southern Italy."
+  },
+  {
+    "id": "v330",
+    "word": "customs",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "海關；關稅檢查",
+    "example": "International shipments may take extra time to clear customs."
+  },
+  {
+    "id": "v331",
+    "word": "destination",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "目的地；收貨地點",
+    "example": "Shipping costs depend on package weight and final destination."
+  },
+  {
+    "id": "v332",
+    "word": "express",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "快捷的；特快的",
+    "example": "Choose express shipping if you need the documents by Friday."
+  },
+  {
+    "id": "v333",
+    "word": "manufacture",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "製造；生產",
+    "example": "This plant manufactures high-precision sensors for electric vehicles."
+  },
+  {
+    "id": "v334",
+    "word": "manufacturer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "製造商；廠商",
+    "example": "Contact the manufacturer directly for technical support and spare parts."
+  },
+  {
+    "id": "v335",
+    "word": "produce",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "生產；製造",
+    "example": "The upgraded line can produce three thousand units per day."
+  },
+  {
+    "id": "v336",
+    "word": "product",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "產品；成品",
+    "example": "Every product undergoes a strict safety check before packaging."
+  },
+  {
+    "id": "v337",
+    "word": "production",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "生產；產量",
+    "example": "Factory production paused briefly during the scheduled power inspection."
+  },
+  {
+    "id": "v338",
+    "word": "productivity",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "生產力；生產效率",
+    "example": "Better lighting on the factory floor improved overall productivity."
+  },
+  {
+    "id": "v339",
+    "word": "factory",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "工廠；製造廠",
+    "example": "The shoe factory installed solar panels on its roof last month."
+  },
+  {
+    "id": "v340",
+    "word": "assemble",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "組裝；裝配",
+    "example": "Technicians assemble each desktop computer by hand in this room."
+  },
+  {
+    "id": "v341",
+    "word": "assembly",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "組裝線；裝配作業",
+    "example": "Each car frame moves smoothly along the automated assembly line."
+  },
+  {
+    "id": "v342",
+    "word": "component",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "零件；組件",
+    "example": "A single faulty component can stop the entire printer from working."
+  },
+  {
+    "id": "v343",
+    "word": "material",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "原料；材料",
+    "example": "We ordered additional raw material to meet rising holiday orders."
+  },
+  {
+    "id": "v344",
+    "word": "quality",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "品質；質量",
+    "example": "Our quality control team tests random samples from every batch."
+  },
+  {
+    "id": "v345",
+    "word": "standard",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "標準；規範",
+    "example": "All exported toys must meet international safety standards."
+  },
+  {
+    "id": "v346",
+    "word": "inspect",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "檢查；檢驗",
+    "example": "Engineers inspect the conveyor belts before the morning shift begins."
+  },
+  {
+    "id": "v347",
+    "word": "inspection",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "檢驗；品管查核",
+    "example": "The factory passed its annual safety inspection without any issues."
+  },
+  {
+    "id": "v348",
+    "word": "inspector",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "品管員；檢驗員",
+    "example": "A quality inspector spotted a small scratch on the metal panel."
+  },
+  {
+    "id": "v349",
+    "word": "defect",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "瑕疵；缺陷",
+    "example": "Any item with a manufacturing defect will be replaced immediately."
+  },
+  {
+    "id": "v350",
+    "word": "defective",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "有瑕疵的；故障的",
+    "example": "Please return the defective headphones to our service center."
+  },
+  {
+    "id": "v351",
+    "word": "durable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "耐用的；堅固的",
+    "example": "These backpacks are made of durable waterproof nylon fabric."
+  },
+  {
+    "id": "v352",
+    "word": "reliability",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "可靠度；穩定性",
+    "example": "Our motors are tested under extreme heat to ensure long-term reliability."
+  },
+  {
+    "id": "v353",
+    "word": "efficient",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "有效率的；節能的",
+    "example": "The new air conditioner is much more energy efficient than before."
+  },
+  {
+    "id": "v354",
+    "word": "efficiency",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "效率；效能",
+    "example": "Reorganizing the packing station greatly improved warehouse efficiency."
+  },
+  {
+    "id": "v355",
+    "word": "efficiently",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "有效率地",
+    "example": "Automated scanners allow workers to sort parcels more efficiently."
+  },
+  {
+    "id": "v356",
+    "word": "specification",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "規格；技術規範",
+    "example": "Check the product specification sheet for exact weight and voltage."
+  },
+  {
+    "id": "v357",
+    "word": "prototype",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "原型機；樣機",
+    "example": "The design team built a working prototype of the smart watch."
+  },
+  {
+    "id": "v358",
+    "word": "capacity",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "產能；容量",
+    "example": "The factory is currently operating at full production capacity."
+  },
+  {
+    "id": "v359",
+    "word": "output",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "產量；輸出量",
+    "example": "Adding a night shift increased our monthly output by thirty percent."
+  },
+  {
+    "id": "v360",
+    "word": "software",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "軟體",
+    "example": "Please close all programs before installing the accounting software."
+  },
+  {
+    "id": "v361",
+    "word": "hardware",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "硬體設備",
+    "example": "Our IT team upgraded the office hardware to speed up daily tasks."
+  },
+  {
+    "id": "v362",
+    "word": "network",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "網路系統；連線網路",
+    "example": "Employees must log in to the secure company network remotely."
+  },
+  {
+    "id": "v363",
+    "word": "server",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "伺服器",
+    "example": "The web server will restart at midnight for routine updates."
+  },
+  {
+    "id": "v364",
+    "word": "database",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "資料庫",
+    "example": "All client contact details are stored in our central database."
+  },
+  {
+    "id": "v365",
+    "word": "website",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "網站",
+    "example": "Customers can download user manuals directly from our website."
+  },
+  {
+    "id": "v366",
+    "word": "optimize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "最佳化；優化",
+    "example": "Engineers worked to optimize the app for faster page loading."
+  },
+  {
+    "id": "v367",
+    "word": "digital",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "數位的；電子化的",
+    "example": "We now send digital invoices instead of printing paper copies."
+  },
+  {
+    "id": "v368",
+    "word": "install",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "安裝；裝設",
+    "example": "The technician will install the new security cameras tomorrow morning."
+  },
+  {
+    "id": "v369",
+    "word": "installation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "安裝；裝配工程",
+    "example": "Free installation is included when you buy a large television."
+  },
+  {
+    "id": "v370",
+    "word": "upgrade",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "升級；汰換更新",
+    "example": "We plan to upgrade our internet plan for faster file transfers."
+  },
+  {
+    "id": "v371",
+    "word": "download",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "下載",
+    "example": "Click the link below to download the latest printer driver."
+  },
+  {
+    "id": "v372",
+    "word": "upload",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "上傳",
+    "example": "Please upload the product photos to the shared cloud folder."
+  },
+  {
+    "id": "v373",
+    "word": "backup",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "備份；備用系統",
+    "example": "Our system creates an automatic data backup every night at two."
+  },
+  {
+    "id": "v374",
+    "word": "password",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "密碼",
+    "example": "Staff members must change their login password every ninety days."
+  },
+  {
+    "id": "v375",
+    "word": "security",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "資訊安全；保全",
+    "example": "The latest patch fixes a minor security issue in the browser."
+  },
+  {
+    "id": "v376",
+    "word": "access",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "存取權限；使用權",
+    "example": "Only authorized technicians have access to the main server room."
+  },
+  {
+    "id": "v377",
+    "word": "accessible",
+    "pos": "adj.",
+    "suffix": "ible",
+    "meaning": "可存取的；易於使用的",
+    "example": "Cloud files remain accessible from both laptops and mobile phones."
+  },
+  {
+    "id": "v378",
+    "word": "compatible",
+    "pos": "adj.",
+    "suffix": "ible",
+    "meaning": "相容的",
+    "example": "Make sure the charger is compatible with your tablet model."
+  },
+  {
+    "id": "v379",
+    "word": "wireless",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "無線的",
+    "example": "The office switched to wireless printers to reduce desk cables."
+  },
+  {
+    "id": "v380",
+    "word": "device",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "裝置；設備",
+    "example": "This compact device monitors room temperature and air humidity."
+  },
+  {
+    "id": "v381",
+    "word": "portable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "可攜式的；輕便的",
+    "example": "Sales staff carry portable projectors for on-site client meetings."
+  },
+  {
+    "id": "v382",
+    "word": "automatic",
+    "pos": "adj.",
+    "suffix": "ic",
+    "meaning": "自動的",
+    "example": "The machine features an automatic shutoff to prevent overheating."
+  },
+  {
+    "id": "v383",
+    "word": "automatically",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "自動地",
+    "example": "The email system automatically sends a tracking number after shipping."
+  },
+  {
+    "id": "v384",
+    "word": "technical",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "技術上的；專業技術的",
+    "example": "Call our toll-free hotline if you experience any technical problems."
+  },
+  {
+    "id": "v385",
+    "word": "technician",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "技術人員；維修技師",
+    "example": "A service technician arrived promptly to repair the broken copier."
+  },
+  {
+    "id": "v386",
+    "word": "program",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "程式；軟體方案",
+    "example": "This scheduling program helps warehouse managers plan delivery routes."
+  },
+  {
+    "id": "v387",
+    "word": "interface",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "操作介面",
+    "example": "Users praised the redesigned app for its clean and simple interface."
+  },
+  {
+    "id": "v388",
+    "word": "maintain",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "維護；保養",
+    "example": "Regular cleaning helps maintain the speed and accuracy of the scanner."
+  },
+  {
+    "id": "v389",
+    "word": "replacement",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "替換品；更換零件",
+    "example": "We ordered a replacement motor for the kitchen ventilation fan."
+  },
+  {
+    "id": "v390",
+    "word": "malfunction",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "故障；運作失常",
+    "example": "Report any machine malfunction to your floor supervisor right away."
+  },
+  {
+    "id": "v391",
+    "word": "operate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "操作；運轉",
+    "example": "Only trained workers are allowed to operate the heavy forklift."
+  },
+  {
+    "id": "v392",
+    "word": "operation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "運作；操作流程",
+    "example": "Normal factory operation resumed once the power cable was fixed."
+  },
+  {
+    "id": "v393",
+    "word": "operator",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "操作員；機台人員",
+    "example": "The machine operator noticed an unusual noise and paused production."
+  },
+  {
+    "id": "v394",
+    "word": "manual",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "使用手冊；說明書",
+    "example": "Read the user manual before turning on the espresso machine."
+  },
+  {
+    "id": "v395",
+    "word": "instruction",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "操作說明；指示",
+    "example": "Follow each step in the assembly instruction sheet carefully."
+  },
+  {
+    "id": "v396",
+    "word": "machinery",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "機械設備（總稱）",
+    "example": "The plant invested in modern packaging machinery to reduce waste."
+  },
+  {
+    "id": "v397",
+    "word": "appliance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "家電；電器設備",
+    "example": "Unplug every small kitchen appliance before leaving the break room."
+  },
+  {
+    "id": "v398",
+    "word": "mechanic",
+    "pos": "n.",
+    "suffix": "ic",
+    "meaning": "技師；機械維修工",
+    "example": "The mechanic checked the delivery van brakes before the long trip."
+  },
+  {
+    "id": "v399",
+    "word": "adjust",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "調整；校準",
+    "example": "Turn the knob clockwise to adjust the screen brightness."
+  },
+  {
+    "id": "v400",
+    "word": "adjustment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "調整；微調",
+    "example": "A quick software adjustment fixed the color issue on the printer."
+  },
+  {
+    "id": "v401",
+    "word": "powerful",
+    "pos": "adj.",
+    "suffix": "ful",
+    "meaning": "強大的；馬力強的",
+    "example": "This powerful vacuum cleaner easily handles heavy workshop dust."
+  },
+  {
+    "id": "v402",
+    "word": "outage",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "停電；服務中斷",
+    "example": "Backup batteries kept our servers running during the brief power outage."
+  },
+  {
+    "id": "v403",
+    "word": "safety",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "安全；防護",
+    "example": "All factory visitors must wear safety glasses inside the workshop."
+  },
+  {
+    "id": "v404",
+    "word": "protective",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "防護的；保護性的",
+    "example": "Workers should put on protective gloves before handling sharp metal."
+  },
+  {
+    "id": "v405",
+    "word": "precaution",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "預防措施；安全防範",
+    "example": "As a safety precaution, turn off the main switch during repairs."
+  },
+  {
+    "id": "v406",
+    "word": "hazard",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "危險；安全隱患",
+    "example": "Loose electrical cables across the walkway create a serious trip hazard."
+  },
+  {
+    "id": "v407",
+    "word": "hazardous",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "危險的；有害的",
+    "example": "Store all hazardous cleaning chemicals in the locked metal cabinet."
+  },
+  {
+    "id": "v408",
+    "word": "regularly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "定期地；規律地",
+    "example": "Clean the air filter regularly to keep the cooling unit working well."
+  },
+  {
+    "id": "v409",
+    "word": "properly",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "正確地；妥善地",
+    "example": "The barcode scanner works properly again after replacing the battery."
+  },
+  {
+    "id": "v410",
+    "word": "securely",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "穩固地；安全地",
+    "example": "Make sure the shipping crate is sealed securely with heavy tape."
+  },
+  {
+    "id": "v411",
+    "word": "temporarily",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "暫時地；臨時地",
+    "example": "The online checkout page is temporarily offline for system upgrades."
+  },
+  {
+    "id": "v412",
+    "word": "modernize",
+    "pos": "v.",
+    "suffix": "ize",
+    "meaning": "現代化；更新設備",
+    "example": "The company plans to modernize its older warehouse equipment this fall."
+  },
+  {
+    "id": "v413",
+    "word": "itinerary",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "行程表",
+    "example": "Please check your travel itinerary before leaving for the airport."
+  },
+  {
+    "id": "v414",
+    "word": "departure",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "出發；離境",
+    "example": "The departure time for flight 204 has been moved up."
+  },
+  {
+    "id": "v415",
+    "word": "arrival",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "到達；抵達",
+    "example": "Guests receive a welcome drink upon their arrival at the hotel."
+  },
+  {
+    "id": "v416",
+    "word": "boarding",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "登機；上車",
+    "example": "Boarding for the express train begins at platform three."
+  },
+  {
+    "id": "v417",
+    "word": "luggage",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "行李",
+    "example": "You may store your luggage at the front desk after checkout."
+  },
+  {
+    "id": "v418",
+    "word": "baggage",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "行李",
+    "example": "Passengers can collect their checked baggage near exit B."
+  },
+  {
+    "id": "v419",
+    "word": "passenger",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "乘客；旅客",
+    "example": "Every passenger must present a valid boarding pass at the gate."
+  },
+  {
+    "id": "v420",
+    "word": "terminal",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "航廈；終點站",
+    "example": "All international flights depart from Terminal Two today."
+  },
+  {
+    "id": "v421",
+    "word": "shuttle",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "接駁車",
+    "example": "A free airport shuttle runs between the hotel and the terminal."
+  },
+  {
+    "id": "v422",
+    "word": "commute",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "通勤",
+    "example": "Many office workers commute to the city by subway every day."
+  },
+  {
+    "id": "v423",
+    "word": "commuter",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "通勤族",
+    "example": "The new train schedule saves each commuter twenty minutes daily."
+  },
+  {
+    "id": "v424",
+    "word": "fare",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "車資；票價",
+    "example": "The bus fare will increase slightly starting next Monday."
+  },
+  {
+    "id": "v425",
+    "word": "cancellation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "取消",
+    "example": "No fee is charged for a cancellation made 24 hours ahead."
+  },
+  {
+    "id": "v426",
+    "word": "flight",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "班機；航班",
+    "example": "My morning flight to Tokyo leaves at eight o'clock sharp."
+  },
+  {
+    "id": "v427",
+    "word": "route",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "路線；航線",
+    "example": "The bus driver took a faster route to avoid downtown traffic."
+  },
+  {
+    "id": "v428",
+    "word": "highway",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "公路；高速公路",
+    "example": "Construction on the north highway will finish by Friday evening."
+  },
+  {
+    "id": "v429",
+    "word": "intersection",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "十字路口",
+    "example": "Turn left at the next intersection to find the parking garage."
+  },
+  {
+    "id": "v430",
+    "word": "detour",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "繞道；改道",
+    "example": "Drivers must follow the detour signs around the closed bridge."
+  },
+  {
+    "id": "v431",
+    "word": "pedestrian",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "行人",
+    "example": "This shopping street is open to pedestrian traffic only."
+  },
+  {
+    "id": "v432",
+    "word": "parking",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "停車；停車位",
+    "example": "Free underground parking is available for all museum visitors."
+  },
+  {
+    "id": "v433",
+    "word": "vehicle",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "車輛",
+    "example": "Every company vehicle is inspected once every six months."
+  },
+  {
+    "id": "v434",
+    "word": "passport",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "護照",
+    "example": "Make sure your passport is valid for at least six months."
+  },
+  {
+    "id": "v435",
+    "word": "ticket",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "車票；機票；門票",
+    "example": "You can buy a round-trip train ticket at the vending machine."
+  },
+  {
+    "id": "v436",
+    "word": "timetable",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "時刻表",
+    "example": "The updated ferry timetable is posted near the ticket counter."
+  },
+  {
+    "id": "v437",
+    "word": "overseas",
+    "pos": "adv.",
+    "suffix": "",
+    "meaning": "在海外；往國外",
+    "example": "Ms. Lin travels overseas twice a year to visit partner offices."
+  },
+  {
+    "id": "v438",
+    "word": "domestic",
+    "pos": "adj.",
+    "suffix": "ic",
+    "meaning": "國內的",
+    "example": "Domestic travelers should arrive at the airport one hour early."
+  },
+  {
+    "id": "v439",
+    "word": "international",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "國際的",
+    "example": "The city will host an international design summit next month."
+  },
+  {
+    "id": "v440",
+    "word": "nonstop",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "直飛的；不停站的",
+    "example": "The airline launched a nonstop flight between Taipei and Seattle."
+  },
+  {
+    "id": "v441",
+    "word": "congestion",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "交通壅塞",
+    "example": "Leave early to avoid severe traffic congestion during rush hour."
+  },
+  {
+    "id": "v442",
+    "word": "accommodation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "住宿；住處",
+    "example": "The company covers hotel accommodation for all business trips."
+  },
+  {
+    "id": "v443",
+    "word": "lodging",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "住宿；旅宿",
+    "example": "Affordable lodging near the exhibition hall sells out quickly."
+  },
+  {
+    "id": "v444",
+    "word": "lobby",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "大廳",
+    "example": "Please meet the tour guide in the hotel lobby at nine."
+  },
+  {
+    "id": "v445",
+    "word": "suite",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "套房",
+    "example": "The hotel upgraded our booking to a corner ocean-view suite."
+  },
+  {
+    "id": "v446",
+    "word": "concierge",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "飯店禮賓人員",
+    "example": "Ask the concierge for directions to the nearest subway station."
+  },
+  {
+    "id": "v447",
+    "word": "amenity",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "便利設施",
+    "example": "The rooftop swimming pool is the hotel's most popular amenity."
+  },
+  {
+    "id": "v448",
+    "word": "hospitality",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "款待；餐旅業",
+    "example": "Thank you for your warm hospitality during our stay in Osaka."
+  },
+  {
+    "id": "v449",
+    "word": "guest",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "房客；賓客",
+    "example": "Each registered guest receives a free pass to the fitness room."
+  },
+  {
+    "id": "v450",
+    "word": "buffet",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "自助餐",
+    "example": "A hot breakfast buffet is served daily from six to ten."
+  },
+  {
+    "id": "v451",
+    "word": "beverage",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "飲料",
+    "example": "Outside food and beverage items are not allowed in the theater."
+  },
+  {
+    "id": "v452",
+    "word": "appetizer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "開胃菜",
+    "example": "We ordered a fresh salad as an appetizer before the main dish."
+  },
+  {
+    "id": "v453",
+    "word": "dessert",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "甜點",
+    "example": "The restaurant is famous for its homemade chocolate cake dessert."
+  },
+  {
+    "id": "v454",
+    "word": "menu",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "菜單",
+    "example": "The cafe updates its seasonal menu at the start of summer."
+  },
+  {
+    "id": "v455",
+    "word": "ingredient",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "食材；原料",
+    "example": "Every dish on the menu uses fresh local ingredients."
+  },
+  {
+    "id": "v456",
+    "word": "recipe",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "食譜",
+    "example": "The bakery still follows the founder's original bread recipe."
+  },
+  {
+    "id": "v457",
+    "word": "catering",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "外燴服務；餐飲承辦",
+    "example": "We hired a local catering service for the company luncheon."
+  },
+  {
+    "id": "v458",
+    "word": "banquet",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "宴會",
+    "example": "Over two hundred guests attended the awards banquet last night."
+  },
+  {
+    "id": "v459",
+    "word": "dine",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "用餐",
+    "example": "Visitors can dine outdoors on the terrace when weather permits."
+  },
+  {
+    "id": "v460",
+    "word": "chef",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "主廚",
+    "example": "The head chef prepared a special five-course dinner for our group."
+  },
+  {
+    "id": "v461",
+    "word": "waiter",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "服務生",
+    "example": "The waiter brought extra glasses of water to our table."
+  },
+  {
+    "id": "v462",
+    "word": "cuisine",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "料理；菜系",
+    "example": "This neighborhood offers a wide variety of Asian and Italian cuisine."
+  },
+  {
+    "id": "v463",
+    "word": "delicious",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "美味的",
+    "example": "Everyone praised the delicious pastries served during the morning break."
+  },
+  {
+    "id": "v464",
+    "word": "vegetarian",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "素食的",
+    "example": "Please tell us in advance if you prefer a vegetarian meal."
+  },
+  {
+    "id": "v465",
+    "word": "tip",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "小費",
+    "example": "A ten percent service charge is included, so no tip is required."
+  },
+  {
+    "id": "v466",
+    "word": "specialty",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "招牌菜；特色",
+    "example": "Grilled sea bass is the house specialty at this harbor restaurant."
+  },
+  {
+    "id": "v467",
+    "word": "refreshment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "茶點；點心",
+    "example": "Light refreshments will be served in the hallway after the talk."
+  },
+  {
+    "id": "v468",
+    "word": "exhibit",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "展出；陳列",
+    "example": "More than forty local artists will exhibit their paintings here."
+  },
+  {
+    "id": "v469",
+    "word": "gallery",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "藝廊；展覽廳",
+    "example": "The downtown gallery closes at six on Sundays and holidays."
+  },
+  {
+    "id": "v470",
+    "word": "museum",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "博物館",
+    "example": "The history museum offers guided tours in four different languages."
+  },
+  {
+    "id": "v471",
+    "word": "festival",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "節慶；嘉年華",
+    "example": "Thousands of visitors gather for the outdoor music festival each summer."
+  },
+  {
+    "id": "v472",
+    "word": "ceremony",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "典禮；儀式",
+    "example": "The opening ceremony starts promptly at ten in the main hall."
+  },
+  {
+    "id": "v473",
+    "word": "celebration",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "慶祝活動",
+    "example": "All residents are invited to the town's fiftieth anniversary celebration."
+  },
+  {
+    "id": "v474",
+    "word": "keynote",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "主題演講",
+    "example": "Dr. Chen will deliver the opening keynote on Friday morning."
+  },
+  {
+    "id": "v475",
+    "word": "lecture",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "演講；講座",
+    "example": "The public lecture on marine wildlife is completely free to attend."
+  },
+  {
+    "id": "v476",
+    "word": "registration",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "報名；登記",
+    "example": "Online registration for the charity run closes this Sunday night."
+  },
+  {
+    "id": "v477",
+    "word": "register",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "報名；註冊",
+    "example": "Students can register for the summer camp on our website."
+  },
+  {
+    "id": "v478",
+    "word": "admission",
+    "pos": "n.",
+    "suffix": "sion",
+    "meaning": "入場費；入場許可",
+    "example": "Museum admission is half price for seniors and college students."
+  },
+  {
+    "id": "v479",
+    "word": "invitation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "邀請；邀請函",
+    "example": "Thank you for your kind invitation to the gallery preview."
+  },
+  {
+    "id": "v480",
+    "word": "pamphlet",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "小冊子",
+    "example": "Pick up an information pamphlet at the visitor center desk."
+  },
+  {
+    "id": "v481",
+    "word": "organizer",
+    "pos": "n.",
+    "suffix": "er",
+    "meaning": "主辦方；籌辦人",
+    "example": "The event organizer arranged extra chairs for the large crowd."
+  },
+  {
+    "id": "v482",
+    "word": "booth",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "攤位",
+    "example": "Visit our display booth near the main entrance for free samples."
+  },
+  {
+    "id": "v483",
+    "word": "stage",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "舞台",
+    "example": "Technicians checked the microphones on stage before the concert started."
+  },
+  {
+    "id": "v484",
+    "word": "concert",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "音樂會",
+    "example": "Tickets for the outdoor jazz concert sold out in two hours."
+  },
+  {
+    "id": "v485",
+    "word": "highlight",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "亮點；精彩部分",
+    "example": "The fireworks show was the highlight of the winter festival."
+  },
+  {
+    "id": "v486",
+    "word": "membership",
+    "pos": "n.",
+    "suffix": "ship",
+    "meaning": "會員資格",
+    "example": "A gym membership includes unlimited access to all yoga classes."
+  },
+  {
+    "id": "v487",
+    "word": "informative",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "資訊豐富的",
+    "example": "Attendees found the safety workshop very clear and informative."
+  },
+  {
+    "id": "v488",
+    "word": "alternative",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "替代的；備選的",
+    "example": "Please suggest an alternative date if Tuesday does not work."
+  },
+  {
+    "id": "v489",
+    "word": "grateful",
+    "pos": "adj.",
+    "suffix": "ful",
+    "meaning": "感激的",
+    "example": "We are grateful to all volunteers who supported today's event."
+  },
+  {
+    "id": "v490",
+    "word": "clinic",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "診所",
+    "example": "The neighborhood dental clinic stays open until eight on weekdays."
+  },
+  {
+    "id": "v491",
+    "word": "hospital",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "醫院",
+    "example": "The new city hospital is located two blocks from the station."
+  },
+  {
+    "id": "v492",
+    "word": "pharmacy",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "藥局",
+    "example": "You can pick up your medicine at the pharmacy across the street."
+  },
+  {
+    "id": "v493",
+    "word": "physician",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "內科醫師",
+    "example": "Consult your physician before starting a new exercise routine."
+  },
+  {
+    "id": "v494",
+    "word": "dentist",
+    "pos": "n.",
+    "suffix": "ist",
+    "meaning": "牙醫",
+    "example": "I booked a cleaning appointment with my dentist for next Tuesday."
+  },
+  {
+    "id": "v495",
+    "word": "patient",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "病患",
+    "example": "Every new patient must fill out a short medical history form."
+  },
+  {
+    "id": "v496",
+    "word": "appointment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "預約；約診",
+    "example": "Call the clinic office if you need to change your appointment."
+  },
+  {
+    "id": "v497",
+    "word": "checkup",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "健康檢查",
+    "example": "Doctors recommend scheduling a routine health checkup once a year."
+  },
+  {
+    "id": "v498",
+    "word": "symptom",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "症狀",
+    "example": "Stay home and rest if you develop any cold symptoms."
+  },
+  {
+    "id": "v499",
+    "word": "treatment",
+    "pos": "n.",
+    "suffix": "ment",
+    "meaning": "治療；療法",
+    "example": "The clinic offers modern physical treatment for sports injuries."
+  },
+  {
+    "id": "v500",
+    "word": "prescription",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "處方箋",
+    "example": "Bring your doctor's prescription when you visit the pharmacy."
+  },
+  {
+    "id": "v501",
+    "word": "medicine",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "藥物；醫學",
+    "example": "Take this medicine twice a day after eating a meal."
+  },
+  {
+    "id": "v502",
+    "word": "nutrition",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "營養",
+    "example": "The wellness center hosts free talks on balanced daily nutrition."
+  },
+  {
+    "id": "v503",
+    "word": "fitness",
+    "pos": "n.",
+    "suffix": "ness",
+    "meaning": "體能；健身",
+    "example": "Our hotel fitness center is open twenty-four hours a day."
+  },
+  {
+    "id": "v504",
+    "word": "wellness",
+    "pos": "n.",
+    "suffix": "ness",
+    "meaning": "健康；保健",
+    "example": "The company launched a new wellness program to encourage daily walking."
+  },
+  {
+    "id": "v505",
+    "word": "workout",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "運動；鍛鍊",
+    "example": "Drink plenty of water before and after an intense workout."
+  },
+  {
+    "id": "v506",
+    "word": "vaccine",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "疫苗",
+    "example": "Free seasonal flu vaccine shots are available at the clinic."
+  },
+  {
+    "id": "v507",
+    "word": "allergy",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "過敏",
+    "example": "Please inform your server if you have any food allergy."
+  },
+  {
+    "id": "v508",
+    "word": "emergency",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "緊急情況",
+    "example": "Keep the emergency exit hallway clear at all times."
+  },
+  {
+    "id": "v509",
+    "word": "recovery",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "康復；復原",
+    "example": "The doctor expects a full recovery within three weeks."
+  },
+  {
+    "id": "v510",
+    "word": "medical",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "醫療的",
+    "example": "Travelers should carry basic medical insurance when going abroad."
+  },
+  {
+    "id": "v511",
+    "word": "physical",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "身體的；體能的",
+    "example": "Regular physical activity helps reduce stress and improve sleep."
+  },
+  {
+    "id": "v512",
+    "word": "healthy",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "健康的",
+    "example": "The cafeteria added more healthy lunch options this month."
+  },
+  {
+    "id": "v513",
+    "word": "prevent",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "預防；防止",
+    "example": "Washing your hands often helps prevent the spread of illness."
+  },
+  {
+    "id": "v514",
+    "word": "examine",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "檢查；診察",
+    "example": "The nurse will examine your blood pressure before seeing the doctor."
+  },
+  {
+    "id": "v515",
+    "word": "clause",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "條款",
+    "example": "Read the cancellation clause carefully before booking the venue."
+  },
+  {
+    "id": "v516",
+    "word": "guideline",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "指導方針；準則",
+    "example": "Please review the safety guidelines posted near the pool entrance."
+  },
+  {
+    "id": "v517",
+    "word": "compliance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "遵守；合規",
+    "example": "The building passed inspection with full compliance to fire codes."
+  },
+  {
+    "id": "v518",
+    "word": "violation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "違規；違反",
+    "example": "Parking in the loading zone is a violation of building rules."
+  },
+  {
+    "id": "v519",
+    "word": "penalty",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "罰款；處罰",
+    "example": "Returning the rental car late incurs an hourly penalty."
+  },
+  {
+    "id": "v520",
+    "word": "fine",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "罰金",
+    "example": "Library members pay a small daily fine for overdue books."
+  },
+  {
+    "id": "v521",
+    "word": "permit",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "許可證",
+    "example": "Event organizers must obtain a city permit for outdoor concerts."
+  },
+  {
+    "id": "v522",
+    "word": "license",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "執照；許可證",
+    "example": "Show your driver's license at the car rental counter."
+  },
+  {
+    "id": "v523",
+    "word": "expiration",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "期滿；到期",
+    "example": "Check the expiration date on your travel pass before boarding."
+  },
+  {
+    "id": "v524",
+    "word": "liability",
+    "pos": "n.",
+    "suffix": "ity",
+    "meaning": "法律責任；義務",
+    "example": "The hotel accepts no liability for items left unattended outside."
+  },
+  {
+    "id": "v525",
+    "word": "consent",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "同意；許可",
+    "example": "Written consent from parents is needed for minor participants."
+  },
+  {
+    "id": "v526",
+    "word": "legal",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "合法的；法律的",
+    "example": "Our legal advisor checked the venue lease for any hidden terms."
+  },
+  {
+    "id": "v527",
+    "word": "mandatory",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "強制的；必須的",
+    "example": "Wearing a safety helmet is mandatory inside the construction zone."
+  },
+  {
+    "id": "v528",
+    "word": "official",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "官方的；正式的",
+    "example": "Please visit the official website for updated event schedules."
+  },
+  {
+    "id": "v529",
+    "word": "confidential",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "機密的",
+    "example": "All patient medical records are kept strictly confidential."
+  },
+  {
+    "id": "v530",
+    "word": "valid",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "有效的",
+    "example": "This discount voucher is valid through the end of October."
+  },
+  {
+    "id": "v531",
+    "word": "prohibit",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "禁止",
+    "example": "Museum rules prohibit flash photography inside the art galleries."
+  },
+  {
+    "id": "v532",
+    "word": "enforce",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "執行；強制實施",
+    "example": "Security staff strictly enforce the building's visitor badge policy."
+  },
+  {
+    "id": "v533",
+    "word": "comply",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "遵守；遵從",
+    "example": "All food vendors must comply with city health standards."
+  },
+  {
+    "id": "v534",
+    "word": "venue",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "場地；會場",
+    "example": "The riverside hotel is an ideal venue for the wedding reception."
+  },
+  {
+    "id": "v535",
+    "word": "auditorium",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "禮堂；演講廳",
+    "example": "The keynote speech will take place in the main auditorium."
+  },
+  {
+    "id": "v536",
+    "word": "ballroom",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "宴會廳",
+    "example": "We reserved the grand ballroom for Saturday's charity dinner."
+  },
+  {
+    "id": "v537",
+    "word": "courtyard",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "中庭；庭院",
+    "example": "Guests gathered in the sunny courtyard for afternoon coffee."
+  },
+  {
+    "id": "v538",
+    "word": "lease",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "租約",
+    "example": "Our office signed a three-year lease for the fifth-floor space."
+  },
+  {
+    "id": "v539",
+    "word": "rent",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "租借；出租",
+    "example": "Tourists can rent bicycles right outside the train station."
+  },
+  {
+    "id": "v540",
+    "word": "rental",
+    "pos": "n.",
+    "suffix": "al",
+    "meaning": "租賃；租金",
+    "example": "The hall rental includes tables, chairs, and a sound system."
+  },
+  {
+    "id": "v541",
+    "word": "landlord",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "房東",
+    "example": "The landlord agreed to repaint the hallway before we move in."
+  },
+  {
+    "id": "v542",
+    "word": "tenant",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "房客；承租人",
+    "example": "Every tenant receives two electronic key cards for the front gate."
+  },
+  {
+    "id": "v543",
+    "word": "renovation",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "翻修；整修",
+    "example": "The east wing of the museum is closed for renovation until July."
+  },
+  {
+    "id": "v544",
+    "word": "entrance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "入口",
+    "example": "Please use the south entrance while the main doors are repaired."
+  },
+  {
+    "id": "v545",
+    "word": "corridor",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "走廊",
+    "example": "Walk down this corridor to find the restrooms and elevators."
+  },
+  {
+    "id": "v546",
+    "word": "elevator",
+    "pos": "n.",
+    "suffix": "or",
+    "meaning": "電梯",
+    "example": "Take the elevator to the tenth floor for the seminar rooms."
+  },
+  {
+    "id": "v547",
+    "word": "seating",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "座位安排；座位區",
+    "example": "Indoor and outdoor seating are both available at the cafe."
+  },
+  {
+    "id": "v548",
+    "word": "spacious",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "寬敞的",
+    "example": "The newly renovated lobby feels bright and spacious."
+  },
+  {
+    "id": "v549",
+    "word": "furnish",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "配備家具",
+    "example": "The landlord will furnish the studio apartment with a desk and sofa."
+  },
+  {
+    "id": "v550",
+    "word": "occupy",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "佔用；使用空間",
+    "example": "Our design team will occupy the entire third floor next week."
+  },
+  {
+    "id": "v551",
+    "word": "suggest",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "建議；提議",
+    "example": "I suggest booking train tickets early for the holiday weekend."
+  },
+  {
+    "id": "v552",
+    "word": "assist",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "協助；幫助",
+    "example": "Our staff are always happy to assist visitors with directions."
+  },
+  {
+    "id": "v553",
+    "word": "provide",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "提供",
+    "example": "The hotel will provide free towels at the swimming pool."
+  },
+  {
+    "id": "v554",
+    "word": "require",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "需要；要求",
+    "example": "This concert hall requires all bags to be checked at entry."
+  },
+  {
+    "id": "v555",
+    "word": "extend",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "延長；擴大",
+    "example": "We decided to extend our stay in Taipei by two days."
+  },
+  {
+    "id": "v556",
+    "word": "participate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "參與；參加",
+    "example": "Local residents are encouraged to participate in the park cleanup."
+  },
+  {
+    "id": "v557",
+    "word": "locate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "找到位置；設於",
+    "example": "Airport staff helped the traveler locate his missing suitcase."
+  },
+  {
+    "id": "v558",
+    "word": "convenient",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "方便的",
+    "example": "The hotel sits in a convenient location next to Central Station."
+  },
+  {
+    "id": "v559",
+    "word": "comfortable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "舒適的",
+    "example": "Wear comfortable walking shoes for the two-hour city tour."
+  },
+  {
+    "id": "v560",
+    "word": "suitable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "合適的",
+    "example": "This bright meeting room is suitable for groups of thirty people."
+  },
+  {
+    "id": "v561",
+    "word": "essential",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "必要的；不可或缺的",
+    "example": "Booking early is essential during the busy cherry blossom season."
+  },
+  {
+    "id": "v562",
+    "word": "additional",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "額外的",
+    "example": "Contact our office if you require any additional travel details."
+  },
+  {
+    "id": "v563",
+    "word": "optional",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "可選擇的；非強制的",
+    "example": "The afternoon boat cruise is an optional activity for conference guests."
+  },
+  {
+    "id": "v564",
+    "word": "currently",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "目前；當前",
+    "example": "The north parking lot is currently closed for surface repairs."
+  },
+  {
+    "id": "v565",
+    "word": "frequently",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "頻繁地；經常",
+    "example": "Airport trains run frequently throughout the morning and evening."
+  },
+  {
+    "id": "v566",
+    "word": "approximately",
+    "pos": "adv.",
+    "suffix": "ly",
+    "meaning": "大約；將近",
+    "example": "The taxi ride from the station takes approximately fifteen minutes."
+  },
+  {
+    "id": "v567",
+    "word": "convenience",
+    "pos": "n.",
+    "suffix": "ence",
+    "meaning": "便利；方便",
+    "example": "Free luggage lockers are provided near the entrance for your convenience."
+  },
+  {
+    "id": "v568",
+    "word": "accomplish",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "完成；達成",
+    "example": "Our team can accomplish this goal before Friday."
+  },
+  {
+    "id": "v569",
+    "word": "advance",
+    "pos": "n.",
+    "suffix": "ance",
+    "meaning": "預先；進展",
+    "example": "Tickets must be purchased two weeks in advance."
+  },
+  {
+    "id": "v570",
+    "word": "allocate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "分配；撥款",
+    "example": "We will allocate more funds to staff training."
+  },
+  {
+    "id": "v571",
+    "word": "ambitious",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "有野心的；宏大的",
+    "example": "The startup announced an ambitious expansion plan."
+  },
+  {
+    "id": "v572",
+    "word": "anticipate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "預期；預料",
+    "example": "We anticipate higher sales during the holiday season."
+  },
+  {
+    "id": "v573",
+    "word": "appropriate",
+    "pos": "adj.",
+    "suffix": "ate",
+    "meaning": "適當的；合適的",
+    "example": "Please wear appropriate attire for the client dinner."
+  },
+  {
+    "id": "v574",
+    "word": "assume",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "假設；承擔",
+    "example": "Ms. Park will assume the role of branch manager."
+  },
+  {
+    "id": "v575",
+    "word": "assure",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "保證；向…確保",
+    "example": "I assure you that the issue will be fixed today."
+  },
+  {
+    "id": "v576",
+    "word": "award",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "獎項；獎金",
+    "example": "The designer won an international award for the chair."
+  },
+  {
+    "id": "v577",
+    "word": "caution",
+    "pos": "n.",
+    "suffix": "tion",
+    "meaning": "謹慎；警告",
+    "example": "Please use caution when walking on the wet floor."
+  },
+  {
+    "id": "v578",
+    "word": "celebrate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "慶祝",
+    "example": "The staff gathered to celebrate the company anniversary."
+  },
+  {
+    "id": "v579",
+    "word": "certificate",
+    "pos": "n.",
+    "suffix": "ate",
+    "meaning": "證書；證明文件",
+    "example": "Graduates receive a completion certificate after the course."
+  },
+  {
+    "id": "v580",
+    "word": "clarify",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "釐清；說明清楚",
+    "example": "Could you clarify the terms on page two?"
+  },
+  {
+    "id": "v581",
+    "word": "collaborate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "合作；協作",
+    "example": "The two teams will collaborate on the mobile app."
+  },
+  {
+    "id": "v582",
+    "word": "commence",
+    "pos": "v.",
+    "suffix": "ence",
+    "meaning": "開始；著手",
+    "example": "Construction on the new bridge will commence in May."
+  },
+  {
+    "id": "v583",
+    "word": "compensate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "補償；賠償",
+    "example": "The airline will compensate passengers for lost luggage."
+  },
+  {
+    "id": "v584",
+    "word": "compile",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "彙編；整理資料",
+    "example": "Please compile the quarterly sales figures by noon."
+  },
+  {
+    "id": "v585",
+    "word": "comprehensive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "全面的；詳盡的",
+    "example": "The report provides a comprehensive overview of the market."
+  },
+  {
+    "id": "v586",
+    "word": "concentrate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "專注；集中",
+    "example": "This year we will concentrate on expanding overseas."
+  },
+  {
+    "id": "v587",
+    "word": "conclude",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "結束；得出結論",
+    "example": "The seminar will conclude with a short Q&A session."
+  },
+  {
+    "id": "v588",
+    "word": "consecutive",
+    "pos": "adj.",
+    "suffix": "ive",
+    "meaning": "連續的",
+    "example": "Sales increased for three consecutive quarters."
+  },
+  {
+    "id": "v589",
+    "word": "considerable",
+    "pos": "adj.",
+    "suffix": "able",
+    "meaning": "相當大的；可觀的",
+    "example": "The team saved a considerable amount of time."
+  },
+  {
+    "id": "v590",
+    "word": "consistent",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "一致的；穩定的",
+    "example": "Customers trust our brand for its consistent quality."
+  },
+  {
+    "id": "v591",
+    "word": "consult",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "諮詢；請教",
+    "example": "You should consult a lawyer before signing the lease."
+  },
+  {
+    "id": "v592",
+    "word": "contribute",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "貢獻；投稿",
+    "example": "Every department contributed to the charity drive."
+  },
+  {
+    "id": "v593",
+    "word": "coordinate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "協調；統籌",
+    "example": "Sara will coordinate the travel plans for the speakers."
+  },
+  {
+    "id": "v594",
+    "word": "correspond",
+    "pos": "v.",
+    "suffix": "",
+    "meaning": "通信；相符合",
+    "example": "The invoice numbers correspond to last month orders."
+  },
+  {
+    "id": "v595",
+    "word": "courteous",
+    "pos": "adj.",
+    "suffix": "ous",
+    "meaning": "有禮貌的；客氣的",
+    "example": "Our drivers are trained to be punctual and courteous."
+  },
+  {
+    "id": "v596",
+    "word": "criteria",
+    "pos": "n.",
+    "suffix": "",
+    "meaning": "標準；準則",
+    "example": "Applicants must meet all three selection criteria."
+  },
+  {
+    "id": "v597",
+    "word": "crucial",
+    "pos": "adj.",
+    "suffix": "al",
+    "meaning": "關鍵的；至關重要的",
+    "example": "Clear communication is crucial for project success."
+  },
+  {
+    "id": "v598",
+    "word": "customary",
+    "pos": "adj.",
+    "suffix": "",
+    "meaning": "習慣上的；慣例的",
+    "example": "It is customary to send a thank-you note after an interview."
+  },
+  {
+    "id": "v599",
+    "word": "dedicate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "奉獻；投入",
+    "example": "We dedicate ten percent of profits to green energy."
+  },
+  {
+    "id": "v600",
+    "word": "demonstrate",
+    "pos": "v.",
+    "suffix": "ate",
+    "meaning": "示範；展示",
+    "example": "The sales rep will demonstrate the new coffee machine."
   }
 ]
