@@ -1,50 +1,390 @@
 @import "tailwindcss";
 
-:root {
+/* ==========================================================================
+   TOEIC-400 Sprint 設計系統（承襲 chatbotV4 / V6 視覺語言）
+   亮色預設（light）：夢可愛 Pastel Neo-Brutalism
+   暗色模式（dark）：地雷系夜色 Jirai-kei Neo-Brutalism
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-outer: #F7D8E8;
+  --bg-app: #FFF0F5;
+  --bg-grid: rgba(58, 32, 51, 0.048);
+  --bg-dot: rgba(155, 155, 255, 0.20);
+  --bg-card: #FFFFFF;
+  --bg-card-soft: #FFF8FB;
+  --bg-header: rgba(255, 240, 245, 0.94);
+
+  --ink: #3A2033;
+  --ink-muted: #7C5B73;
+  --ink-subtle: #9A7A91;
+
+  --border-color: #3A2033;
+  --border-dashed: rgba(124, 91, 115, 0.34);
+
+  --shadow-color: #3A2033;
+  --shadow-neo-xs: 1.5px 1.5px 0px var(--shadow-color);
+  --shadow-neo-sm: 2px 2px 0px var(--shadow-color);
+  --shadow-neo-btn: 2.5px 2.5px 0px var(--shadow-color);
+  --shadow-neo-press: 0.5px 0.5px 0px var(--shadow-color);
+  --shadow-neo-card: 3.5px 3.5px 0px var(--shadow-color);
+  --shadow-neo-md: 4px 4px 0px var(--shadow-color);
+  --shadow-neo-frame: 8px 8px 0px var(--shadow-color);
+
+  --accent-grad: linear-gradient(90deg, #9B9BFF 0%, #D8A7FF 52%, #8CE8E5 100%);
+  --grad-ink: #3A2033;
+  --accent-pink: #FFB8DC;
+  --accent-purple: #D8A7FF;
+  --accent-periwinkle: #9B9BFF;
+  --accent-aqua: #8CE8E5;
+  --accent-mint: #5CE1A0;
+  --accent-yellow: #FFD166;
+  --accent-lavender: #E2D4FA;
+  --accent-lavender-ink: #3A2033;
+
+  --ok-bg: #5CE1A0;
+  --ok-soft: #E0F9EC;
+  --ok-ink: #1C4A33;
+  --warn-bg: #FFD166;
+  --warn-soft: #FFF4D4;
+  --warn-ink: #5A3A00;
+  --danger-bg: #FFE3EC;
+  --danger-ink: #C92A54;
+  --danger-solid: #FF7BA5;
+
+  --btn-dark-bg: #231F26;
+  --btn-dark-ink: #FFFFFF;
+  --sparkle-a: #D8A7FF;
+  --sparkle-b: #8CE8E5;
+
+  /* 熱力圖五階色（亮色：柔白 → 薄荷粉綠 → 薰衣草霓虹） */
+  --heat-0: #F8E8F0;
+  --heat-1: #C8F7DC;
+  --heat-2: #7EEBB4;
+  --heat-3: #5CE1A0;
+  --heat-4: #9B9BFF;
+
+  --font-main: "Zen Maru Gothic", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="dark"] {
   color-scheme: dark;
+
+  --bg-outer: #110D18;
+  --bg-app: #1A1523;
+  --bg-grid: rgba(245, 184, 230, 0.055);
+  --bg-dot: rgba(185, 158, 255, 0.14);
+  --bg-card: #251E30;
+  --bg-card-soft: #2E253D;
+  --bg-header: rgba(26, 21, 35, 0.94);
+
+  --ink: #FDF2F8;
+  --ink-muted: #C8B6D6;
+  --ink-subtle: #9D8BB0;
+
+  --border-color: #E8B4E3;
+  --border-dashed: rgba(232, 180, 227, 0.30);
+
+  --shadow-color: #0E0A14;
+  --shadow-neo-xs: 1.5px 1.5px 0px var(--shadow-color);
+  --shadow-neo-sm: 2px 2px 0px var(--shadow-color);
+  --shadow-neo-btn: 2.5px 2.5px 0px var(--shadow-color);
+  --shadow-neo-press: 0.5px 0.5px 0px var(--shadow-color);
+  --shadow-neo-card: 3.5px 3.5px 0px var(--shadow-color);
+  --shadow-neo-md: 4px 4px 0px var(--shadow-color);
+  --shadow-neo-frame: 8px 8px 0px var(--shadow-color);
+
+  --accent-grad: linear-gradient(90deg, #9B9BFF 0%, #D8A7FF 52%, #8CE8E5 100%);
+  --grad-ink: #1A1523;
+  --accent-pink: #FF9ECE;
+  --accent-purple: #D8A7FF;
+  --accent-periwinkle: #B4B4FF;
+  --accent-aqua: #8CE8E5;
+  --accent-mint: #5CE1A0;
+  --accent-yellow: #FFD166;
+  --accent-lavender: #3E2F5A;
+  --accent-lavender-ink: #FDF2F8;
+
+  --ok-bg: #5CE1A0;
+  --ok-soft: #1D3B32;
+  --ok-ink: #A7F3D0;
+  --warn-bg: #FFD166;
+  --warn-soft: #3E3320;
+  --warn-ink: #FDE68A;
+  --danger-bg: #4A1D31;
+  --danger-ink: #FF8FB1;
+  --danger-solid: #FF7BA5;
+
+  --btn-dark-bg: #E0B8FF;
+  --btn-dark-ink: #1A1523;
+  --sparkle-a: #E8B4E3;
+  --sparkle-b: #8CE8E5;
+
+  /* 熱力圖五階色（暗色：地雷紫黑 → 霓虹薄荷 → 夢幻紫粉） */
+  --heat-0: #2E253D;
+  --heat-1: #23493E;
+  --heat-2: #348E68;
+  --heat-3: #5CE1A0;
+  --heat-4: #FF9ECE;
 }
 
 @layer base {
   html,
   body {
+    margin: 0;
+    padding: 0;
     min-height: 100dvh;
-    background-color: #020617;
-    color: #f1f5f9;
+    background-color: var(--bg-outer);
+    color: var(--ink);
+    font-family: var(--font-main);
     -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
   }
 
   button:focus-visible,
   a:focus-visible,
   input:focus-visible {
-    outline: 2px solid #38bdf8;
+    outline: 2.5px solid var(--accent-periwinkle);
     outline-offset: 2px;
   }
 }
 
+/* ===== 外框與粉彩格紋畫布 ===== */
+.neo-outer {
+  min-height: 100dvh;
+  background-color: var(--bg-outer);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: background-color 0.25s ease;
+}
+
+.neo-frame {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-app);
+  background-image:
+    radial-gradient(var(--bg-dot) 1.6px, transparent 1.6px),
+    linear-gradient(to right, var(--bg-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--bg-grid) 1px, transparent 1px);
+  background-size: 28px 28px, 28px 28px, 28px 28px;
+  background-position: 14px 14px, 0 0, 0 0;
+  transition: background-color 0.25s ease;
+}
+
+@media (min-width: 620px) {
+  .neo-outer {
+    padding: 20px 16px;
+    align-items: center;
+  }
+  .neo-frame {
+    width: min(94vw, 580px);
+    min-height: min(92dvh, 880px);
+    max-height: 94dvh;
+    border-radius: 34px;
+    border: 3.5px solid var(--border-color);
+    box-shadow: var(--shadow-neo-frame);
+    overflow: hidden;
+  }
+}
+
+/* 四芒星背景微飾 */
+.bg-sparkle {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.32;
+  z-index: 0;
+  stroke: var(--border-color);
+  stroke-width: 1.5;
+}
+
+/* ===== 核心 Neo-Brutalist 元件積木 ===== */
+.neo-card {
+  background: var(--bg-card);
+  border: 2.5px solid var(--border-color);
+  border-radius: 22px;
+  box-shadow: var(--shadow-neo-card);
+  color: var(--ink);
+}
+
+.neo-card-soft {
+  background: var(--bg-card-soft);
+  border: 2px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow-neo-sm);
+  color: var(--ink);
+}
+
+.neo-btn {
+  border: 2px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--bg-card);
+  color: var(--ink);
+  box-shadow: var(--shadow-neo-btn);
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.14s ease, background-color 0.15s ease;
+}
+
+.neo-btn:hover:not(:disabled) {
+  filter: brightness(1.02);
+}
+
+.neo-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-neo-press);
+}
+
+.neo-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.neo-btn-grad {
+  background: var(--accent-grad);
+  color: var(--grad-ink);
+}
+
+.neo-btn-dark {
+  background: var(--btn-dark-bg);
+  color: var(--btn-dark-ink);
+}
+
+.neo-btn-pink {
+  background: var(--accent-pink);
+  color: #3A2033;
+}
+
+.neo-btn-mint {
+  background: var(--ok-bg);
+  color: #3A2033;
+}
+
+.neo-btn-yellow {
+  background: var(--warn-bg);
+  color: #3A2033;
+}
+
+.neo-btn-danger {
+  background: var(--danger-bg);
+  color: var(--danger-ink);
+}
+
+.neo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--ink);
+  box-shadow: var(--shadow-neo-xs);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.neo-input {
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-card-soft);
+  color: var(--ink);
+  font-weight: 700;
+  outline: none;
+  transition: box-shadow 0.14s ease;
+}
+
+.neo-input:focus {
+  box-shadow: var(--shadow-neo-btn);
+}
+
+.neo-divider {
+  border-top: 2px dashed var(--border-dashed);
+}
+
+.neo-progress-track {
+  background: var(--bg-app);
+  border: 2px solid var(--border-color);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.neo-progress-fill {
+  background: var(--accent-grad);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 .safe-bottom {
-  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  padding-bottom: max(0.6rem, env(safe-area-inset-bottom));
 }
 
-/* 3D flip card helpers */
-.perspective-1000 {
-  perspective: 1000px;
+/* 微動畫 */
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.96) translateY(6px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
 }
 
-.preserve-3d {
-  transform-style: preserve-3d;
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(6px); }
+  70% { transform: translateX(-4px); }
+  88% { transform: translateX(3px); }
 }
 
-.backface-hidden {
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+@keyframes matchVanish {
+  0% { transform: scale(1); opacity: 1; }
+  40% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(0.88); opacity: 0.32; }
 }
 
-.rotate-y-180 {
-  transform: rotateY(180deg);
+.animate-pop-in {
+  animation: popIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-shake {
+  animation: shakeX 0.32s ease-in-out both;
+}
+
+.animate-match-done {
+  animation: matchVanish 0.26s ease-out forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.neo-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.neo-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.neo-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-dashed);
+  border-radius: 999px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .motion-safe-flip {
-    transition-duration: 0.01ms !important;
+  .animate-pop-in,
+  .animate-shake,
+  .animate-match-done {
+    animation-duration: 0.01ms !important;
   }
 }

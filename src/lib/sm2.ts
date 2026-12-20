@@ -39,6 +39,8 @@ export function calculateVocabReview(
     nextReviewAt: now + intervalDays * DAY_MS,
     mastered: rating === 'instant',
     lastRating: rating,
+    forgotCount: (current?.forgotCount ?? 0) + (rating === 'forgot' ? 1 : 0),
+    reviewCount: (current?.reviewCount ?? 0) + 1,
     updatedAt: now,
   };
 }

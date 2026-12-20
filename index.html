@@ -1,16 +1,32 @@
 <!doctype html>
-<html lang="zh-Hant" class="dark">
+<html lang="zh-Hant" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#0f172a" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="description" content="TOEIC-400 Sprint — 個人多益搶分讀書庫 PWA，支援離線刷單字、Part 5 遮罩秒殺、Part 7 掃描高亮與 P2P 跨裝置進度同步。" />
+    <meta name="theme-color" id="metaThemeColor" content="#FFF0F5" />
+    <meta name="description" content="TOEIC-400 Sprint — 個人多益搶分讀書庫 PWA，支援中式逐字例句刷單字、複習小遊戲、活躍熱力圖報表、Part 5 遮罩秒殺、Part 7 掃描高亮與 P2P 跨裝置進度同步。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;800&family=Noto+Sans+TC:wght@500;700;900&family=Zen+Maru+Gothic:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('toeic_ui_theme');
+          var theme = saved === 'dark' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.getElementById('metaThemeColor');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#1A1523' : '#FFF0F5');
+        } catch (e) {}
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./pwa-192x192.png" />
     <title>TOEIC-400 Sprint｜多益搶分讀書庫</title>
   </head>
-  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

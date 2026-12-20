@@ -1,9 +1,11 @@
 import type { Part5Item, Part7Item, VocabItem } from '../types';
+import type { GlossDict } from './glossEngine';
 
 export interface ToeicDataset {
   vocab: VocabItem[];
   part5: Part5Item[];
   part7: Part7Item[];
+  glossDict: GlossDict;
 }
 
 function buildDataUrl(filename: string): string {
@@ -22,10 +24,11 @@ async function fetchJson<T>(filename: string): Promise<T> {
 }
 
 export async function loadAllDatasets(): Promise<ToeicDataset> {
-  const [vocab, part5, part7] = await Promise.all([
+  const [vocab, part5, part7, glossDict] = await Promise.all([
     fetchJson<VocabItem[]>('vocab.json'),
     fetchJson<Part5Item[]>('part5.json'),
     fetchJson<Part7Item[]>('part7.json'),
+    fetchJson<GlossDict>('gloss-dict.json').catch(() => ({}) as GlossDict),
   ]);
-  return { vocab, part5, part7 };
+  return { vocab, part5, part7, glossDict };
 }

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ArrowRight, CheckCircle2, Eye, EyeOff, RotateCcw, XCircle } from 'lucide-react';
+import { playError, playSuccess } from '../lib/sound';
 import type { Part5Item, UserProgress } from '../types';
 
 interface Part5DrillProps {
@@ -39,7 +40,7 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
   const [selected, setSelected] = useState<number | null>(null);
 
   if (items.length === 0) {
-    return <p className="text-sm text-slate-400">目前沒有 Part 5 題庫資料。</p>;
+    return <p className="text-sm font-bold" style={{ color: 'var(--ink-muted)' }}>目前沒有 Part 5 題庫資料。</p>;
   }
 
   const current = items[index];
@@ -53,6 +54,9 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
 
     const prev = progressMap.get(current.id);
     const correct = optionIdx === current.answer;
+    if (correct) playSuccess(2);
+    else playError();
+
     const record: UserProgress = {
       itemId: current.id,
       kind: 'part5',
@@ -77,11 +81,11 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
   };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 animate-pop-in">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h1 className="text-xl font-bold text-white">Part 5 詞性秒殺特訓</h1>
-          <p className="text-xs text-slate-400">
+          <h1 className="text-xl font-black">Part 5 詞性秒殺特訓</h1>
+          <p className="text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
             第 {index + 1} / {items.length} 題（{current.id}）
           </p>
         </div>
@@ -93,55 +97,61 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
             setBlindMode((v) => !v);
             setPeekFull(false);
           }}
-          className={`inline-flex min-h-[40px] items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
-            blindMode
-              ? 'border-violet-400/60 bg-violet-500/20 text-violet-200'
-              : 'border-slate-700 bg-slate-900 text-slate-300'
+          className={`neo-btn inline-flex min-h-[38px] items-center gap-1.5 px-3 py-1.5 text-xs ${
+            blindMode ? 'neo-btn-grad' : ''
           }`}
         >
-          {blindMode ? (
-            <EyeOff className="h-4 w-4 text-violet-300" aria-hidden="true" />
-          ) : (
-            <Eye className="h-4 w-4 text-slate-400" aria-hidden="true" />
-          )}
+          {blindMode ? <EyeOff className="h-4 w-4" aria-hidden="true" /> : <Eye className="h-4 w-4" aria-hidden="true" />}
           遮罩模式：{blindMode ? '開' : '關'}
         </button>
       </div>
 
-      {/* Question Card */}
-      <section className="rounded-2xl border border-slate-800 bg-slate-900 p-5 shadow-lg">
-        <div className="mb-3 flex items-center justify-between text-xs text-slate-400">
+      {/* 題幹卡 */}
+      <section className="neo-card p-5">
+        <div className="mb-3 flex items-center justify-between text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
           <span>
-            {blindMode && !peekFull
-              ? '遮罩中：只看空格前後各 2 個字秒判詞性'
-              : '完整題幹'}
+            {blindMode && !peekFull ? '✦ 遮罩中：只看空格前後各 2 個字秒判詞性' : '完整題幹'}
           </span>
           {blindMode && answered && (
             <button
               type="button"
               onClick={() => setPeekFull((v) => !v)}
-              className="font-semibold text-sky-400 hover:text-sky-300"
+              className="font-black underline decoration-dotted"
+              style={{ color: 'var(--ink)' }}
             >
               {peekFull ? '回到遮罩' : '顯示完整句子'}
             </button>
           )}
         </div>
 
-        <p lang="en" className="text-xl leading-relaxed font-semibold text-white">
+        <p lang="en" className="text-xl font-black leading-relaxed" style={{ color: 'var(--ink)' }}>
           {blindMode && !peekFull ? (
             <>
               {blindParts.hasPrefixMask && (
-                <span className="mr-2 inline-block rounded bg-slate-800 px-2 py-0.5 text-sm text-slate-500 select-none">
+                <span
+                  className="mr-2 inline-block rounded-lg px-2 py-0.5 text-sm select-none"
+                  style={{ background: 'var(--bg-app)', color: 'var(--ink-subtle)', border: '1.5px dashed var(--border-dashed)' }}
+                >
                   •••••
                 </span>
               )}
               <span>{blindParts.beforeWords}</span>{' '}
-              <span className="mx-1 inline-block min-w-[72px] rounded-lg border-b-2 border-sky-400 bg-sky-500/15 px-2.5 py-0.5 text-center font-bold text-sky-300">
+              <span
+                className="mx-1 inline-block min-w-[74px] rounded-xl px-2.5 py-0.5 text-center font-black"
+                style={{
+                  background: 'var(--accent-grad)',
+                  color: 'var(--grad-ink)',
+                  border: '2px solid var(--border-color)',
+                }}
+              >
                 {answered ? current.options[current.answer] : '___'}
               </span>{' '}
               <span>{blindParts.afterWords}</span>
               {blindParts.hasSuffixMask && (
-                <span className="ml-2 inline-block rounded bg-slate-800 px-2 py-0.5 text-sm text-slate-500 select-none">
+                <span
+                  className="ml-2 inline-block rounded-lg px-2 py-0.5 text-sm select-none"
+                  style={{ background: 'var(--bg-app)', color: 'var(--ink-subtle)', border: '1.5px dashed var(--border-dashed)' }}
+                >
                   •••••
                 </span>
               )}
@@ -151,7 +161,14 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
               <span key={i}>
                 {segment}
                 {i < arr.length - 1 && (
-                  <span className="mx-1 inline-block min-w-[72px] rounded-lg border-b-2 border-sky-400 bg-sky-500/15 px-2.5 py-0.5 text-center font-bold text-sky-300">
+                  <span
+                    className="mx-1 inline-block min-w-[74px] rounded-xl px-2.5 py-0.5 text-center font-black"
+                    style={{
+                      background: 'var(--accent-grad)',
+                      color: 'var(--grad-ink)',
+                      border: '2px solid var(--border-color)',
+                    }}
+                  >
                     {answered ? current.options[current.answer] : '___'}
                   </span>
                 )}
@@ -161,22 +178,17 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
         </p>
       </section>
 
-      {/* Options */}
+      {/* 四選一選項 */}
       <div className="space-y-2.5">
         {current.options.map((option, idx) => {
           const isThisCorrect = idx === current.answer;
           const isThisSelected = idx === selected;
 
-          let styleClass =
-            'border-slate-800 bg-slate-900/90 text-slate-100 hover:border-sky-500/60 hover:bg-slate-900';
+          let extraClass = '';
           if (answered) {
-            if (isThisCorrect) {
-              styleClass = 'border-emerald-400 bg-emerald-500/15 text-emerald-100';
-            } else if (isThisSelected) {
-              styleClass = 'border-rose-400 bg-rose-500/15 text-rose-100';
-            } else {
-              styleClass = 'border-slate-800/70 bg-slate-900/40 text-slate-500';
-            }
+            if (isThisCorrect) extraClass = 'neo-btn-mint';
+            else if (isThisSelected) extraClass = 'animate-shake neo-btn-danger';
+            else extraClass = 'opacity-45';
           }
 
           return (
@@ -185,45 +197,48 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
               type="button"
               disabled={answered}
               onClick={() => void handleSelect(idx)}
-              className={`flex min-h-[56px] w-full items-center justify-between rounded-2xl border px-4 py-3 text-left transition active:scale-[0.99] disabled:cursor-default ${styleClass}`}
+              className={`neo-btn flex min-h-[54px] w-full items-center justify-between rounded-2xl px-4 py-3 text-left ${extraClass}`}
             >
               <div className="flex items-center gap-3">
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-800 text-xs font-bold text-slate-300">
+                <span
+                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg font-mono text-xs font-black"
+                  style={{
+                    background: 'var(--bg-app)',
+                    color: 'var(--ink)',
+                    border: '1.5px solid var(--border-color)',
+                  }}
+                >
                   {OPTION_LABELS[idx]}
                 </span>
-                <span lang="en" className="text-base font-semibold">
+                <span lang="en" className="text-base font-black">
                   {option}
                 </span>
               </div>
 
-              {answered && isThisCorrect && (
-                <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-400" aria-hidden="true" />
-              )}
-              {answered && isThisSelected && !isThisCorrect && (
-                <XCircle className="h-5 w-5 shrink-0 text-rose-400" aria-hidden="true" />
-              )}
+              {answered && isThisCorrect && <CheckCircle2 className="h-5 w-5 shrink-0" aria-hidden="true" />}
+              {answered && isThisSelected && !isThisCorrect && <XCircle className="h-5 w-5 shrink-0" aria-hidden="true" />}
             </button>
           );
         })}
       </div>
 
-      {/* Feedback & Tip */}
+      {/* 回饋與口訣 */}
       <div aria-live="polite">
         {answered && (
           <div
-            className={`rounded-2xl border p-4 ${
-              isCorrect
-                ? 'border-emerald-500/40 bg-emerald-950/50'
-                : 'border-rose-500/40 bg-rose-950/50'
-            }`}
+            className="neo-card p-4 animate-pop-in"
+            style={{ background: isCorrect ? 'var(--ok-soft)' : 'var(--danger-bg)' }}
           >
-            <p className={`text-sm font-bold ${isCorrect ? 'text-emerald-300' : 'text-rose-300'}`}>
+            <p className="text-sm font-black" style={{ color: isCorrect ? 'var(--ink)' : 'var(--danger-ink)' }}>
               {isCorrect
-                ? '答對了！秒殺成功'
+                ? '✦ 答對了！秒殺成功'
                 : `答錯了，正確答案是 (${OPTION_LABELS[current.answer]}) ${current.options[current.answer]}`}
             </p>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-100">
-              <span className="mr-1.5 rounded bg-amber-400/20 px-1.5 py-0.5 text-xs font-bold text-amber-300">
+            <p className="mt-2 text-sm font-bold leading-relaxed" style={{ color: 'var(--ink)' }}>
+              <span
+                className="neo-pill mr-1.5 px-2 py-0.5 text-[11px]"
+                style={{ background: 'var(--warn-bg)', color: '#3A2033' }}
+              >
                 秒殺口訣
               </span>
               {current.tip}
@@ -233,7 +248,7 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
               <button
                 type="button"
                 onClick={handleResetCurrent}
-                className="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-300 transition hover:text-white"
+                className="neo-btn inline-flex min-h-[44px] items-center justify-center gap-1.5 px-3.5 py-2 text-xs"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 重做這題
@@ -241,7 +256,7 @@ export function Part5Drill({ items, progressMap, onSaveProgress }: Part5DrillPro
               <button
                 type="button"
                 onClick={handleNext}
-                className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-xl bg-sky-500 px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-sky-400 active:scale-[0.99]"
+                className="neo-btn neo-btn-grad inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 px-4 py-2.5 text-sm"
               >
                 下一題
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

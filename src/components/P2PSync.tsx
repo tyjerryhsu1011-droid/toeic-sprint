@@ -15,11 +15,13 @@ import {
 } from 'lucide-react';
 import {
   createBackupPayload,
+  getAllDailyActivity,
+  getAllGameScores,
   getAllProgress,
-  mergeProgressRecords,
+  mergeSyncData,
   parseAndImportBackup,
 } from '../db';
-import type { MergeSummary, UserProgress } from '../types';
+import type { DailyActivity, GameBestScore, MergeSummary, UserProgress } from '../types';
 
 interface P2PSyncProps {
   onProgressSynced: () => Promise<void>;
@@ -28,8 +30,10 @@ interface P2PSyncProps {
 type SyncMode = 'host' | 'client';
 
 interface SyncPacket {
-  type: 'toeic-sync-v1';
+  type: 'toeic-sync-v1' | 'toeic-sync-v2';
   userProgress: UserProgress[];
+  dailyActivity?: DailyActivity[];
+  gameScores?: GameBestScore[];
 }
 
 const PEER_PREFIX = 'toeic400sprint-';
@@ -96,27 +100,37 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
       if (
         !packet ||
         typeof packet !== 'object' ||
-        (packet as SyncPacket).type !== 'toeic-sync-v1' ||
+        ((packet as SyncPacket).type !== 'toeic-sync-v1' && (packet as SyncPacket).type !== 'toeic-sync-v2') ||
         !Array.isArray((packet as SyncPacket).userProgress)
       ) {
         return;
       }
 
-      const incoming = (packet as SyncPacket).userProgress;
-      const summary = await mergeProgressRecords(incoming);
+      const syncPkg = packet as SyncPacket;
+      const summary = await mergeSyncData(
+        syncPkg.userProgress,
+        Array.isArray(syncPkg.dailyActivity) ? syncPkg.dailyActivity : [],
+        Array.isArray(syncPkg.gameScores) ? syncPkg.gameScores : [],
+      );
       await onProgressSynced();
 
       if (sendReply) {
-        const latestLocal = await getAllProgress();
+        const [latestLocal, latestActivity, latestScores] = await Promise.all([
+          getAllProgress(),
+          getAllDailyActivity(),
+          getAllGameScores(),
+        ]);
         const reply: SyncPacket = {
-          type: 'toeic-sync-v1',
+          type: 'toeic-sync-v2',
           userProgress: latestLocal,
+          dailyActivity: latestActivity,
+          gameScores: latestScores,
         };
         conn.send(reply);
       }
 
       setMergeSummary(summary);
-      setStatus('雙向同步完成！已保留兩端最新學習紀錄。');
+      setStatus('雙向同步完成！已保留兩端最新學習紀錄與活躍熱力圖。');
       setConnecting(false);
     },
     [onProgressSynced],
@@ -206,10 +220,16 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
         conn.on('open', async () => {
           window.clearTimeout(timeoutId);
           setStatus('已連上主機，正在傳送本機進度...');
-          const localRecords = await getAllProgress();
+          const [localRecords, localActivity, localScores] = await Promise.all([
+            getAllProgress(),
+            getAllDailyActivity(),
+            getAllGameScores(),
+          ]);
           const packet: SyncPacket = {
-            type: 'toeic-sync-v1',
+            type: 'toeic-sync-v2',
             userProgress: localRecords,
+            dailyActivity: localActivity,
+            gameScores: localScores,
           };
           conn.send(packet);
         });
@@ -239,7 +259,6 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
     setErrorMsg('');
     setScanning(true);
 
-    // 等掃描容器渲染後再啟動相機
     window.setTimeout(async () => {
       try {
         const scanner = new Html5Qrcode(scannerElementId);
@@ -254,9 +273,7 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
               void connectToHost(code);
             }
           },
-          () => {
-            // 掃描中找不到條碼為正常影格，略過
-          },
+          () => {},
         );
       } catch {
         setErrorMsg('無法開啟相機（請確認瀏覽器已允許相機權限，或直接手動輸入連接碼）。');
@@ -308,25 +325,24 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
   };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 animate-pop-in">
       <div>
-        <h1 className="text-xl font-bold text-white">P2P 進度同步中心</h1>
-        <p className="text-xs text-slate-400">
-          點對點直連同步（Last-Write-Wins），不經雲端資料庫保存個人紀錄。
+        <h1 className="text-xl font-black">P2P 進度同步中心</h1>
+        <p className="text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
+          點對點直連同步（Last-Write-Wins），連同熱力圖與遊戲紀錄一起合併。
         </p>
       </div>
 
-      {/* Mode Switcher */}
-      <div className="grid grid-cols-2 gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-1.5">
+      {/* 模式切換 */}
+      <div className="neo-card grid grid-cols-2 gap-2 p-1.5">
         <button
           type="button"
           aria-pressed={mode === 'host'}
           onClick={() => setMode('host')}
-          className={`flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-bold transition ${
-            mode === 'host'
-              ? 'bg-sky-500 text-slate-950 shadow'
-              : 'text-slate-300 hover:bg-slate-800'
+          className={`flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-black transition ${
+            mode === 'host' ? 'neo-btn neo-btn-grad' : ''
           }`}
+          style={mode === 'host' ? undefined : { color: 'var(--ink-muted)' }}
         >
           <Laptop className="h-4 w-4" aria-hidden="true" />
           主機模式（電腦）
@@ -336,47 +352,53 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
           type="button"
           aria-pressed={mode === 'client'}
           onClick={() => setMode('client')}
-          className={`flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-bold transition ${
-            mode === 'client'
-              ? 'bg-emerald-400 text-slate-950 shadow'
-              : 'text-slate-300 hover:bg-slate-800'
+          className={`flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-black transition ${
+            mode === 'client' ? 'neo-btn neo-btn-mint' : ''
           }`}
+          style={mode === 'client' ? undefined : { color: 'var(--ink-muted)' }}
         >
           <Smartphone className="h-4 w-4" aria-hidden="true" />
           客戶端模式（手機）
         </button>
       </div>
 
-      {/* Mode Content */}
       {mode === 'host' ? (
-        <section className="rounded-2xl border border-slate-800 bg-slate-900 p-5 text-center shadow-lg">
-          <p className="text-xs font-medium text-slate-400">手機開啟本網站 → 客戶端模式 → 掃描下方 QR Code</p>
+        <section className="neo-card p-5 text-center">
+          <p className="text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
+            手機開啟本網站 → 客戶端模式 → 掃描下方 QR Code
+          </p>
 
-          <div className="mx-auto mt-4 inline-flex rounded-2xl bg-white p-4 shadow-md">
+          <div
+            className="mx-auto mt-4 inline-flex rounded-2xl bg-white p-4"
+            style={{ border: '2.5px solid var(--border-color)', boxShadow: 'var(--shadow-neo-sm)' }}
+          >
             {roomCode ? (
-              <QRCodeSVG value={roomCode} size={196} level="M" />
+              <QRCodeSVG value={roomCode} size={188} level="M" />
             ) : (
-              <div className="h-[196px] w-[196px] animate-pulse rounded bg-slate-200" />
+              <div className="h-[188px] w-[188px] animate-pulse rounded bg-slate-200" />
             )}
           </div>
 
           <div className="mt-4">
-            <p className="text-xs text-slate-400">簡易連接碼</p>
+            <p className="text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>簡易連接碼</p>
             <div className="mt-1.5 flex items-center justify-center gap-2">
-              <span className="rounded-xl border border-slate-700 bg-slate-950 px-4 py-2 font-mono text-2xl font-extrabold tracking-[0.2em] text-sky-300">
+              <span
+                className="rounded-xl px-4 py-2 font-mono text-2xl font-black tracking-[0.2em]"
+                style={{
+                  background: 'var(--bg-card-soft)',
+                  border: '2px solid var(--border-color)',
+                  boxShadow: 'var(--shadow-neo-xs)',
+                }}
+              >
                 {roomCode || '------'}
               </span>
               <button
                 type="button"
                 onClick={() => void handleCopyCode()}
                 aria-label="複製連接碼"
-                className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-700 bg-slate-800 text-slate-200 transition hover:border-sky-500/60"
+                className="neo-btn flex h-12 w-12 items-center justify-center p-0"
               >
-                {copied ? (
-                  <Check className="h-5 w-5 text-emerald-400" aria-hidden="true" />
-                ) : (
-                  <Copy className="h-5 w-5" aria-hidden="true" />
-                )}
+                {copied ? <Check className="h-5 w-5" aria-hidden="true" /> : <Copy className="h-5 w-5" aria-hidden="true" />}
               </button>
             </div>
           </div>
@@ -384,19 +406,19 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
           <button
             type="button"
             onClick={startHostSession}
-            className="mt-4 inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800/80 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-sky-500/50"
+            className="neo-btn mt-4 inline-flex min-h-[40px] items-center gap-1.5 px-4 py-2 text-xs"
           >
             <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
             重新產生連接碼
           </button>
         </section>
       ) : (
-        <section className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900 p-5 shadow-lg">
+        <section className="neo-card space-y-4 p-5">
           {!scanning ? (
             <button
               type="button"
               onClick={() => void startScanner()}
-              className="flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl bg-emerald-400 px-4 py-3 text-sm font-bold text-slate-950 transition hover:bg-emerald-300 active:scale-[0.99]"
+              className="neo-btn neo-btn-mint flex min-h-[50px] w-full items-center justify-center gap-2 px-4 py-3 text-sm"
             >
               <Camera className="h-5 w-5" aria-hidden="true" />
               開啟相機掃描電腦 QR Code
@@ -405,20 +427,21 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
             <div className="space-y-2">
               <div
                 id={scannerElementId}
-                className="overflow-hidden rounded-xl border border-slate-700 bg-black"
+                className="overflow-hidden rounded-xl bg-black"
+                style={{ border: '2px solid var(--border-color)' }}
               />
               <button
                 type="button"
                 onClick={() => void stopScanner()}
-                className="w-full rounded-xl border border-slate-700 bg-slate-800 py-2.5 text-xs font-semibold text-slate-200"
+                className="neo-btn w-full py-2.5 text-xs"
               >
                 關閉相機
               </button>
             </div>
           )}
 
-          <div className="relative py-1 text-center text-xs text-slate-500">
-            <span className="bg-slate-900 px-2">或手動輸入 6 碼連接碼</span>
+          <div className="neo-divider pt-3 text-center text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
+            或手動輸入 6 碼連接碼
           </div>
 
           <form
@@ -428,7 +451,7 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
             }}
             className="space-y-2.5"
           >
-            <label htmlFor={codeInputId} className="block text-xs font-semibold text-slate-300">
+            <label htmlFor={codeInputId} className="block text-xs font-black">
               電腦端連接碼
             </label>
             <div className="flex gap-2">
@@ -440,12 +463,12 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
                 placeholder="例如 A7K9P2"
                 maxLength={24}
                 autoCapitalize="characters"
-                className="min-h-[48px] flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3.5 font-mono text-lg tracking-widest text-white uppercase placeholder:text-slate-600"
+                className="neo-input min-h-[46px] flex-1 px-3.5 font-mono text-lg tracking-widest uppercase"
               />
               <button
                 type="submit"
                 disabled={connecting}
-                className="inline-flex min-h-[48px] items-center gap-1.5 rounded-xl bg-sky-500 px-4 font-bold text-slate-950 transition hover:bg-sky-400 disabled:opacity-50"
+                className="neo-btn neo-btn-grad inline-flex min-h-[46px] items-center gap-1.5 px-4 text-sm"
               >
                 <Link2 className="h-4 w-4" aria-hidden="true" />
                 {connecting ? '連線中' : '同步'}
@@ -455,25 +478,26 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
         </section>
       )}
 
-      {/* Status & Sync Result */}
+      {/* 狀態與合併報告 */}
       <div aria-live="polite" className="space-y-2">
-        <div className="rounded-xl border border-slate-800 bg-slate-900/80 px-4 py-3 text-xs text-slate-300">
+        <div className="neo-card-soft px-4 py-3 text-xs font-bold">
           狀態：{status}
         </div>
 
         {errorMsg && (
           <div
             role="alert"
-            className="rounded-xl border border-rose-500/40 bg-rose-950/60 px-4 py-3 text-xs font-medium text-rose-200"
+            className="neo-card-soft px-4 py-3 text-xs font-black"
+            style={{ background: 'var(--danger-bg)', color: 'var(--danger-ink)' }}
           >
             {errorMsg}
           </div>
         )}
 
         {mergeSummary && (
-          <div className="rounded-2xl border border-emerald-500/40 bg-emerald-950/50 p-4 text-xs text-emerald-100">
-            <p className="font-bold text-emerald-300">同步合併報告</p>
-            <ul className="mt-2 grid grid-cols-2 gap-1.5 text-emerald-100/90">
+          <div className="neo-card p-4 text-xs" style={{ background: 'var(--ok-soft)' }}>
+            <p className="font-black">✦ 同步合併報告</p>
+            <ul className="mt-2 grid grid-cols-2 gap-1.5 font-bold">
               <li>收到遠端紀錄：{mergeSummary.totalReceived} 筆</li>
               <li>新增進度：{mergeSummary.addedFromRemote} 筆</li>
               <li>覆寫為較新：{mergeSummary.updatedFromRemote} 筆</li>
@@ -483,29 +507,29 @@ export function P2PSync({ onProgressSynced }: P2PSyncProps) {
         )}
       </div>
 
-      {/* Manual JSON Backup Fallback */}
-      <section className="rounded-2xl border border-slate-800 bg-slate-900/90 p-4">
-        <h2 className="text-sm font-bold text-white">手動備份方案（JSON 檔案）</h2>
-        <p className="mt-1 text-xs text-slate-400">
-          若公司／學校網路限制 WebRTC，可直接匯出進度檔傳到另一台裝置匯入合併。
+      {/* 手動備份方案 */}
+      <section className="neo-card p-4">
+        <h2 className="text-sm font-black">手動備份方案（JSON 檔案）</h2>
+        <p className="mt-1 text-xs font-bold" style={{ color: 'var(--ink-muted)' }}>
+          若網路限制 WebRTC，可直接匯出進度檔傳到另一台裝置匯入合併。
         </p>
 
         <div className="mt-3 grid grid-cols-2 gap-2.5">
           <button
             type="button"
             onClick={() => void handleExportJson()}
-            className="flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-bold text-slate-100 transition hover:border-sky-500/60"
+            className="neo-btn flex min-h-[44px] items-center justify-center gap-2 px-3 py-2 text-xs"
           >
-            <Download className="h-4 w-4 text-sky-400" aria-hidden="true" />
+            <Download className="h-4 w-4" aria-hidden="true" />
             匯出 JSON 備份
           </button>
 
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
-            className="flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-bold text-slate-100 transition hover:border-emerald-500/60"
+            className="neo-btn neo-btn-mint flex min-h-[44px] items-center justify-center gap-2 px-3 py-2 text-xs"
           >
-            <Upload className="h-4 w-4 text-emerald-400" aria-hidden="true" />
+            <Upload className="h-4 w-4" aria-hidden="true" />
             匯入 JSON 合併
           </button>
           <input
